@@ -93,7 +93,8 @@ def parse_promos(path):
             "end": (k.get("promotionenddate") or k.get("promotionenddatetime", "")).replace("T", " ")[:16],
             "min_qty": num(k.get("minqty")), "price": num(k.get("discountedprice")),
             "discount_rate": num(k.get("discountrate")), "type": k.get("discounttype", ""),
-            "reward": k.get("rewardtype", ""), "min_purchase": num(k.get("minpurchaseamnt")),
+            "reward": k.get("rewardtype", ""), "min_purchase": num(k.get("minpurchaseamount") or k.get("minpurchaseamnt")),
+            "coupon": k.get("additionaliscoupon", ""), "remarks": k.get("remarks", "")[:120],
             "weighted": k.get("isweightedpromo", ""), "club": k.get("clubid", ""),
             "items": codes})
     return promos
