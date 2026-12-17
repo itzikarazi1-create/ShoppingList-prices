@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: prices
+  group: stores-list
   cancel-in-progress: false
 
 jobs:
