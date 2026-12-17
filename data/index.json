@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:00",
+ "updated": "2026-12-17 11:17",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -8,6 +8,7 @@
    "chain": "שופרסל",
    "name": "יש חסד קרית ספר",
    "address": "אבני נזר 46",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290027600007-006-607-20261217-030000.xml"
    ],
@@ -26,6 +27,7 @@
    "chain": "שופרסל",
    "name": "יש חסד דרום",
    "address": "שערי תשובה 3",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290027600007-006-081-20261217-030000.xml"
    ],
@@ -44,6 +46,7 @@
    "chain": "סופר ספיר",
    "name": "נטו קרית ספר",
    "address": "רש\"י פינת רמב\"ן",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290058156016-003-051-20261217-063925"
    ],
@@ -62,6 +65,7 @@
    "chain": "סופר ספיר",
    "name": "נטו שד' יחזקאל",
    "address": "יחזקאל 2",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290058156016-003-082-20261217-063925"
    ],
@@ -80,6 +84,7 @@
    "chain": "מעיין 2000",
    "name": "קרית ספר",
    "address": "שערי תשובה 14",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290058159628-000-064-20261217-030553"
    ],
@@ -98,6 +103,7 @@
    "chain": "שפע ברכת השם",
    "name": "מודיעין עילית",
    "address": "ר' עקיבא 5",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290058134977-000-039-20261217-061141"
    ],
@@ -119,6 +125,7 @@
    "chain": "רמי לוי",
    "name": "שילת (מודיעין חדש)",
    "address": "א.ת שילת",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290058140886-001-010-20261217-001017.xml"
    ],
@@ -142,6 +149,7 @@
    "chain": "אושר עד",
    "name": "לוד",
    "address": "בת שבע 1, מתחם טלרד",
+   "default": true,
    "PRICE_FULL_FILE": [
     "PriceFull7290103152017-001-020-20261217-080004.xml"
    ],
@@ -151,6 +159,48 @@
    "items": 5937,
    "promos": 846,
    "clubs": [],
+   "unknown_clubs": []
+  },
+  {
+   "key": "SHUFERSAL_119",
+   "scraper": "SHUFERSAL",
+   "store_id": "119",
+   "chain": "שופרסל",
+   "name": "דיל מודיעין סנטר",
+   "address": "צאלון 21, מודיעין",
+   "default": false,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290027600007-002-119-20261217-030000.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290027600007-002-119-20261217-030000.xml"
+   ],
+   "items": 6508,
+   "promos": 1459,
+   "clubs": [
+    "2 - מועדון אשראי של הקמעונאי"
+   ],
+   "unknown_clubs": []
+  },
+  {
+   "key": "SHUFERSAL_134",
+   "scraper": "SHUFERSAL",
+   "store_id": "134",
+   "chain": "שופרסל",
+   "name": "יוניברס מודיעין ישפרו",
+   "address": "ישפרו סנטר, מודיעין",
+   "default": false,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290027600007-008-134-20261217-030000.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290027600007-008-134-20261217-030000.xml"
+   ],
+   "items": 8638,
+   "promos": 1766,
+   "clubs": [
+    "2 - מועדון אשראי של הקמעונאי"
+   ],
    "unknown_clubs": []
   }
  ]
