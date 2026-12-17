@@ -1,0 +1,39 @@
+name: prices
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"   # every day ~06:17 Israel time
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/prices.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "il-supermarket-scraper==1.0.8" lxml
+      - name: Download prices and promotions
+        run: |
+          rm -rf data && mkdir -p data
+          python scripts/collect_prices.py 2>&1 | tail -300 > collect.log; grep -E " items " collect.log || tail -30 collect.log
+      - name: Commit
+        run: |
+          git config user.name "prices-bot"
+          git config user.email "prices-bot@users.noreply.github.com"
+          git add -A data
+          git commit -m "Prices $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+          git pull --rebase origin main
+          git push origin main

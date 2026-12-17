@@ -1,0 +1,10 @@
+[
+ {"scraper": "SHUFERSAL", "store_id": "607", "chain": "שופרסל", "name": "יש חסד קרית ספר", "address": "אבני נזר 46"},
+ {"scraper": "SHUFERSAL", "store_id": "81", "chain": "שופרסל", "name": "יש חסד דרום", "address": "שערי תשובה 3"},
+ {"scraper": "SUPER_SAPIR", "store_id": "51", "chain": "סופר ספיר", "name": "נטו קרית ספר", "address": "רש\"י פינת רמב\"ן"},
+ {"scraper": "SUPER_SAPIR", "store_id": "82", "chain": "סופר ספיר", "name": "נטו שד' יחזקאל", "address": "יחזקאל 2"},
+ {"scraper": "MAAYAN_2000", "store_id": "64", "chain": "מעיין 2000", "name": "קרית ספר", "address": "שערי תשובה 14"},
+ {"scraper": "SHEFA_BARCART_ASHEM", "store_id": "39", "chain": "שפע ברכת השם", "name": "מודיעין עילית", "address": "ר' עקיבא 5"},
+ {"scraper": "RAMI_LEVY", "store_id": "10", "chain": "רמי לוי", "name": "שילת (מודיעין חדש)", "address": "א.ת שילת"},
+ {"scraper": "OSHER_AD", "store_id": "20", "chain": "אושר עד", "name": "לוד", "address": "בת שבע 1, מתחם טלרד"}
+]
