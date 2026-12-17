@@ -10,14 +10,19 @@ import glob, json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
 import discover_stores as d  # noqa: E402
 
-NEAR = [r"מודיעין", r"קרי?ית\s*ספר", r"שילת", r"חשמונאים", r"מתתיהו", r"לפיד", r"כפר\s*רות", r"\bלוד\b",
-        r"modi'?in"]
+# Towns around Modiin Illit. Matched on the town only: "החשמונאים" is also a street in many cities.
+NEAR_TOWNS = {"מודיעין עילית", "מודיעין מכבים רעות", "מודיעין", "לוד", "חשמונאים", "מתתיהו", "לפיד", "כפר רות",
+              "שילת", "קרית ספר", "מבוא מודיעים", "כפר האורנים", "מכבים", "רעות"}
+NEAR_IN_NAME = [r"מודיעין", r"מודעין", r"קרי?ית\s*ספר", r"שילת"]
 CODES = {"3797", "1200", "7000"}  # Modiin Illit, Modiin-Maccabim-Reut, Lod
 
 
-def near(s):
-    text = " ".join(s.get(k, "") for k in ("city", "address", "storename", "cityname"))
-    return s.get("city", "").strip() in CODES or any(re.search(p, text, re.I) for p in NEAR)
+def near(s, city):
+    if s.get("city", "").strip().lstrip("0") in CODES:
+        return True
+    if re.sub(r"[-\s]+", " ", city).strip() in NEAR_TOWNS:
+        return True
+    return any(re.search(p, s.get("storename", "")) for p in NEAR_IN_NAME)
 
 
 CHAINS = {
@@ -87,7 +92,8 @@ def main():
                               "chain": CHAINS.get(scraper) or s.get("chainname") or scraper,
                               "name": clean_name(s.get("storename", "")),
                               "address": "" if (s.get("address") or "").strip().lower() == "unknown" else (s.get("address") or "").strip(),
-                              "city": clean_city(s.get("city", ""), names), "near": near(s)}
+                              "city": clean_city(s.get("city", ""), names)}
+                found[key]["near"] = near(s, found[key]["city"])
     os.makedirs("data", exist_ok=True)
     out = sorted(found.values(), key=lambda s: (not s["near"], s["chain"], s["city"], s["name"]))
     json.dump({"updated": time.strftime("%Y-%m-%d %H:%M", time.gmtime()), "stores": out},
