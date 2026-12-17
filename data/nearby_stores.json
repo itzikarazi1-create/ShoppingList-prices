@@ -1,0 +1,356 @@
+{
+ "updated": "2026-12-17 11:23",
+ "stores": [
+  {
+   "key": "DOR_ALON_563",
+   "scraper": "DOR_ALON",
+   "store_id": "563",
+   "chain": "DOR_ALON",
+   "name": "Am-pm החשמונאים",
+   "address": "החשמונאים 105",
+   "city": "5000"
+  },
+  {
+   "key": "DOR_ALON_906",
+   "scraper": "DOR_ALON",
+   "store_id": "906",
+   "chain": "DOR_ALON",
+   "name": "נתב\"ג",
+   "address": "בכיכר ליד טרמינל 2 מזרחית לשדה",
+   "city": "7000"
+  },
+  {
+   "key": "GOOD_PHARM_85",
+   "scraper": "GOOD_PHARM",
+   "store_id": "85",
+   "chain": "GOOD_PHARM",
+   "name": "ת\"א - חשמונאים",
+   "address": "חשמונאים 99",
+   "city": "0"
+  },
+  {
+   "key": "KESHET_105",
+   "scraper": "KESHET",
+   "store_id": "105",
+   "chain": "KESHET",
+   "name": "קולינריק מודיעין",
+   "address": "דם המכבים 38",
+   "city": "0"
+  },
+  {
+   "key": "MAAYAN_2000_64",
+   "scraper": "MAAYAN_2000",
+   "store_id": "64",
+   "chain": "MAAYAN_2000",
+   "name": "קרית ספר",
+   "address": "שערי תשובה 14",
+   "city": "3797"
+  },
+  {
+   "key": "OSHER_AD_20",
+   "scraper": "OSHER_AD",
+   "store_id": "20",
+   "chain": "OSHER_AD",
+   "name": "לוד",
+   "address": "בת שבע 1 מתחם טלרד",
+   "city": "7000"
+  },
+  {
+   "key": "RAMI_LEVY_735",
+   "scraper": "RAMI_LEVY",
+   "store_id": "735",
+   "chain": "RAMI_LEVY",
+   "name": "החשמונאים תל אביב",
+   "address": "חשמונאים 100",
+   "city": "5000"
+  },
+  {
+   "key": "RAMI_LEVY_42",
+   "scraper": "RAMI_LEVY",
+   "store_id": "42",
+   "chain": "RAMI_LEVY",
+   "name": "לוד",
+   "address": "שד הציונות 1",
+   "city": "7000"
+  },
+  {
+   "key": "RAMI_LEVY_10",
+   "scraper": "RAMI_LEVY",
+   "store_id": "10",
+   "chain": "RAMI_LEVY",
+   "name": "מודיעין חדש",
+   "address": "א.ת שילת",
+   "city": "1165"
+  },
+  {
+   "key": "RAMI_LEVY_25",
+   "scraper": "RAMI_LEVY",
+   "store_id": "25",
+   "chain": "RAMI_LEVY",
+   "name": "מודעין ישפרו",
+   "address": "החרט 1 מרכז עינב ישפרו",
+   "city": "1200"
+  },
+  {
+   "key": "SHEFA_BARCART_ASHEM_39",
+   "scraper": "SHEFA_BARCART_ASHEM",
+   "store_id": "39",
+   "chain": "SHEFA_BARCART_ASHEM",
+   "name": "מודיעין עילית",
+   "address": "ר' עקיבא 5",
+   "city": "3797"
+  },
+  {
+   "key": "SHUFERSAL_665",
+   "scraper": "SHUFERSAL",
+   "store_id": "665",
+   "chain": "SHUFERSAL",
+   "name": "BE חשמונאים",
+   "address": "החשמונאים 84 פינת קרליבך",
+   "city": "5000"
+  },
+  {
+   "key": "SHUFERSAL_652",
+   "scraper": "SHUFERSAL",
+   "store_id": "652",
+   "chain": "SHUFERSAL",
+   "name": "BE מודיעין",
+   "address": "מודיעין",
+   "city": "1200"
+  },
+  {
+   "key": "SHUFERSAL_392",
+   "scraper": "SHUFERSAL",
+   "store_id": "392",
+   "chain": "SHUFERSAL",
+   "name": "BE שילת",
+   "address": "הזית פינת גלבוע",
+   "city": "1165"
+  },
+  {
+   "key": "SHUFERSAL_372",
+   "scraper": "SHUFERSAL",
+   "store_id": "372",
+   "chain": "SHUFERSAL",
+   "name": "אקספרס בת ים- חשמונאים",
+   "address": "החשמונאים 41",
+   "city": "6200"
+  },
+  {
+   "key": "SHUFERSAL_477",
+   "scraper": "SHUFERSAL",
+   "store_id": "477",
+   "chain": "SHUFERSAL",
+   "name": "אקספרס הציפורים מודיעין",
+   "address": "2 החסידה",
+   "city": "1200"
+  },
+  {
+   "key": "SHUFERSAL_489",
+   "scraper": "SHUFERSAL",
+   "store_id": "489",
+   "chain": "SHUFERSAL",
+   "name": "אקספרס מודיעין",
+   "address": "26 חיים ויצמן",
+   "city": "1200"
+  },
+  {
+   "key": "SHUFERSAL_248",
+   "scraper": "SHUFERSAL",
+   "store_id": "248",
+   "chain": "SHUFERSAL",
+   "name": "דיל ב\"ש- נווה מנחם",
+   "address": "החשמונאים 15",
+   "city": "9000"
+  },
+  {
+   "key": "SHUFERSAL_119",
+   "scraper": "SHUFERSAL",
+   "store_id": "119",
+   "chain": "SHUFERSAL",
+   "name": "דיל מודיעין- סנטר",
+   "address": "צאלון   21",
+   "city": "1200"
+  },
+  {
+   "key": "SHUFERSAL_134",
+   "scraper": "SHUFERSAL",
+   "store_id": "134",
+   "chain": "SHUFERSAL",
+   "name": "יוניברס מודיעין- ישפרו סנטר",
+   "address": "ישפרו סנטר",
+   "city": "1200"
+  },
+  {
+   "key": "SHUFERSAL_203",
+   "scraper": "SHUFERSAL",
+   "store_id": "203",
+   "chain": "SHUFERSAL",
+   "name": "יוניברס רמלה לוד- הצופית",
+   "address": "הצופית 40",
+   "city": "8500"
+  },
+  {
+   "key": "SHUFERSAL_607",
+   "scraper": "SHUFERSAL",
+   "store_id": "607",
+   "chain": "SHUFERSAL",
+   "name": "יש חסד מודיעין עלי-ק.ספר",
+   "address": "אבני נזר 46",
+   "city": "3797"
+  },
+  {
+   "key": "SHUFERSAL_81",
+   "scraper": "SHUFERSAL",
+   "store_id": "81",
+   "chain": "SHUFERSAL",
+   "name": "יש חסד מודיעין עלית דרום",
+   "address": "שערי תשובה 3",
+   "city": "3797"
+  },
+  {
+   "key": "SHUFERSAL_72",
+   "scraper": "SHUFERSAL",
+   "store_id": "72",
+   "chain": "SHUFERSAL",
+   "name": "שלי רעות",
+   "address": "חבל מודיעין",
+   "city": "1200"
+  },
+  {
+   "key": "SUPER_SAPIR_48",
+   "scraper": "SUPER_SAPIR",
+   "store_id": "48",
+   "chain": "SUPER_SAPIR",
+   "name": "מודיעין סיטי ת.",
+   "address": "עמק האלה 80",
+   "city": "1200"
+  },
+  {
+   "key": "SUPER_SAPIR_82",
+   "scraper": "SUPER_SAPIR",
+   "store_id": "82",
+   "chain": "SUPER_SAPIR",
+   "name": "נטו ח. מודיעין עלית שד' יחזקאל* ת.",
+   "address": "יחזקאל 2",
+   "city": "3797"
+  },
+  {
+   "key": "SUPER_SAPIR_51",
+   "scraper": "SUPER_SAPIR",
+   "store_id": "51",
+   "chain": "SUPER_SAPIR",
+   "name": "קרית ספר נטו מודיעין עלית* ת.",
+   "address": "רש\"י פינת רמב\"ן 0",
+   "city": "3797"
+  },
+  {
+   "key": "TIV_TAAM_61",
+   "scraper": "TIV_TAAM",
+   "store_id": "61",
+   "chain": "TIV_TAAM",
+   "name": "חשמונאים 91",
+   "address": "חשמונאים 91",
+   "city": "5000"
+  },
+  {
+   "key": "TIV_TAAM_17",
+   "scraper": "TIV_TAAM",
+   "store_id": "17",
+   "chain": "TIV_TAAM",
+   "name": "מודיעין ישפרו",
+   "address": "שדרות המלאכות 12",
+   "city": "1200"
+  },
+  {
+   "key": "WOLT_1",
+   "scraper": "WOLT",
+   "store_id": "1",
+   "chain": "WOLT",
+   "name": "וולט מרקט | מודיעין",
+   "address": "מתתיהו הכהן 1 מודיעין",
+   "city": "מודיעין-מכבים-רעות"
+  },
+  {
+   "key": "WOLT_46",
+   "scraper": "WOLT",
+   "store_id": "46",
+   "chain": "WOLT",
+   "name": "וולט מרקט | מודיעין סנטר",
+   "address": "מתתיהו הכהן 1 מודיעין",
+   "city": "מודיעין-מכבים-רעות"
+  },
+  {
+   "key": "YELLOW_217",
+   "scraper": "YELLOW",
+   "store_id": "217",
+   "chain": "YELLOW",
+   "name": "אילון בני ברק - יוסף",
+   "address": "6 החשמונאים",
+   "city": "6100"
+  },
+  {
+   "key": "YELLOW_252",
+   "scraper": "YELLOW",
+   "store_id": "252",
+   "chain": "YELLOW",
+   "name": "לוד ויסוצקי - חוסיין",
+   "address": "7 רח אבא הילל סילבר",
+   "city": "7000"
+  },
+  {
+   "key": "YELLOW_232",
+   "scraper": "YELLOW",
+   "store_id": "232",
+   "chain": "YELLOW",
+   "name": "לוד יוספטל - מנחם מע",
+   "address": "6 חטיבת יפתח שכ יוספטל לוד",
+   "city": "7000"
+  },
+  {
+   "key": "YELLOW_253",
+   "scraper": "YELLOW",
+   "store_id": "253",
+   "chain": "YELLOW",
+   "name": "מודיעין ליגד - ניר י",
+   "address": "אזור התעשיה מול בית העלמין.",
+   "city": "1200"
+  },
+  {
+   "key": "YELLOW_263",
+   "scraper": "YELLOW",
+   "store_id": "263",
+   "chain": "YELLOW",
+   "name": "מתחם פז מודיעין אזור",
+   "address": "המכונאי 1, אזור תעשיה ישפרו סנטר",
+   "city": "1200"
+  },
+  {
+   "key": "YELLOW_272",
+   "scraper": "YELLOW",
+   "store_id": "272",
+   "chain": "YELLOW",
+   "name": "שוהם - איתי זנזורי",
+   "address": "רחוב רימון. פארק תעשיה חבל מודיעין",
+   "city": "1304"
+  },
+  {
+   "key": "YOHANANOF_17",
+   "scraper": "YOHANANOF",
+   "store_id": "17",
+   "chain": "YOHANANOF",
+   "name": "מודיעין ישפרו",
+   "address": "unknown",
+   "city": "0"
+  },
+  {
+   "key": "YOHANANOF_18",
+   "scraper": "YOHANANOF",
+   "store_id": "18",
+   "chain": "YOHANANOF",
+   "name": "מודיעין כרמים",
+   "address": "unknown",
+   "city": "0"
+  }
+ ]
+}
