@@ -1,0 +1,133 @@
+{
+ "updated": "2026-12-17 07:53",
+ "stores": [
+  {
+   "key": "SHUFERSAL_607",
+   "scraper": "SHUFERSAL",
+   "store_id": "607",
+   "chain": "שופרסל",
+   "name": "יש חסד קרית ספר",
+   "address": "אבני נזר 46",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290027600007-006-607-20261217-030000.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290027600007-006-607-20261217-030000.xml"
+   ],
+   "items": 7121,
+   "promos": 853
+  },
+  {
+   "key": "SHUFERSAL_81",
+   "scraper": "SHUFERSAL",
+   "store_id": "81",
+   "chain": "שופרסל",
+   "name": "יש חסד דרום",
+   "address": "שערי תשובה 3",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290027600007-006-081-20261217-030000.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290027600007-006-081-20261217-030000.xml"
+   ],
+   "items": 6595,
+   "promos": 828
+  },
+  {
+   "key": "SUPER_SAPIR_51",
+   "scraper": "SUPER_SAPIR",
+   "store_id": "51",
+   "chain": "סופר ספיר",
+   "name": "נטו קרית ספר",
+   "address": "רש\"י פינת רמב\"ן",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058156016-003-051-20261217-063925"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290058156016-003-051-20261217-063925"
+   ],
+   "items": 6855,
+   "promos": 868
+  },
+  {
+   "key": "SUPER_SAPIR_82",
+   "scraper": "SUPER_SAPIR",
+   "store_id": "82",
+   "chain": "סופר ספיר",
+   "name": "נטו שד' יחזקאל",
+   "address": "יחזקאל 2",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058156016-003-082-20261217-063925"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290058156016-003-082-20261217-063925"
+   ],
+   "items": 6865,
+   "promos": 871
+  },
+  {
+   "key": "MAAYAN_2000_64",
+   "scraper": "MAAYAN_2000",
+   "store_id": "64",
+   "chain": "מעיין 2000",
+   "name": "קרית ספר",
+   "address": "שערי תשובה 14",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058159628-000-064-20261217-030553"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290058159628-000-064-20261217-030553"
+   ],
+   "items": 2294,
+   "promos": 416
+  },
+  {
+   "key": "SHEFA_BARCART_ASHEM_39",
+   "scraper": "SHEFA_BARCART_ASHEM",
+   "store_id": "39",
+   "chain": "שפע ברכת השם",
+   "name": "מודיעין עילית",
+   "address": "ר' עקיבא 5",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058134977-000-039-20261217-061141"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290058134977-000-039-20261217-061141"
+   ],
+   "items": 2283,
+   "promos": 383
+  },
+  {
+   "key": "RAMI_LEVY_10",
+   "scraper": "RAMI_LEVY",
+   "store_id": "10",
+   "chain": "רמי לוי",
+   "name": "שילת (מודיעין חדש)",
+   "address": "א.ת שילת",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058140886-001-010-20261217-001017.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290058140886-001-010-20261217-001124.xml"
+   ],
+   "items": 13536,
+   "promos": 2557
+  },
+  {
+   "key": "OSHER_AD_20",
+   "scraper": "OSHER_AD",
+   "store_id": "20",
+   "chain": "אושר עד",
+   "name": "לוד",
+   "address": "בת שבע 1, מתחם טלרד",
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261217-080004.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261217-080042.xml"
+   ],
+   "items": 5937,
+   "promos": 846
+  }
+ ]
+}
