@@ -1,0 +1,37 @@
+name: store request
+
+# The app opens an issue titled "הוספת חנות: <KEY>". Only the owner and collaborators can add stores.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  add:
+    if: startsWith(github.event.issue.title, 'הוספת חנות') && contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    concurrency:
+      group: prices
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the store
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.issue.title }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          if ! msg=$(python3 scripts/add_store.py "$TITLE" 2>&1); then
+            gh issue comment "$NUMBER" --body "לא הצלחתי להוסיף: $msg"; exit 0
+          fi
+          echo "$msg"
+          git config user.name "prices-bot"
+          git config user.email "prices-bot@users.noreply.github.com"
+          git add scripts/stores.json
+          if git commit -m "Add store: $msg"; then git pull --rebase origin main && git push origin main; fi
+          gh workflow run prices.yml --ref main
+          gh issue close "$NUMBER" --comment "✅ $msg – המחירים יורדים עכשיו ויופיעו באפליקציה תוך כ-5 דקות (משיכה לרענון במסך המחירים)."

@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: prices
@@ -29,7 +30,7 @@ jobs:
       - run: pip install "il-supermarket-scraper==1.0.8" lxml
       - name: Download prices and promotions
         run: |
-          rm -rf data && mkdir -p data
+          mkdir -p data && rm -f data/*.json.gz data/index.json   # keep nearby_stores.json
           python scripts/collect_prices.py 2>&1 | tail -300 > collect.log; grep -E " items " collect.log || tail -30 collect.log
       - name: Warn about club formats the app does not know
         env:
