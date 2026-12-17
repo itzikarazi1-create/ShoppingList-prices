@@ -63,12 +63,27 @@ def parse_prices(path):
     return items
 
 
+SAMPLES = {}
+
+
+def deep_leaf(el):
+    """first value of every leaf below el (promo fields are nested differently per chain)"""
+    out = {}
+    for c in el.iter():
+        if c is not el and len(c) == 0:
+            out.setdefault(local(c.tag), (c.text or "").strip())
+    return out
+
+
 def parse_promos(path):
+    from lxml import etree
     promos = []
     for el in read_xml(path).iter():
         if local(el.tag) not in ("promotion", "sale"):
             continue
-        k = leaf(el)
+        k = deep_leaf(el)
+        if len(SAMPLES.setdefault(path, [])) < 2:
+            SAMPLES[path].append(etree.tostring(el, encoding="unicode")[:1500])
         codes = sorted({(c.text or "").strip().lstrip("0") for c in el.iter() if local(c.tag) == "itemcode"} - {""})
         if not codes:
             continue
@@ -77,7 +92,9 @@ def parse_promos(path):
             "start": (k.get("promotionstartdate", "") + " " + k.get("promotionstarthour", "")).strip(),
             "end": (k.get("promotionenddate", "") + " " + k.get("promotionendhour", "")).strip(),
             "min_qty": num(k.get("minqty")), "price": num(k.get("discountedprice")),
-            "discount_rate": num(k.get("discountrate")), "club": k.get("clubid", ""),
+            "discount_rate": num(k.get("discountrate")), "type": k.get("discounttype", ""),
+            "reward": k.get("rewardtype", ""), "min_purchase": num(k.get("minpurchaseamnt")),
+            "weighted": k.get("isweightedpromo", ""), "club": k.get("clubid", ""),
             "items": codes})
     return promos
 
@@ -97,6 +114,8 @@ def main():
                 entry[kind] = [os.path.basename(f) for f in files]
                 if files:
                     data[field] = parse(files[-1])
+                    if files[-1] in SAMPLES:
+                        entry["promo_samples"] = SAMPLES[files[-1]]
             except Exception as e:  # keep going with the other stores
                 entry[kind + "_error"] = f"{type(e).__name__}: {e}"
                 traceback.print_exc()

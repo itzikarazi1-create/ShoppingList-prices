@@ -3,7 +3,8 @@ name: prices
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 4 * * *"   # every day ~06:17 Israel time
+    - cron: "17 4 * * *"   # ~06:17 Israel time
+    - cron: "17 13 * * *"  # ~15:17 Israel time
   push:
     branches: [main]
     paths: ["scripts/**", ".github/workflows/prices.yml"]
