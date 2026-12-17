@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: prices
@@ -30,6 +31,22 @@ jobs:
         run: |
           rm -rf data && mkdir -p data
           python scripts/collect_prices.py 2>&1 | tail -300 > collect.log; grep -E " items " collect.log || tail -30 collect.log
+      - name: Warn about club formats the app does not know
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s unknown_clubs.md ] || { echo "all club formats known"; exit 0; }
+          cat unknown_clubs.md
+          title="פורמט מועדון לא מוכר בקובצי המבצעים"
+          if gh issue list --state open --search "$title in:title" --json number --jq '.[0].number' | grep -q .; then
+            echo "issue already open"
+          else
+            { echo "בקובצי המבצעים הופיע שדה מועדון (ClubID) בכתיב שהאפליקציה לא מכירה."
+              echo "המבצעים האלה עלולים להופיע עם שם מועדון לא ברור. כדאי לעדכן את Promo.parseClub באפליקציה."
+              echo; cat unknown_clubs.md; } > body.md
+            gh issue create --title "$title" --body-file body.md
+          fi
+          rm -f body.md
       - name: Commit
         run: |
           git config user.name "prices-bot"

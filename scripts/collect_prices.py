@@ -7,7 +7,7 @@ Writes out/prices/<scraper>_<store>.json.gz:
    "promos": [{"id", "desc", "start", "end", "min_qty", "price", "discount_rate", "items": [barcodes]}]}
 and out/prices/index.json with one line per store (counts, file date, errors).
 """
-import glob, gzip, json, os, shutil, sys, time, traceback
+import glob, gzip, json, os, re, shutil, sys, time, traceback
 
 sys.path.insert(0, os.path.dirname(__file__))
 from discover_stores import read_xml, local  # noqa: E402
@@ -100,6 +100,22 @@ def parse_promos(path):
     return promos
 
 
+def club_format_known(raw):
+    """Same rules as the app's Promo.parseClub: is this ClubID written in a way we understand?"""
+    t = (raw or "").strip()
+    if not t or t == "0" or t.startswith("0 ") or t.startswith("0-") or re.match(r"^\d+\s*-\s*.+$", t):
+        return True
+    tokens = [x.strip() for x in re.split(r"[|&]", re.sub(r'[()"]', " ", t)) if "=" in x]
+    if not tokens:
+        return False
+    for tok in tokens:
+        a, b = [x.strip() for x in tok.split("=", 1)]
+        kind = a if a.isdigit() else b
+        if kind not in ("1", "2", "3"):
+            return False
+    return True
+
+
 def main():
     stores = json.load(open(os.path.join(os.path.dirname(__file__), "stores.json")))
     os.makedirs(OUT, exist_ok=True)
@@ -119,6 +135,9 @@ def main():
                 entry[kind + "_error"] = f"{type(e).__name__}: {e}"
                 traceback.print_exc()
         entry["items"], entry["promos"] = len(data["items"]), len(data["promos"])
+        clubs = sorted({p.get("club") or "" for p in data["promos"]})
+        entry["clubs"] = [c for c in clubs if c and not c.startswith("0")]
+        entry["unknown_clubs"] = [c for c in clubs if not club_format_known(c)]
         print(key, entry["items"], "items", entry["promos"], "promos", flush=True)
         if data["items"]:
             with gzip.open(f"{OUT}/{key}.json.gz", "wt", encoding="utf-8") as f:
@@ -126,6 +145,10 @@ def main():
         index.append(entry)
     json.dump({"updated": time.strftime("%Y-%m-%d %H:%M", time.gmtime()), "stores": index},
               open(f"{OUT}/index.json", "w"), ensure_ascii=False, indent=1)
+    # For the workflow: club fields the app may not read well (not committed).
+    unknown = [f"- {e['key']} ({e.get('chain', '')}): `{c}`" for e in index for c in e.get("unknown_clubs", [])]
+    with open("unknown_clubs.md", "w", encoding="utf-8") as f:
+        f.write("\n".join(unknown))
 
 
 if __name__ == "__main__":
