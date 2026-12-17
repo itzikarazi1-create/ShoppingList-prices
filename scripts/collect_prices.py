@@ -89,8 +89,8 @@ def parse_promos(path):
             continue
         promos.append({
             "id": k.get("promotionid", ""), "desc": k.get("promotiondescription", ""),
-            "start": (k.get("promotionstartdate", "") + " " + k.get("promotionstarthour", "")).strip(),
-            "end": (k.get("promotionenddate", "") + " " + k.get("promotionendhour", "")).strip(),
+            "start": (k.get("promotionstartdate") or k.get("promotionstartdatetime", "")).replace("T", " ")[:16],
+            "end": (k.get("promotionenddate") or k.get("promotionenddatetime", "")).replace("T", " ")[:16],
             "min_qty": num(k.get("minqty")), "price": num(k.get("discountedprice")),
             "discount_rate": num(k.get("discountrate")), "type": k.get("discounttype", ""),
             "reward": k.get("rewardtype", ""), "min_purchase": num(k.get("minpurchaseamnt")),
@@ -114,8 +114,6 @@ def main():
                 entry[kind] = [os.path.basename(f) for f in files]
                 if files:
                     data[field] = parse(files[-1])
-                    if files[-1] in SAMPLES:
-                        entry["promo_samples"] = SAMPLES[files[-1]]
             except Exception as e:  # keep going with the other stores
                 entry[kind + "_error"] = f"{type(e).__name__}: {e}"
                 traceback.print_exc()
