@@ -1,4 +1,4 @@
-"""Adds a store from data/nearby_stores.json to scripts/stores.json (used by the store-request workflow).
+"""Adds a store from data/all_stores.json to scripts/stores.json (used by the store-request workflow).
 
 Usage: add_store.py "<issue title>"   e.g. "הוספת חנות: SHUFERSAL_119"
 Prints the added store's line, or exits 1 with a reason.
@@ -10,9 +10,9 @@ m = re.search(r"([A-Z0-9_]+?)_(\d+)\s*$", sys.argv[1].strip())
 if not m:
     sys.exit("no store key in the title")
 key = f"{m.group(1)}_{m.group(2)}"
-nearby = {s["key"]: s for s in json.load(open("data/nearby_stores.json"))["stores"]}
+nearby = {s["key"]: s for s in json.load(open("data/all_stores.json"))["stores"]}
 if key not in nearby:
-    sys.exit(f"{key} is not in the nearby stores list")
+    sys.exit(f"{key} is not in the stores list")
 path = os.path.join(here, "stores.json")
 stores = json.load(open(path))
 if any(f"{s['scraper']}_{s['store_id']}" == key for s in stores):

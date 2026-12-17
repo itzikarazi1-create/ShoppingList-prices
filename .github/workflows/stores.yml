@@ -1,4 +1,4 @@
-name: nearby stores
+name: all stores
 
 on:
   workflow_dispatch:
@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "prices-bot"
           git config user.email "prices-bot@users.noreply.github.com"
-          git add data/nearby_stores.json
-          git commit -m "Nearby stores $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+          git add data/all_stores.json; git rm -q --cached data/nearby_stores.json 2>/dev/null || true
+          git commit -m "Stores list $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
           git pull --rebase origin main
           git push origin main

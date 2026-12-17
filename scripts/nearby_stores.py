@@ -1,7 +1,9 @@
-"""Every reporting store near Modiin Illit, for the app's "add a store" list.
+"""Every reporting store in the country, for the app's "add a store" screen (chain -> city -> branch).
 
-Downloads the Stores file of every chain, keeps the stores in nearby towns and writes
-data/nearby_stores.json: [{"key", "scraper", "store_id", "chain", "name", "address", "city"}].
+Downloads the Stores file of every chain and writes data/all_stores.json:
+  {"updated", "stores": [{"key", "scraper", "store_id", "chain", "name", "address", "city", "near"}]}
+"city" is a name: chains that write the CBS locality code get it translated (data.gov.il list).
+"near" marks stores around Modiin Illit (shown first).
 """
 import glob, json, os, re, sys, time
 
@@ -18,11 +20,40 @@ def near(s):
     return s.get("city", "").strip() in CODES or any(re.search(p, text, re.I) for p in NEAR)
 
 
+def city_names():
+    """CBS locality code -> name, from data.gov.il (empty if it cannot be read)."""
+    import urllib.request
+    url = ("https://data.gov.il/api/3/action/datastore_search?resource_id="
+           "5c78e9fa-c2e2-4771-93ff-7f400a12f7ba&limit=5000")
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "prices-collector"})
+        rows = json.load(urllib.request.urlopen(req, timeout=60))["result"]["records"]
+        out = {}
+        for r in rows:
+            code = str(r.get("סמל_ישוב") or r.get("סמל ישוב") or "").strip().lstrip("0")
+            name = re.sub(r"\s+", " ", str(r.get("שם_ישוב") or r.get("שם ישוב") or "")).strip()
+            if code and name:
+                out[code] = name.replace("(", "").replace(")", "")
+        print(f"{len(out)} locality names")
+        return out
+    except Exception as e:
+        print("locality names unavailable:", e)
+        return {}
+
+
+def clean_city(raw, names):
+    t = re.sub(r"\s+", " ", (raw or "")).strip()
+    if t.isdigit():
+        return names.get(t.lstrip("0"), "")
+    return t.replace("-", " ").strip()
+
+
 def main():
     from il_supermarket_scarper import ScraperFactory
     by_class = {ScraperFactory.get(n).__name__: n for n in ScraperFactory.all_scrapers_name()}
     if "--no-download" not in sys.argv:
         d.download()
+    names = city_names()
     found = {}
     for chain_dir in sorted(glob.glob(f"{d.DUMPS}/*")):
         scraper = by_class.get(os.path.basename(chain_dir))
@@ -33,20 +64,20 @@ def main():
                 continue
             for s in d.stores_in(d.read_xml(f)):
                 sid = (s.get("storeid") or s.get("storeno") or "").lstrip("0") or "0"
-                if not near(s):
-                    continue
                 key = f"{scraper}_{sid}"
                 found[key] = {"key": key, "scraper": scraper, "store_id": sid,
                               "chain": s.get("chainname") or s.get("subchainname") or scraper,
                               "name": s.get("storename", ""), "address": s.get("address", ""),
-                              "city": s.get("city", "")}
+                              "city": clean_city(s.get("city", ""), names), "near": near(s)}
     os.makedirs("data", exist_ok=True)
-    out = sorted(found.values(), key=lambda s: (s["chain"], s["name"]))
+    out = sorted(found.values(), key=lambda s: (not s["near"], s["chain"], s["city"], s["name"]))
     json.dump({"updated": time.strftime("%Y-%m-%d %H:%M", time.gmtime()), "stores": out},
-              open("data/nearby_stores.json", "w"), ensure_ascii=False, indent=1)
-    print(f"{len(out)} nearby stores")
+              open("data/all_stores.json", "w"), ensure_ascii=False, indent=1)
+    print(f"{len(out)} stores, {sum(s['near'] for s in out)} near Modiin Illit, "
+          f"{sum(1 for s in out if not s['city'])} without a city")
     for s in out:
-        print(s["key"], s["chain"], s["name"], s["address"], s["city"])
+        if s["near"]:
+            print(s["key"], s["chain"], s["name"], s["address"], s["city"])
 
 
 if __name__ == "__main__":
