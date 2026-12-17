@@ -116,6 +116,40 @@ def club_format_known(raw):
     return True
 
 
+HIST_DAYS = 120
+
+
+def update_history(key, items, today):
+    """data/hist/<key>.json.gz: {barcode: [[day, price], ...]} – one entry per price change (regular price)."""
+    os.makedirs(f"{OUT}/hist", exist_ok=True)
+    path = f"{OUT}/hist/{key}.json.gz"
+    hist = {}
+    if os.path.exists(path):
+        try:
+            with gzip.open(path, "rt", encoding="utf-8") as f:
+                hist = json.load(f).get("items", {})
+        except Exception:
+            traceback.print_exc()
+    cutoff = time.strftime("%Y-%m-%d", time.gmtime(time.time() - HIST_DAYS * 86400))
+    for code, row in items.items():
+        price = row[1]
+        h = hist.setdefault(code, [])
+        if not h or h[-1][1] != price:
+            if h and h[-1][0] == today:
+                h[-1][1] = price
+            else:
+                h.append([today, price])
+    for code in list(hist):
+        h = hist[code]
+        old = [e for e in h if e[0] < cutoff]
+        hist[code] = old[-1:] + [e for e in h if e[0] >= cutoff]   # keep the price in force at the cutoff
+        if code not in items and hist[code][-1][0] < cutoff:
+            del hist[code]
+    with gzip.open(path, "wt", encoding="utf-8") as f:
+        json.dump({"since": min((h[0][0] for h in hist.values() if h), default=today), "items": hist},
+                  f, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     stores = json.load(open(os.path.join(os.path.dirname(__file__), "stores.json")))
     os.makedirs(OUT, exist_ok=True)
@@ -140,6 +174,10 @@ def main():
         entry["unknown_clubs"] = [c for c in clubs if not club_format_known(c)]
         print(key, entry["items"], "items", entry["promos"], "promos", flush=True)
         if data["items"]:
+            try:
+                update_history(key, data["items"], time.strftime("%Y-%m-%d", time.gmtime()))
+            except Exception:
+                traceback.print_exc()
             with gzip.open(f"{OUT}/{key}.json.gz", "wt", encoding="utf-8") as f:
                 json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         index.append(entry)
