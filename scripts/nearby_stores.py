@@ -20,6 +20,24 @@ def near(s):
     return s.get("city", "").strip() in CODES or any(re.search(p, text, re.I) for p in NEAR)
 
 
+CHAINS = {
+    "BAREKET": "עוף והודו ברקת", "YAYNO_BITAN_AND_CARREFOUR": "קרפור / יינות ביתן", "CITY_MARKET_SHOPS": "סיטי מרקט",
+    "CITY_MARKET_KIRYATGAT": "סיטי מרקט קרית גת", "DOR_ALON": "דור אלון (AM:PM)", "GOOD_PHARM": "גוד פארם",
+    "HAZI_HINAM": "חצי חינם", "HET_COHEN_NEW_SOURCE": "ח. כהן", "KESHET": "קשת טעמים", "KING_STORE": "קינג סטור",
+    "MAAYAN_2000": "מעיין 2000", "MAHSANI_ASHUK_NEW_SOURCE": "מחסני השוק", "MESHMAT_YOSEF_1": "משנת יוסף",
+    "MESHMAT_YOSEF_2": "משנת יוסף", "OSHER_AD": "אושר עד", "POLIZER": "פוליצר", "RAMI_LEVY": "רמי לוי",
+    "SALACH_DABACH": "סאלח דבאח", "SHEFA_BARCART_ASHEM": "שפע ברכת השם", "SHUFERSAL": "שופרסל",
+    "SHUK_AHIR": "שוק העיר", "STOP_MARKET": "סטופ מרקט", "SUPER_PHARM": "סופר-פארם", "SUPER_YUDA": "סופר יודה",
+    "SUPER_SAPIR": "סופר ספיר", "FRESH_MARKET_AND_SUPER_DOSH": "פרש מרקט / סופר דוש", "TIV_TAAM": "טיב טעם",
+    "VICTORY_NEW_SOURCE": "ויקטורי", "YELLOW": "יילו (פז)", "YOHANANOF": "יוחננוף", "ZOL_VEBEGADOL": "זול ובגדול",
+    "WOLT": "וולט מרקט", "NETIV_HASED": "נתיב החסד",
+}
+
+
+def clean_name(name):
+    return re.sub(r"\s+", " ", re.sub(r"\*?\s*ת\.\s*$", "", name or "")).strip()
+
+
 def city_names():
     """CBS locality code -> name, from data.gov.il (empty if it cannot be read)."""
     import urllib.request
@@ -66,8 +84,9 @@ def main():
                 sid = (s.get("storeid") or s.get("storeno") or "").lstrip("0") or "0"
                 key = f"{scraper}_{sid}"
                 found[key] = {"key": key, "scraper": scraper, "store_id": sid,
-                              "chain": s.get("chainname") or s.get("subchainname") or scraper,
-                              "name": s.get("storename", ""), "address": s.get("address", ""),
+                              "chain": CHAINS.get(scraper) or s.get("chainname") or scraper,
+                              "name": clean_name(s.get("storename", "")),
+                              "address": "" if (s.get("address") or "").strip().lower() == "unknown" else (s.get("address") or "").strip(),
                               "city": clean_city(s.get("city", ""), names), "near": near(s)}
     os.makedirs("data", exist_ok=True)
     out = sorted(found.values(), key=lambda s: (not s["near"], s["chain"], s["city"], s["name"]))
