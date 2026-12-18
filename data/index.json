@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 04:55",
+ "updated": "2026-12-18 13:59",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -150,10 +150,14 @@
    "name": "לוד",
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261218-080009.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261218-080047.xml"
+   ],
+   "items": 5940,
+   "promos": 845,
    "clubs": [],
    "unknown_clubs": []
   },
