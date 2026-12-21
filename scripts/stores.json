@@ -8,5 +8,6 @@
  {"scraper": "RAMI_LEVY", "store_id": "10", "chain": "רמי לוי", "name": "שילת (מודיעין חדש)", "address": "א.ת שילת", "default": true},
  {"scraper": "OSHER_AD", "store_id": "20", "chain": "אושר עד", "name": "לוד", "address": "בת שבע 1, מתחם טלרד", "default": true},
  {"scraper": "SHUFERSAL", "store_id": "119", "chain": "שופרסל", "name": "דיל מודיעין סנטר", "address": "צאלון 21, מודיעין", "default": false},
- {"scraper": "SHUFERSAL", "store_id": "134", "chain": "שופרסל", "name": "יוניברס מודיעין ישפרו", "address": "ישפרו סנטר, מודיעין", "default": false}
+ {"scraper": "SHUFERSAL", "store_id": "134", "chain": "שופרסל", "name": "יוניברס מודיעין ישפרו", "address": "ישפרו סנטר, מודיעין", "default": false},
+ {"scraper": "SUPER_SAPIR", "store_id": "48", "chain": "סופר ספיר", "name": "מודיעין סיטי", "address": "עמק האלה 80", "default": false}
 ]
