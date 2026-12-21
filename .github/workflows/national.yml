@@ -1,0 +1,82 @@
+name: prices of every store
+
+# Every reporting store in the country, once a day. One job per chain, in parallel.
+# The price files go to GitHub releases ("p-<CHAIN>"), not to git, so the history does not grow;
+# only the list data/national.json.gz is committed.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 3 * * *"   # ~05:47 Israel time
+  push:
+    branches: [main]
+    paths: ["scripts/national.py", "scripts/merge_national.py", ".github/workflows/national.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: national
+  cancel-in-progress: false
+
+jobs:
+  chains:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: |
+          echo "list=$(python3 -c 'import json; print(json.dumps(sorted({s["scraper"] for s in json.load(open("data/all_stores.json"))["stores"]})))')" >> "$GITHUB_OUTPUT"
+
+  collect:
+    needs: chains
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        chain: ${{ fromJson(needs.chains.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "il-supermarket-scraper==1.1.6" lxml
+      - name: Download prices and promotions
+        run: python scripts/national.py ${{ matrix.chain }} 2>&1 | grep -E " items | stores |budget|Error" | tail -600
+      - name: Upload to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: p-${{ matrix.chain }}
+        run: |
+          ls national/*.json.gz >/dev/null 2>&1 || { echo "no prices"; exit 0; }
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target main --latest=false \
+            --title "מחירים: ${{ matrix.chain }}" --notes "קובצי המחירים של כל סניפי הרשת. מתעדכן כל יום אוטומטית."
+          for i in 1 2 3; do gh release upload "$TAG" national/*.json.gz --clobber && break; sleep 30; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: summary-${{ matrix.chain }}
+          path: national/summary-*.json
+          if-no-files-found: ignore
+
+  merge:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: summary-*
+          path: national
+      - run: python3 scripts/merge_national.py
+      - name: Commit
+        run: |
+          git config user.name "prices-bot"
+          git config user.email "prices-bot@users.noreply.github.com"
+          git add data/national.json.gz
+          git commit -m "All stores $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3 4; do git pull --rebase origin main && git push origin main && break; sleep 20; done

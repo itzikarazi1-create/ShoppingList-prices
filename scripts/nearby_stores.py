@@ -35,7 +35,7 @@ CHAINS = {
     "SHUK_AHIR": "שוק העיר", "STOP_MARKET": "סטופ מרקט", "SUPER_PHARM": "סופר-פארם", "SUPER_YUDA": "סופר יודה",
     "SUPER_SAPIR": "סופר ספיר", "FRESH_MARKET_AND_SUPER_DOSH": "פרש מרקט / סופר דוש", "TIV_TAAM": "טיב טעם",
     "VICTORY_NEW_SOURCE": "ויקטורי", "YELLOW": "יילו (פז)", "YOHANANOF": "יוחננוף", "ZOL_VEBEGADOL": "זול ובגדול",
-    "WOLT": "וולט מרקט", "NETIV_HASED": "נתיב החסד",
+    "WOLT": "וולט מרקט", "NETIV_HASED": "נתיב החסד (בר-כל)",
 }
 
 

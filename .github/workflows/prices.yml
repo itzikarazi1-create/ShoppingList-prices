@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install "il-supermarket-scraper==1.0.8" lxml
+      - run: pip install "il-supermarket-scraper==1.1.6" lxml
       - name: Download prices and promotions
         run: |
           mkdir -p data && rm -f data/*.json.gz data/index.json   # keep all_stores.json

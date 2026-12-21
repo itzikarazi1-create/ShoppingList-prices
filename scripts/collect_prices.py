@@ -152,11 +152,16 @@ def update_history(key, items, today):
 
 def main():
     stores = json.load(open(os.path.join(os.path.dirname(__file__), "stores.json")))
+    try:   # the city of each store, for the app's store list (grouped by city)
+        cities = {s["key"]: s.get("city", "") for s in json.load(open(f"{OUT}/all_stores.json"))["stores"]}
+    except Exception:
+        cities = {}
     os.makedirs(OUT, exist_ok=True)
     index = []
     for s in stores:
         key = f"{s['scraper']}_{s['store_id']}"
         entry = {"key": key, **s}
+        entry.setdefault("city", cities.get(key, ""))
         data = {"store": s, "updated": time.strftime("%Y-%m-%d %H:%M", time.gmtime()), "items": {}, "promos": []}
         for kind, parse, field in (("PRICE_FULL_FILE", parse_prices, "items"),
                                    ("PROMO_FULL_FILE", parse_promos, "promos")):
