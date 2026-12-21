@@ -70,16 +70,25 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
+      # The latest main, not the commit that started the run: another run may have saved the list since.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/download-artifact@v4
         with:
           pattern: summary-*
           path: national
-      - run: python3 scripts/merge_national.py
-      - name: Commit
+      - name: Merge and commit
         run: |
           git config user.name "prices-bot"
           git config user.email "prices-bot@users.noreply.github.com"
-          git add data/national.json.gz
-          git commit -m "All stores $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
-          for i in 1 2 3 4; do git pull --rebase origin main && git push origin main && break; sleep 20; done
+          # Merged again on top of whatever is newest, until the push goes through.
+          for i in 1 2 3 4 5; do
+            git fetch origin main && git reset --hard origin/main
+            python3 scripts/merge_national.py
+            git add data/national.json.gz
+            git commit -m "All stores $(date -u +%F)" || { echo "nothing to commit"; exit 0; }
+            git push origin main && exit 0
+            sleep 20
+          done
+          echo "could not save the list"; exit 1
