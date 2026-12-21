@@ -95,6 +95,15 @@ def main():
                               "city": clean_city(s.get("city", ""), names)}
                 found[key]["near"] = near(s, found[key]["city"])
     os.makedirs("data", exist_ok=True)
+    # A chain whose site did not answer this time keeps its stores from last time (sites fail often).
+    try:
+        got = {s["scraper"] for s in found.values()}
+        old = [s for s in json.load(open("data/all_stores.json"))["stores"] if s["scraper"] not in got]
+        for s in old:
+            found[s["key"]] = s
+        print(f"kept {len(old)} stores of chains that did not answer: {sorted({s['scraper'] for s in old})}")
+    except Exception as e:
+        print("no previous list:", e)
     out = sorted(found.values(), key=lambda s: (not s["near"], s["chain"], s["city"], s["name"]))
     json.dump({"updated": time.strftime("%Y-%m-%d %H:%M", time.gmtime()), "stores": out},
               open("data/all_stores.json", "w"), ensure_ascii=False, indent=1)
