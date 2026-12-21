@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20 03:22",
+ "updated": "2026-12-21 20:52",
  "stores": [
+  {
+   "key": "DOR_ALON_906",
+   "scraper": "DOR_ALON",
+   "store_id": "906",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נתב\"ג",
+   "address": "בכיכר ליד טרמינל 2 מזרחית לשדה",
+   "city": "לוד",
+   "near": true
+  },
   {
    "key": "WOLT_1",
    "scraper": "WOLT",
@@ -29,6 +39,26 @@
    "name": "מודיעין ישפרו",
    "address": "שדרות המלאכות 12",
    "city": "מודיעין-מכבים-רעות",
+   "near": true
+  },
+  {
+   "key": "YOHANANOF_17",
+   "scraper": "YOHANANOF",
+   "store_id": "17",
+   "chain": "יוחננוף",
+   "name": "מודיעין ישפרו",
+   "address": "",
+   "city": "",
+   "near": true
+  },
+  {
+   "key": "YOHANANOF_18",
+   "scraper": "YOHANANOF",
+   "store_id": "18",
+   "chain": "יוחננוף",
+   "name": "מודיעין כרמים",
+   "address": "",
+   "city": "",
    "near": true
   },
   {
@@ -72,6 +102,46 @@
    "near": true
   },
   {
+   "key": "CITY_MARKET_SHOPS_68",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "68",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט רפאל שלמה חי שיווק בע\"מ, לוי אשכול 100 מודיעין",
+   "address": "",
+   "city": "unknown",
+   "near": true
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_71",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "71",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "גולדה מאיר מודיעין",
+   "address": "לוי אשכול 100",
+   "city": "",
+   "near": true
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_78",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "78",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "חיים ויצמן מודיעין",
+   "address": "חיים ויצמן 8",
+   "city": "",
+   "near": true
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_4",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "4",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "יצחק שמיר מודיעין",
+   "address": "יצחק שמיר 9",
+   "city": "מודיעין-מכבים-רעות",
+   "near": true
+  },
+  {
    "key": "KESHET_105",
    "scraper": "KESHET",
    "store_id": "105",
@@ -79,36 +149,6 @@
    "name": "קולינריק מודיעין",
    "address": "דם המכבים 38",
    "city": "",
-   "near": true
-  },
-  {
-   "key": "RAMI_LEVY_42",
-   "scraper": "RAMI_LEVY",
-   "store_id": "42",
-   "chain": "רמי לוי",
-   "name": "לוד",
-   "address": "שד הציונות 1",
-   "city": "לוד",
-   "near": true
-  },
-  {
-   "key": "RAMI_LEVY_25",
-   "scraper": "RAMI_LEVY",
-   "store_id": "25",
-   "chain": "רמי לוי",
-   "name": "מודעין ישפרו",
-   "address": "החרט 1 מרכז עינב ישפרו",
-   "city": "מודיעין-מכבים-רעות",
-   "near": true
-  },
-  {
-   "key": "RAMI_LEVY_10",
-   "scraper": "RAMI_LEVY",
-   "store_id": "10",
-   "chain": "רמי לוי",
-   "name": "מודיעין חדש",
-   "address": "א.ת שילת",
-   "city": "שילת",
    "near": true
   },
   {
@@ -1059,6 +1099,1566 @@
    "name": "שדרות - קופנהגן",
    "address": "קופנהגן 1",
    "city": "שדרות",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_935",
+   "scraper": "DOR_ALON",
+   "store_id": "935",
+   "chain": "דור אלון (AM:PM)",
+   "name": "לטרון",
+   "address": "מחלף לטרון, מוזיאן השיריון, כביש 3",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_878",
+   "scraper": "DOR_ALON",
+   "store_id": "878",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מחסייה",
+   "address": "בכניסה למושב מחסייה ליד בית שמש",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_416",
+   "scraper": "DOR_ALON",
+   "store_id": "416",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מרקט קרית טבעון",
+   "address": "יהודה הנשיא 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_832",
+   "scraper": "DOR_ALON",
+   "store_id": "832",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ציפורית",
+   "address": "על כביש 77 בין צומת המוביל לצומת גולני",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_651",
+   "scraper": "DOR_ALON",
+   "store_id": "651",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אורים",
+   "address": "כביש 241, 9 ק\"מ דרומית לאופקים",
+   "city": "אורים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_719",
+   "scraper": "DOR_ALON",
+   "store_id": "719",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אחיטוב",
+   "address": "מושב אחיטוב",
+   "city": "אחיטוב",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_969",
+   "scraper": "DOR_ALON",
+   "store_id": "969",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אילות",
+   "address": "קיבוץ אילות אחרי המחסום ביציאה מאילת 08-",
+   "city": "אילת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_650",
+   "scraper": "DOR_ALON",
+   "store_id": "650",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אלומות",
+   "address": "כביש 92, צומת אלומות",
+   "city": "אלומות",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_976",
+   "scraper": "DOR_ALON",
+   "store_id": "976",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אלון הרכבת ב\"ש",
+   "address": "יהושע הצורף 4 באר שבע",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_918",
+   "scraper": "DOR_ALON",
+   "store_id": "918",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בית דגן",
+   "address": "צומת בית דגון, כביש 44- ת.ד.34 נתב\"ג 701",
+   "city": "בית דגן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_706",
+   "scraper": "DOR_ALON",
+   "store_id": "706",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בית יהושוע",
+   "address": "מושב בית יהושוע",
+   "city": "בית יהושע",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_645",
+   "scraper": "DOR_ALON",
+   "store_id": "645",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בית קשת",
+   "address": "צומת גולני דרומה-בית ספר כדורי",
+   "city": "בית קשת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_652",
+   "scraper": "DOR_ALON",
+   "store_id": "652",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בית השיטה מיני סופר",
+   "address": "כביש 71, צומת קיבוץ בית השיטה",
+   "city": "בית שאן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_808",
+   "scraper": "DOR_ALON",
+   "store_id": "808",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בני דרור",
+   "address": "צומת בני דרור, ליד קניון דרורים",
+   "city": "בני דרור",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_834",
+   "scraper": "DOR_ALON",
+   "store_id": "834",
+   "chain": "דור אלון (AM:PM)",
+   "name": "בנימינה מערב",
+   "address": "שכונת הרכבת , כניסה מערבית בנימינה",
+   "city": "בנימינה-גבעת עדה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_723",
+   "scraper": "DOR_ALON",
+   "store_id": "723",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ברור חיל",
+   "address": "קיבוץ ברור חיל",
+   "city": "ברור חיל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_579",
+   "scraper": "DOR_ALON",
+   "store_id": "579",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM הקוממיות 16",
+   "address": "הקוממיות 16",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_595",
+   "scraper": "DOR_ALON",
+   "store_id": "595",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PMזבוטינסקי בת ים",
+   "address": "זבוטינסקי 2 בת ים",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_529",
+   "scraper": "DOR_ALON",
+   "store_id": "529",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm בן גוריון",
+   "address": "בן גוריון 119",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_571",
+   "scraper": "DOR_ALON",
+   "store_id": "571",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pmבן גוריון בת ים",
+   "address": "בן גוריון 47",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_928",
+   "scraper": "DOR_ALON",
+   "store_id": "928",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גאליה",
+   "address": "מושב גאליה,כביש רחובות יבנה",
+   "city": "גאליה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_905",
+   "scraper": "DOR_ALON",
+   "store_id": "905",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גבים",
+   "address": "צומת גבים כביש 34 ליד קיבוץ גבים",
+   "city": "גבים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_727",
+   "scraper": "DOR_ALON",
+   "store_id": "727",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גבע כרמל",
+   "address": "קיבוץ גבע כרמל",
+   "city": "גבע כרמל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_661",
+   "scraper": "DOR_ALON",
+   "store_id": "661",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גבעת עוז",
+   "address": "כביש מס 65",
+   "city": "גבעת עוז",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_401",
+   "scraper": "DOR_ALON",
+   "store_id": "401",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PMדרך השלום",
+   "address": "דרך השלום 53",
+   "city": "גבעתיים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_556",
+   "scraper": "DOR_ALON",
+   "store_id": "556",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am- pm עליית הנוער",
+   "address": "עליית הנוער 27",
+   "city": "גבעתיים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_531",
+   "scraper": "DOR_ALON",
+   "store_id": "531",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pmכצנלסון גבעתיים",
+   "address": "כצנלסון 129",
+   "city": "גבעתיים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_725",
+   "scraper": "DOR_ALON",
+   "store_id": "725",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גונן",
+   "address": "קיבוץ גונן",
+   "city": "גונן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_903",
+   "scraper": "DOR_ALON",
+   "store_id": "903",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גן יבנה",
+   "address": "כביש אשקלון ת\"א- מספר4",
+   "city": "גן יבנה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_733",
+   "scraper": "DOR_ALON",
+   "store_id": "733",
+   "chain": "דור אלון (AM:PM)",
+   "name": "דוכן גן שמואל",
+   "address": "קיבוץ גן שמואל",
+   "city": "גן שמואל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_734",
+   "scraper": "DOR_ALON",
+   "store_id": "734",
+   "chain": "דור אלון (AM:PM)",
+   "name": "דוכן גן שמואל משלוחי",
+   "address": "h",
+   "city": "גן שמואל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_648",
+   "scraper": "DOR_ALON",
+   "store_id": "648",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גשר הזיו",
+   "address": "כביש נהריה ראש הנקרה, כביש מס' 4",
+   "city": "גשר הזיו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_927",
+   "scraper": "DOR_ALON",
+   "store_id": "927",
+   "chain": "דור אלון (AM:PM)",
+   "name": "דבירה",
+   "address": "צומת דבירה",
+   "city": "דביר",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_707",
+   "scraper": "DOR_ALON",
+   "store_id": "707",
+   "chain": "דור אלון (AM:PM)",
+   "name": "דגניה א",
+   "address": "קיבות דגניה",
+   "city": "דגניה א'",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_804",
+   "scraper": "DOR_ALON",
+   "store_id": "804",
+   "chain": "דור אלון (AM:PM)",
+   "name": "האון -תפעול",
+   "address": "קיבוץ האון",
+   "city": "האון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_912",
+   "scraper": "DOR_ALON",
+   "store_id": "912",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גן הצפון",
+   "address": "בין צומת מצודות לצומת הבניאס כ.99",
+   "city": "הגושרים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_921",
+   "scraper": "DOR_ALON",
+   "store_id": "921",
+   "chain": "דור אלון (AM:PM)",
+   "name": "הזורע",
+   "address": "כניסה לקיבוץ הזורע ,כביש 66",
+   "city": "הזורע",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_710",
+   "scraper": "DOR_ALON",
+   "store_id": "710",
+   "chain": "דור אלון (AM:PM)",
+   "name": "העוגן",
+   "address": "קיבוץ העוגן",
+   "city": "העוגן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_545",
+   "scraper": "DOR_ALON",
+   "store_id": "545",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm הנשיא הרצליה",
+   "address": "הנשיא יצחק בן צבי 75",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_537",
+   "scraper": "DOR_ALON",
+   "store_id": "537",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm סוקולוב הרצליה",
+   "address": "סוקולוב 10",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_594",
+   "scraper": "DOR_ALON",
+   "store_id": "594",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AMPM חדרה",
+   "address": "הרברט סמואל 1 חדרה",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_968",
+   "scraper": "DOR_ALON",
+   "store_id": "968",
+   "chain": "דור אלון (AM:PM)",
+   "name": "חדרה מזרח",
+   "address": "רח' צהל 77 חדרה, ליד מכבי אש",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_992",
+   "scraper": "DOR_ALON",
+   "store_id": "992",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עוקף חדרה",
+   "address": "כביש עוקף חדרה (לכיוון צפון וכביש 6)",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_914",
+   "scraper": "DOR_ALON",
+   "store_id": "914",
+   "chain": "דור אלון (AM:PM)",
+   "name": "חוקוק",
+   "address": "כביש 90, בין צומת מגדל לצומת כפר נחום, ח",
+   "city": "חוקוק",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_596",
+   "scraper": "DOR_ALON",
+   "store_id": "596",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM אילנות חיפה",
+   "address": "אילנות 2 חיפה",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_580",
+   "scraper": "DOR_ALON",
+   "store_id": "580",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM דניה",
+   "address": "אנטוורפן 56",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_403",
+   "scraper": "DOR_ALON",
+   "store_id": "403",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM המושבה הגרמנית",
+   "address": "בן גוריון 6",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_404",
+   "scraper": "DOR_ALON",
+   "store_id": "404",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PMאח\"י אילת חיפה",
+   "address": "אח\"י אילת 22",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_581",
+   "scraper": "DOR_ALON",
+   "store_id": "581",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm-העצמאות",
+   "address": "עצמאות 61",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_591",
+   "scraper": "DOR_ALON",
+   "store_id": "591",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מוריה חיפה AM-PM",
+   "address": "שדרות מוריה 128 - חיפה",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_820",
+   "scraper": "DOR_ALON",
+   "store_id": "820",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עוקף קריות",
+   "address": "רח המלאכה 2",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_823",
+   "scraper": "DOR_ALON",
+   "store_id": "823",
+   "chain": "דור אלון (AM:PM)",
+   "name": "שערי הצפון",
+   "address": "דרך חיפה 52",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_933",
+   "scraper": "DOR_ALON",
+   "store_id": "933",
+   "chain": "דור אלון (AM:PM)",
+   "name": "גני חוגה",
+   "address": "צומת חמדיה (הגשר הרומי)",
+   "city": "חמדיה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_853",
+   "scraper": "DOR_ALON",
+   "store_id": "853",
+   "chain": "דור אלון (AM:PM)",
+   "name": "חריש",
+   "address": "דרך ארץ 2 קניון חנן מור",
+   "city": "חריש",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_599",
+   "scraper": "DOR_ALON",
+   "store_id": "599",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM טירת הכרמל",
+   "address": "מנחם בגין 53",
+   "city": "טירת כרמל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_961",
+   "scraper": "DOR_ALON",
+   "store_id": "961",
+   "chain": "דור אלון (AM:PM)",
+   "name": "טל שחר",
+   "address": "כביש 3, צומת טל שחר",
+   "city": "טל שחר",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_951",
+   "scraper": "DOR_ALON",
+   "store_id": "951",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מתנ\"ח יבנה",
+   "address": "מחלף יבנה, כביש מס' 4 שידלובסקי",
+   "city": "יבנה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_901",
+   "scraper": "DOR_ALON",
+   "store_id": "901",
+   "chain": "דור אלון (AM:PM)",
+   "name": "יד נתן",
+   "address": "כביש 35 כניסה לקיבוץ יד נתן",
+   "city": "יד נתן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_548",
+   "scraper": "DOR_ALON",
+   "store_id": "548",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm נווה מונסון",
+   "address": "רחוב השקד 30",
+   "city": "יהוד-מונוסון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_852",
+   "scraper": "DOR_ALON",
+   "store_id": "852",
+   "chain": "דור אלון (AM:PM)",
+   "name": "יזרעאל",
+   "address": "כביש מספר 675 בכניסה לקיבוץ יזרעאל",
+   "city": "יזרעאל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_644",
+   "scraper": "DOR_ALON",
+   "store_id": "644",
+   "chain": "דור אלון (AM:PM)",
+   "name": "יסעור",
+   "address": "קיבוץ יסעור כביש 70 ד.נ משגב",
+   "city": "יסעור",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_955",
+   "scraper": "DOR_ALON",
+   "store_id": "955",
+   "chain": "דור אלון (AM:PM)",
+   "name": "יקום",
+   "address": "תחנת דלק דור  יקום",
+   "city": "יקום",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_870",
+   "scraper": "DOR_ALON",
+   "store_id": "870",
+   "chain": "דור אלון (AM:PM)",
+   "name": "יקנעם",
+   "address": "התנופה 2",
+   "city": "יקנעם מושבה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_801",
+   "scraper": "DOR_ALON",
+   "store_id": "801",
+   "chain": "דור אלון (AM:PM)",
+   "name": "הרכבים ירושלים",
+   "address": "רח' הרכבים 5 א.ת. תלפיות ירושלים",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_722",
+   "scraper": "DOR_ALON",
+   "store_id": "722",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ישרש",
+   "address": "מושב ישרש",
+   "city": "ישרש",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_824",
+   "scraper": "DOR_ALON",
+   "store_id": "824",
+   "chain": "דור אלון (AM:PM)",
+   "name": "דוכן צמח",
+   "address": "צומת צמח מרכז מסחרי",
+   "city": "כנרת מושבה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_702",
+   "scraper": "DOR_ALON",
+   "store_id": "702",
+   "chain": "דור אלון (AM:PM)",
+   "name": "כפר הנשיא",
+   "address": "קיבוץ כפר הנשיא",
+   "city": "כפר הנשיא",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_952",
+   "scraper": "DOR_ALON",
+   "store_id": "952",
+   "chain": "דור אלון (AM:PM)",
+   "name": "כפר טרומן",
+   "address": "צומת כביש 453",
+   "city": "כפר טרומן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_582",
+   "scraper": "DOR_ALON",
+   "store_id": "582",
+   "chain": "דור אלון (AM:PM)",
+   "name": "טשרניחובסקי כ\"ס",
+   "address": "טשרניחובסקי 24",
+   "city": "כפר סבא",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_958",
+   "scraper": "DOR_ALON",
+   "store_id": "958",
+   "chain": "דור אלון (AM:PM)",
+   "name": "כפר סבא",
+   "address": "תעש 1, כפר סבא",
+   "city": "כפר סבא",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_653",
+   "scraper": "DOR_ALON",
+   "store_id": "653",
+   "chain": "דור אלון (AM:PM)",
+   "name": "כפר-עזה",
+   "address": "קיבוץ כפר עזה כביש 232",
+   "city": "כפר עזה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_910",
+   "scraper": "DOR_ALON",
+   "store_id": "910",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עין איילה צ.עופר",
+   "address": "צומת עופר, כניסה למושב כרם מהרל (עין איי",
+   "city": "כרם מהר\"ל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_654",
+   "scraper": "DOR_ALON",
+   "store_id": "654",
+   "chain": "דור אלון (AM:PM)",
+   "name": "להב",
+   "address": "להבים-שוקת-כביש 31",
+   "city": "להב",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_647",
+   "scraper": "DOR_ALON",
+   "store_id": "647",
+   "chain": "דור אלון (AM:PM)",
+   "name": "להבות חביבה",
+   "address": "כביש 581 בין צומת הרוא\"ה וצומת ברקאי",
+   "city": "להבות חביבה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_717",
+   "scraper": "DOR_ALON",
+   "store_id": "717",
+   "chain": "דור אלון (AM:PM)",
+   "name": "לכיש",
+   "address": "מושב לכיש",
+   "city": "לכיש",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_730",
+   "scraper": "DOR_ALON",
+   "store_id": "730",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מגדים",
+   "address": "מושב מגדים",
+   "city": "מגדים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_948",
+   "scraper": "DOR_ALON",
+   "store_id": "948",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מגל מזרח",
+   "address": "כביש 6 לכיוון צפון",
+   "city": "מגל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_947",
+   "scraper": "DOR_ALON",
+   "store_id": "947",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מגל מערב",
+   "address": "כביש 6 לכיוון דרום",
+   "city": "מגל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_860",
+   "scraper": "DOR_ALON",
+   "store_id": "860",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מזרע",
+   "address": "בכניסה לקיבוץ מזרע",
+   "city": "מזרע",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_721",
+   "scraper": "DOR_ALON",
+   "store_id": "721",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מכמורת",
+   "address": "מושב מכמורת",
+   "city": "מכמורת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_711",
+   "scraper": "DOR_ALON",
+   "store_id": "711",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מעוז חיים",
+   "address": "קיבוץ מעוז חיים",
+   "city": "מעוז חיים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_922",
+   "scraper": "DOR_ALON",
+   "store_id": "922",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מענית",
+   "address": "כביש 574  בכניסה לקיבוץ מענית",
+   "city": "מענית",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_811",
+   "scraper": "DOR_ALON",
+   "store_id": "811",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מצפה רמון",
+   "address": "הר קטום 1 בכניסה למצפה רמון - 98",
+   "city": "מצפה רמון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_655",
+   "scraper": "DOR_ALON",
+   "store_id": "655",
+   "chain": "דור אלון (AM:PM)",
+   "name": "משמר השרון",
+   "address": "צ.העוגן כביש 4 קיבוץ משמר השרון",
+   "city": "משמר השרון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_904",
+   "scraper": "DOR_ALON",
+   "store_id": "904",
+   "chain": "דור אלון (AM:PM)",
+   "name": "משען",
+   "address": "כביש אשקלון קרית גת 35",
+   "city": "משען",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_902",
+   "scraper": "DOR_ALON",
+   "store_id": "902",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נגבה",
+   "address": "כביש 3    מול בסיס ג'וליס",
+   "city": "נגבה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_861",
+   "scraper": "DOR_ALON",
+   "store_id": "861",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נהורה",
+   "address": "כביש 352 בכניסה למושב נהורה",
+   "city": "נהורה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_724",
+   "scraper": "DOR_ALON",
+   "store_id": "724",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נהלל",
+   "address": "מושב נהלל",
+   "city": "נהלל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_978",
+   "scraper": "DOR_ALON",
+   "store_id": "978",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נוה ירק",
+   "address": "כניסה למושב נווה ירק, כביש מספר 40",
+   "city": "נווה ירק",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_709",
+   "scraper": "DOR_ALON",
+   "store_id": "709",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נווה ירק מושב",
+   "address": "מושב נווה ירק",
+   "city": "נווה ירק",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_726",
+   "scraper": "DOR_ALON",
+   "store_id": "726",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נורדיה",
+   "address": "מושב נורדיה",
+   "city": "נורדיה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_839",
+   "scraper": "DOR_ALON",
+   "store_id": "839",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ניר בנים",
+   "address": "מושב ניר בנים",
+   "city": "ניר בנים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_551",
+   "scraper": "DOR_ALON",
+   "store_id": "551",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm הדר נס ציונה",
+   "address": "השייטת 4",
+   "city": "נס ציונה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_908",
+   "scraper": "DOR_ALON",
+   "store_id": "908",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נס ציונה",
+   "address": "רח וייצמן 37 דרומית לקניותר",
+   "city": "נס ציונה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_940",
+   "scraper": "DOR_ALON",
+   "store_id": "940",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נען מזרח",
+   "address": "כביש 6 בין מחלף נשרים למחלף מסמיה",
+   "city": "נען",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_941",
+   "scraper": "DOR_ALON",
+   "store_id": "941",
+   "chain": "דור אלון (AM:PM)",
+   "name": "נען מערב",
+   "address": "כביש 6 בין מסמיה למחלף נשרים",
+   "city": "נען",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_807",
+   "scraper": "DOR_ALON",
+   "store_id": "807",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עיר ימים נתניה",
+   "address": "דרך בן גוריון 172 נתניה",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_911",
+   "scraper": "DOR_ALON",
+   "store_id": "911",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עין כרמל",
+   "address": "כניסה לקיבוץ עין כרמל-מול נחל מערות",
+   "city": "עין כרמל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_656",
+   "scraper": "DOR_ALON",
+   "store_id": "656",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עין שמר",
+   "address": "צומת כרכור ליד פרדס חנה כביש 65",
+   "city": "עין שמר",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_668",
+   "scraper": "DOR_ALON",
+   "store_id": "668",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עין שמר משלוחים",
+   "address": "h",
+   "city": "עין שמר",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_657",
+   "scraper": "DOR_ALON",
+   "store_id": "657",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עינת",
+   "address": "כביש 444, קיבוץ עינת",
+   "city": "עינת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_649",
+   "scraper": "DOR_ALON",
+   "store_id": "649",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עינת -ב מרכולית",
+   "address": "כביש 444, קיבוץ עינת",
+   "city": "עינת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_666",
+   "scraper": "DOR_ALON",
+   "store_id": "666",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עינת מ.ס",
+   "address": "קיבוץ עינת",
+   "city": "עינת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_960",
+   "scraper": "DOR_ALON",
+   "store_id": "960",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עכו",
+   "address": "כביש עכו-חיפה, כביש מס' 4 א.ת. עכו ליד צ",
+   "city": "עכו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_843",
+   "scraper": "DOR_ALON",
+   "store_id": "843",
+   "chain": "דור אלון (AM:PM)",
+   "name": "עמיעד",
+   "address": "כניסה לקיבוץ עמיעד",
+   "city": "עמיעד",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_949",
+   "scraper": "DOR_ALON",
+   "store_id": "949",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ערד",
+   "address": "דרך חברון 140 כניסה צפונית לערד",
+   "city": "ערד",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_814",
+   "scraper": "DOR_ALON",
+   "store_id": "814",
+   "chain": "דור אלון (AM:PM)",
+   "name": "ד\"ש פ\"ת",
+   "address": "רח' דנמרק 1 פתח תקוה (בי\"ח בלינסון)",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_944",
+   "scraper": "DOR_ALON",
+   "store_id": "944",
+   "chain": "דור אלון (AM:PM)",
+   "name": "פתחיה",
+   "address": "כביש 44, מחלף רמלה לכיוון צומת נחשון, סמ",
+   "city": "פתחיה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_815",
+   "scraper": "DOR_ALON",
+   "store_id": "815",
+   "chain": "דור אלון (AM:PM)",
+   "name": "צוקים",
+   "address": "כביש מס' 90 (כביש הערבה) בין עין יהב לכו",
+   "city": "צוקים",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_913",
+   "scraper": "DOR_ALON",
+   "store_id": "913",
+   "chain": "דור אלון (AM:PM)",
+   "name": "צפת",
+   "address": "רחוב נוף הגליל , צפת",
+   "city": "צפת",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_583",
+   "scraper": "DOR_ALON",
+   "store_id": "583",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM קריית אונו",
+   "address": "שלמה המלך 40",
+   "city": "קרית אונו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_402",
+   "scraper": "DOR_ALON",
+   "store_id": "402",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PMקרית ביאליק",
+   "address": "נעמי שמר 10",
+   "city": "קרית ביאליק",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_415",
+   "scraper": "DOR_ALON",
+   "store_id": "415",
+   "chain": "דור אלון (AM:PM)",
+   "name": "מוצקין מרקט",
+   "address": "שושנה דמרי 4",
+   "city": "קרית מוצקין",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_658",
+   "scraper": "DOR_ALON",
+   "store_id": "658",
+   "chain": "דור אלון (AM:PM)",
+   "name": "צומת הגומא",
+   "address": "כביש 90, צומת הגומא - ת.ד. 518 קרית שמונ",
+   "city": "קרית שמונה",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_597",
+   "scraper": "DOR_ALON",
+   "store_id": "597",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AM-PM נרקיסים",
+   "address": "שדרות ירושלים 155",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_576",
+   "scraper": "DOR_ALON",
+   "store_id": "576",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AMPM ארלוזורוב 52",
+   "address": "ארלוזורוב 52",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_564",
+   "scraper": "DOR_ALON",
+   "store_id": "564",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm אבא הלל",
+   "address": "אבא הלל 25",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_517",
+   "scraper": "DOR_ALON",
+   "store_id": "517",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm זבוטינסקי ר\"ג",
+   "address": "זבוטינסקי 86",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_536",
+   "scraper": "DOR_ALON",
+   "store_id": "536",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pmזבוטינסקי 44",
+   "address": "זבוטינסקי 44",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_549",
+   "scraper": "DOR_ALON",
+   "store_id": "549",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm הוד השרון",
+   "address": "סוקולוב 11",
+   "city": "רמת השרון",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_871",
+   "scraper": "DOR_ALON",
+   "store_id": "871",
+   "chain": "דור אלון (AM:PM)",
+   "name": "רמת רחל",
+   "address": "קיבוץ רמת רחל",
+   "city": "רמת רחל",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_715",
+   "scraper": "DOR_ALON",
+   "store_id": "715",
+   "chain": "דור אלון (AM:PM)",
+   "name": "שדי חמד-מושב",
+   "address": "מושב שדי חמד",
+   "city": "שדי חמד",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_930",
+   "scraper": "DOR_ALON",
+   "store_id": "930",
+   "chain": "דור אלון (AM:PM)",
+   "name": "תדהר",
+   "address": "בכניסה למושב תדהר כביש 25",
+   "city": "תדהר",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_577",
+   "scraper": "DOR_ALON",
+   "store_id": "577",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AMPM אלנבי 56",
+   "address": "אלנבי 56 תל אביב",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_578",
+   "scraper": "DOR_ALON",
+   "store_id": "578",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AMPM הקסטל",
+   "address": "אבן גבירול 161",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_560",
+   "scraper": "DOR_ALON",
+   "store_id": "560",
+   "chain": "דור אלון (AM:PM)",
+   "name": "AMPMיהודה הלוי",
+   "address": "יהודה הלוי 114",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_507",
+   "scraper": "DOR_ALON",
+   "store_id": "507",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm 24 שנקין",
+   "address": "שנקין 24",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_508",
+   "scraper": "DOR_ALON",
+   "store_id": "508",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm אבן גבירול",
+   "address": "אבן גבירול 14",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_503",
+   "scraper": "DOR_ALON",
+   "store_id": "503",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm ארלוזרוב",
+   "address": "דיזנגוף 193",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_534",
+   "scraper": "DOR_ALON",
+   "store_id": "534",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm בוגרשוב",
+   "address": "בוגרשוב 49",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_501",
+   "scraper": "DOR_ALON",
+   "store_id": "501",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm בן יהודה 30",
+   "address": "בן יהודה 30",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_524",
+   "scraper": "DOR_ALON",
+   "store_id": "524",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm בן יהודה 61",
+   "address": "בן יהודה 61",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_544",
+   "scraper": "DOR_ALON",
+   "store_id": "544",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm ברודצקי",
+   "address": "ברודצקי 15",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_514",
+   "scraper": "DOR_ALON",
+   "store_id": "514",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm גורדון",
+   "address": "דיזנגוף 136",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_563",
+   "scraper": "DOR_ALON",
+   "store_id": "563",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm החשמונאים",
+   "address": "החשמונאים 105",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_558",
+   "scraper": "DOR_ALON",
+   "store_id": "558",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm המלכות",
+   "address": "הרוגי המלכות 9 שיכון דן",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_511",
+   "scraper": "DOR_ALON",
+   "store_id": "511",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm הרצל",
+   "address": "הרצל 91,עובר להרצל 114)",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_554",
+   "scraper": "DOR_ALON",
+   "store_id": "554",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm ווינשל",
+   "address": "וינשל 6",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_518",
+   "scraper": "DOR_ALON",
+   "store_id": "518",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm זבוטינסקי ת\"א",
+   "address": "אבן גבירול 136",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_509",
+   "scraper": "DOR_ALON",
+   "store_id": "509",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm זמנהוף",
+   "address": "קינג גורג 99",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_540",
+   "scraper": "DOR_ALON",
+   "store_id": "540",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm טברסקי",
+   "address": "יצחק שדה 35",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_533",
+   "scraper": "DOR_ALON",
+   "store_id": "533",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm י.ל פרץ",
+   "address": "י.ל פרץ 29",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_512",
+   "scraper": "DOR_ALON",
+   "store_id": "512",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm כל-בו שלום",
+   "address": "אחד העם 9",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_510",
+   "scraper": "DOR_ALON",
+   "store_id": "510",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm לינקולן",
+   "address": "לינקולן 9",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_504",
+   "scraper": "DOR_ALON",
+   "store_id": "504",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm נורדאו",
+   "address": "בן יהודה 195",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_519",
+   "scraper": "DOR_ALON",
+   "store_id": "519",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm נחלת יצחק",
+   "address": "נחלת יצחק",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_513",
+   "scraper": "DOR_ALON",
+   "store_id": "513",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm פרנקל",
+   "address": "פרנקל 15",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_566",
+   "scraper": "DOR_ALON",
+   "store_id": "566",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm קהילת סלוניקי",
+   "address": "קהילת סלוניקי 11",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_506",
+   "scraper": "DOR_ALON",
+   "store_id": "506",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm קינג גורג",
+   "address": "קינג גורג 24",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_542",
+   "scraper": "DOR_ALON",
+   "store_id": "542",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm שד יהודית",
+   "address": "שד יהודית 16",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_535",
+   "scraper": "DOR_ALON",
+   "store_id": "535",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pm שנקין59",
+   "address": "שנקין 59",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_505",
+   "scraper": "DOR_ALON",
+   "store_id": "505",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pmאלנבי",
+   "address": "אלנבי 115",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_568",
+   "scraper": "DOR_ALON",
+   "store_id": "568",
+   "chain": "דור אלון (AM:PM)",
+   "name": "Am-pmאלנבי 69",
+   "address": "אלנבי 69",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_850",
+   "scraper": "DOR_ALON",
+   "store_id": "850",
+   "chain": "דור אלון (AM:PM)",
+   "name": "אביב דרך נמיר",
+   "address": "דרך נמיר 301 תל אביב",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_925",
+   "scraper": "DOR_ALON",
+   "store_id": "925",
+   "chain": "דור אלון (AM:PM)",
+   "name": "תל יצחק",
+   "address": "בכניסה לקיבוץ תל יצחק בין צומת בני דרור",
+   "city": "תל יצחק",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_981",
+   "scraper": "DOR_ALON",
+   "store_id": "981",
+   "chain": "דור אלון (AM:PM)",
+   "name": "תל מונד",
+   "address": "רח' הדקל 8 תל מונד",
+   "city": "תל מונד",
    "near": false
   },
   {
@@ -2292,6 +3892,506 @@
    "near": false
   },
   {
+   "key": "YOHANANOF_15",
+   "scraper": "YOHANANOF",
+   "store_id": "15",
+   "chain": "יוחננוף",
+   "name": "אור יהודה",
+   "address": "רחוב הפלדה 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_19",
+   "scraper": "YOHANANOF",
+   "store_id": "19",
+   "chain": "יוחננוף",
+   "name": "אור יהודה גדול",
+   "address": "אור יהודה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_59",
+   "scraper": "YOHANANOF",
+   "store_id": "59",
+   "chain": "יוחננוף",
+   "name": "אור עקיבא -שקמים",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_8",
+   "scraper": "YOHANANOF",
+   "store_id": "8",
+   "chain": "יוחננוף",
+   "name": "אחד העם",
+   "address": "רחוב אחד העם 19",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_33",
+   "scraper": "YOHANANOF",
+   "store_id": "33",
+   "chain": "יוחננוף",
+   "name": "איירפורט סיטי",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_5",
+   "scraper": "YOHANANOF",
+   "store_id": "5",
+   "chain": "יוחננוף",
+   "name": "אשדוד",
+   "address": "זבוטינסקי 27, סטאר סנטר",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_48",
+   "scraper": "YOHANANOF",
+   "store_id": "48",
+   "chain": "יוחננוף",
+   "name": "אשדות יעקב",
+   "address": "אשדות יעקב",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_41",
+   "scraper": "YOHANANOF",
+   "store_id": "41",
+   "chain": "יוחננוף",
+   "name": "אשקלון ברנע",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_40",
+   "scraper": "YOHANANOF",
+   "store_id": "40",
+   "chain": "יוחננוף",
+   "name": "באר שבע",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_4",
+   "scraper": "YOHANANOF",
+   "store_id": "4",
+   "chain": "יוחננוף",
+   "name": "בילו",
+   "address": "צומת ביל\"ו",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_60",
+   "scraper": "YOHANANOF",
+   "store_id": "60",
+   "chain": "יוחננוף",
+   "name": "בית שאן",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_32",
+   "scraper": "YOHANANOF",
+   "store_id": "32",
+   "chain": "יוחננוף",
+   "name": "בן צבי תל אביב",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_29",
+   "scraper": "YOHANANOF",
+   "store_id": "29",
+   "chain": "יוחננוף",
+   "name": "בת ים",
+   "address": "בת ים",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_52",
+   "scraper": "YOHANANOF",
+   "store_id": "52",
+   "chain": "יוחננוף",
+   "name": "גדרה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_152",
+   "scraper": "YOHANANOF",
+   "store_id": "152",
+   "chain": "יוחננוף",
+   "name": "גדרה פיק אפ",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_16",
+   "scraper": "YOHANANOF",
+   "store_id": "16",
+   "chain": "יוחננוף",
+   "name": "גן יבנה",
+   "address": "דרך מנחם בגין פינת המגנים 57",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_150",
+   "scraper": "YOHANANOF",
+   "store_id": "150",
+   "chain": "יוחננוף",
+   "name": "הדרים פיקאפ",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_22",
+   "scraper": "YOHANANOF",
+   "store_id": "22",
+   "chain": "יוחננוף",
+   "name": "חדרה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_36",
+   "scraper": "YOHANANOF",
+   "store_id": "36",
+   "chain": "יוחננוף",
+   "name": "חדרה צפוני",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_73",
+   "scraper": "YOHANANOF",
+   "store_id": "73",
+   "chain": "יוחננוף",
+   "name": "חולון המרכבה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_13",
+   "scraper": "YOHANANOF",
+   "store_id": "13",
+   "chain": "יוחננוף",
+   "name": "חוצות המפרץ",
+   "address": "החרושת 10 חוצות המפרץ",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_23",
+   "scraper": "YOHANANOF",
+   "store_id": "23",
+   "chain": "יוחננוף",
+   "name": "טבריה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_38",
+   "scraper": "YOHANANOF",
+   "store_id": "38",
+   "chain": "יוחננוף",
+   "name": "טבריה תחתית",
+   "address": "יהודה הלוי 113",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_27",
+   "scraper": "YOHANANOF",
+   "store_id": "27",
+   "chain": "יוחננוף",
+   "name": "יד אליהו",
+   "address": "יגאל אלון 57",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_2",
+   "scraper": "YOHANANOF",
+   "store_id": "2",
+   "chain": "יוחננוף",
+   "name": "יוחננוף ישן",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_1",
+   "scraper": "YOHANANOF",
+   "store_id": "1",
+   "chain": "יוחננוף",
+   "name": "יוחננוף מפוח",
+   "address": "רחוב המפוח 11, אזור התעשיה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_20",
+   "scraper": "YOHANANOF",
+   "store_id": "20",
+   "chain": "יוחננוף",
+   "name": "ירושלים תלפיות",
+   "address": "האומן",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_24",
+   "scraper": "YOHANANOF",
+   "store_id": "24",
+   "chain": "יוחננוף",
+   "name": "כפר סבא",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_34",
+   "scraper": "YOHANANOF",
+   "store_id": "34",
+   "chain": "יוחננוף",
+   "name": "מבקיעים אשקלון",
+   "address": "מתחם גלובוס סנטר, מבקיעים",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_67",
+   "scraper": "YOHANANOF",
+   "store_id": "67",
+   "chain": "יוחננוף",
+   "name": "מגדל העמק",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_46",
+   "scraper": "YOHANANOF",
+   "store_id": "46",
+   "chain": "יוחננוף",
+   "name": "מישור אדומים",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_146",
+   "scraper": "YOHANANOF",
+   "store_id": "146",
+   "chain": "יוחננוף",
+   "name": "מישור אדומים פיק אפ",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_31",
+   "scraper": "YOHANANOF",
+   "store_id": "31",
+   "chain": "יוחננוף",
+   "name": "מרכז סנטרו רחובות",
+   "address": "רחובות",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_25",
+   "scraper": "YOHANANOF",
+   "store_id": "25",
+   "chain": "יוחננוף",
+   "name": "נס ציונה",
+   "address": "נס ציונה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_9",
+   "scraper": "YOHANANOF",
+   "store_id": "9",
+   "chain": "יוחננוף",
+   "name": "נתיבות",
+   "address": "רחוב בעלי המלאכה 2, א.התעשיה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_55",
+   "scraper": "YOHANANOF",
+   "store_id": "55",
+   "chain": "יוחננוף",
+   "name": "נתיבות מנהטן",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_30",
+   "scraper": "YOHANANOF",
+   "store_id": "30",
+   "chain": "יוחננוף",
+   "name": "נתניה",
+   "address": "נתניה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_50",
+   "scraper": "YOHANANOF",
+   "store_id": "50",
+   "chain": "יוחננוף",
+   "name": "נתניה הדרים",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_21",
+   "scraper": "YOHANANOF",
+   "store_id": "21",
+   "chain": "יוחננוף",
+   "name": "סגולה פתח תקווה",
+   "address": "סגולה",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_37",
+   "scraper": "YOHANANOF",
+   "store_id": "37",
+   "chain": "יוחננוף",
+   "name": "עפולה",
+   "address": "קהילת ציון 30",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_7",
+   "scraper": "YOHANANOF",
+   "store_id": "7",
+   "chain": "יוחננוף",
+   "name": "עקרון",
+   "address": "המלך חסן 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_42",
+   "scraper": "YOHANANOF",
+   "store_id": "42",
+   "chain": "יוחננוף",
+   "name": "קניון הבאר",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_39",
+   "scraper": "YOHANANOF",
+   "store_id": "39",
+   "chain": "יוחננוף",
+   "name": "קרית שמונה",
+   "address": "שדרות תל חי 93",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_28",
+   "scraper": "YOHANANOF",
+   "store_id": "28",
+   "chain": "יוחננוף",
+   "name": "ראשלצ רמת אליהו",
+   "address": "משורר השואה 15",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_12",
+   "scraper": "YOHANANOF",
+   "store_id": "12",
+   "chain": "יוחננוף",
+   "name": "רמלה",
+   "address": "שדרות ירושלים פינת נופי חמד",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_26",
+   "scraper": "YOHANANOF",
+   "store_id": "26",
+   "chain": "יוחננוף",
+   "name": "רמת השרון",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_53",
+   "scraper": "YOHANANOF",
+   "store_id": "53",
+   "chain": "יוחננוף",
+   "name": "רעננה",
+   "address": "נווה זמר",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_51",
+   "scraper": "YOHANANOF",
+   "store_id": "51",
+   "chain": "יוחננוף",
+   "name": "שדרות",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_54",
+   "scraper": "YOHANANOF",
+   "store_id": "54",
+   "chain": "יוחננוף",
+   "name": "ת\"א - אחד העם",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "YOHANANOF_35",
+   "scraper": "YOHANANOF",
+   "store_id": "35",
+   "chain": "יוחננוף",
+   "name": "תל אביב נחלת יצחק",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
    "key": "MAAYAN_2000_5",
    "scraper": "MAAYAN_2000",
    "store_id": "5",
@@ -2662,6 +4762,16 @@
    "near": false
   },
   {
+   "key": "MESHMAT_YOSEF_1_1",
+   "scraper": "MESHMAT_YOSEF_1",
+   "store_id": "1",
+   "chain": "משנת יוסף",
+   "name": "אתר משנת יוסף",
+   "address": "new.mishnatyosef.org",
+   "city": "",
+   "near": false
+  },
+  {
    "key": "MESHMAT_YOSEF_2_4",
    "scraper": "MESHMAT_YOSEF_2",
    "store_id": "4",
@@ -2699,6 +4809,126 @@
    "name": "קיטי ריש לקיש 5",
    "address": "ריש לקיש 5",
    "city": "בית שמש",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_13",
+   "scraper": "SALACH_DABACH",
+   "store_id": "13",
+   "chain": "סאלח דבאח",
+   "name": "באר שבע",
+   "address": "הירדן 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_25",
+   "scraper": "SALACH_DABACH",
+   "store_id": "25",
+   "chain": "סאלח דבאח",
+   "name": "גלאט נצרת",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_105",
+   "scraper": "SALACH_DABACH",
+   "store_id": "105",
+   "chain": "סאלח דבאח",
+   "name": "דבאח קיטשן נצרת",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_4",
+   "scraper": "SALACH_DABACH",
+   "store_id": "4",
+   "chain": "סאלח דבאח",
+   "name": "מגדל",
+   "address": "צומת מגדל",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_21",
+   "scraper": "SALACH_DABACH",
+   "store_id": "21",
+   "chain": "סאלח דבאח",
+   "name": "מסעדה נצרת",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_24",
+   "scraper": "SALACH_DABACH",
+   "store_id": "24",
+   "chain": "סאלח דבאח",
+   "name": "מסעדה עין המפרץ",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_15",
+   "scraper": "SALACH_DABACH",
+   "store_id": "15",
+   "chain": "סאלח דבאח",
+   "name": "נצרת",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_11",
+   "scraper": "SALACH_DABACH",
+   "store_id": "11",
+   "chain": "סאלח דבאח",
+   "name": "סופר דבאח מול",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_7",
+   "scraper": "SALACH_DABACH",
+   "store_id": "7",
+   "chain": "סאלח דבאח",
+   "name": "עין המפרץ",
+   "address": "עין המפרץ",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_17",
+   "scraper": "SALACH_DABACH",
+   "store_id": "17",
+   "chain": "סאלח דבאח",
+   "name": "עפולה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_19",
+   "scraper": "SALACH_DABACH",
+   "store_id": "19",
+   "chain": "סאלח דבאח",
+   "name": "צק פוסט",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "SALACH_DABACH_106",
+   "scraper": "SALACH_DABACH",
+   "store_id": "106",
+   "chain": "סאלח דבאח",
+   "name": "קיטשיון עין המפרץ",
+   "address": "",
+   "city": "",
    "near": false
   },
   {
@@ -3972,6 +6202,1026 @@
    "near": false
   },
   {
+   "key": "CITY_MARKET_SHOPS_67",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "67",
+   "chain": "סיטי מרקט",
+   "name": "כ.פ.ד בינ\"ו אחזקות בע\"מ, הרצל 39 פתח תקווה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_10",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "10",
+   "chain": "סיטי מרקט",
+   "name": "מתוק בעצמאות (סיטי מרקט)(זכיינות), העצמאות 35 אור יהודה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_41",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "41",
+   "chain": "סיטי מרקט",
+   "name": "מתוק בשוק הכרמל בע\"מ חנות אינטרנטית, לפין 1 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_31",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "31",
+   "chain": "סיטי מרקט",
+   "name": "מתוק בשוק הכרמל בע\"מ, דניאל 25 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_40",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "40",
+   "chain": "סיטי מרקט",
+   "name": "מתוק בשוק הכרמל בע\"מ, קלישר 3 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_39",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "39",
+   "chain": "סיטי מרקט",
+   "name": "מתוק שוק הוד השרון, סוקולוב 40 הוד השרון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_42",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "42",
+   "chain": "סיטי מרקט",
+   "name": "מתוק שוק צ'יינה טאון, רח' הכרמל 26 ת\"א",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_62",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "62",
+   "chain": "סיטי מרקט",
+   "name": "מתוק שוק ראשון לציון בע\"מ, הרצל 70 ראשל\"צ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_15",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "15",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט \"השדרה\" חולון, סיטי מרקט \"השדרה\" חולון בע\"מ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_0",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "0",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט - חנויות כללי",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_71",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "71",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט kendy market, נאות שמיר רמלה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_27",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "27",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט אגמים בע\"מ , עמק האלה 47 אשקלון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_38",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "38",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט ארגמן חולון, אילת 36 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_30",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "30",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט אשדוד, י\"ג 2 אשדוד",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_58",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "58",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט באודם על הפארק 1 ב\"ש, נחל פרת 25",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_59",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "59",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט באודם על הפארק 2 ב\"ש, נחל חבר 15",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_35",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "35",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט בכיכר חולון, חנקין 95 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_61",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "61",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט בלפור בת ים, בלפור 110 בת ים",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_5",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "5",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט ברכאל חולון בע\"מ, יוסף אהרונוביץ' 92 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_49",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "49",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט גבעתיים בע\"מ, כ\"ג 2 גבעתיים",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_37",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "37",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט דב הוז, דב הוז 45 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_36",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "36",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט דב הוז, דב הוז 56 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_22",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "22",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט דרך האילנות גדרה בע\"מ, צהלה 44 גדרה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_21",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "21",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט דרך האילנות גדרה בע\"מ, ציונה צרפת 40 גדרה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_16",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "16",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט האצ\"ל פינת ההגנה, סיטי מרקט אצ\"ל בע\"מ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_26",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "26",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט הוד השרון בע\"מ, סוקולוב 15 הוד השרון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_25",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "25",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט הוד השרון בע\"מ, סוקולוב 37 הוד השרון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_55",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "55",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט היבנר, היבנר 25 פתח תקווה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_54",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "54",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט הנשיאים, הנשיאים 45 פתח תקווה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_12",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "12",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט הפשפשים , עולי ציון 22 ת\"א",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_60",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "60",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט הרצוג גבעתיים, הרצוג 23 גבעתיים",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_66",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "66",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט וייצמן כפר סבא, וייצמן 55",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_34",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "34",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט ולנטינו חולון, אהרונוביץ 2 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_2",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "2",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט חולון, ויצמן 45 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_1",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "1",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט חולון, שנקר 25 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_13",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "13",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט חנקין, חנקין 95 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_8",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "8",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט טאוור בע\"מ, משה דיין 2 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_9",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "9",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט טווינס לח\"י בע\"מ, לח\"י 36 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_7",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "7",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט י.ח.ר הסתדרות חולון בע\"מ, ההסתדרות 106 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_11",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "11",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט י.י.נ.ג.ב רחובות בע\"מ, הרצל 35 רחובות",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_50",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "50",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט י.נ.ג.ב ראשל\"צ בע\"מ, בן גוריון 4 ראש\"לצ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_51",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "51",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט י.נ.ג.ב ראשל\"צ בע\"מ, הרצל 31 ראש\"לצ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_6",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "6",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט יוסי&גבי בע\"מ, המצודה 24 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_53",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "53",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט כ\"ס, רח' הנשר כ\"ס",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_63",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "63",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט כיכר המדינה, רח' ה' באייר 50 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_70",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "70",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט כרמי גת, שד' לכיש 181 ק.גת",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_14",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "14",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט מונסון יהוד, סיטי מרקט לוגאנו האיטלקית בע\"מ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_23",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "23",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט מח\"ל, מח\"ל 16 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_18",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "18",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט נגבה בע\"מ , דוידקא 1 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_19",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "19",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט סוקולוב חולון , רח' סוקולוב 75 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_28",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "28",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט סוקולוב חולון - סניף 2, סוקולוב 63",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_57",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "57",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט סטרומה חולון, סוקולוב 3 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_33",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "33",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט עדן טאוור, הקוממיות 2 בת ים",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_29",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "29",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט עין גנים, עין גנים 65 פתח תקווה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_52",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "52",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט פ.פ.ת בע\"מ, פינסקר 21 פ\"ת",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_3",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "3",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט פינה מתוקה חולון בע\"מ, הלוחמים 37 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_4",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "4",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט פינה מתוקה חולון בע\"מ, רבינוביץ' 58 חולון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_24",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "24",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט פרדס חנה כרכור בע\"מ, הדקלים 102 פרדס חנה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_32",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "32",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט פרימיום, רח רוטשילד 57 ראשל\"צ",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_64",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "64",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט קינמון אשקלון, שלמה כהן 1 אשקלון",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_69",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "69",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט קרית אונו, לוי אשכול 121 קרת אונו",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_17",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "17",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט רוטשילד בע\"מ, הרצל 199 רחובות",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_56",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "56",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט רמלה, יעקב דורי 2 רמלה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_20",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "20",
+   "chain": "סיטי מרקט",
+   "name": "סיטי מרקט תל כביר בע\"מ, רח' גרינבויים 41 ת\"א",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_46",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "46",
+   "chain": "סיטי מרקט",
+   "name": "ענק הממתקים בע\"מ, דרך שלמה 118 ת\"א",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_45",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "45",
+   "chain": "סיטי מרקט",
+   "name": "ענק הממתקים בע\"מ, הר ציון 45 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_43",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "43",
+   "chain": "סיטי מרקט",
+   "name": "ענק הממתקים בע\"מ, לוינסקי 76 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_44",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "44",
+   "chain": "סיטי מרקט",
+   "name": "ענק הממתקים בע\"מ, לוינסקי 99 תל אביב",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_65",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "65",
+   "chain": "סיטי מרקט",
+   "name": "רפאל עופר שיווק ושרות בעמ, ששת הימים 19 חדרה",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_48",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "48",
+   "chain": "סיטי מרקט",
+   "name": "שוורץ ושיש אינווסמנט בע\"מ, קריניצי 7 רמת גן",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_SHOPS_47",
+   "scraper": "CITY_MARKET_SHOPS",
+   "store_id": "47",
+   "chain": "סיטי מרקט",
+   "name": "שוורץ ושיש אינווסמנט בע\"מ, רש\"י 33 רמת גן",
+   "address": "",
+   "city": "unknown",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_9",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "9",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "איפוס ספירות מלאי",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_1",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "1",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "אשקלון",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_58",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "58",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "בת ים",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_56",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "56",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "ה' באייר 50 תל אביב (כיכר המדינה)",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_57",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "57",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "ויצמן 55 כפר סבא",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_2",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "2",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "כיכר המדינה",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_59",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "59",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "סיטי מרקט כרמי גת",
+   "address": "שדרות לכיש 181",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_13",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "13",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "ראשל\"צ בן גוריון",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_18",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "18",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "תל אביב לח\"י",
+   "address": "",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_37",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "37",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "יצחק שמיר 9 באר יעקב",
+   "address": "יצחק שמיר 9",
+   "city": "באר יעקב",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_73",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "73",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "נחל פרת 25 באר שבע",
+   "address": "נחל פרת 25",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_3",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "3",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "נחל קדרון 15 באר שבע",
+   "address": "נחל קדרון 15",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_79",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "79",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "כ\"ג 2 גבעתיים",
+   "address": "כ\"ג 2",
+   "city": "גבעתיים",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_33",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "33",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "צהלה",
+   "address": "צהלה 44",
+   "city": "גדרה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_32",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "32",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "ציונה צרפת",
+   "address": "ציונה צרפת 40",
+   "city": "גדרה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_10",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "10",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "הוד השרון",
+   "address": "הבנים 7",
+   "city": "הוד השרון",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_69",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "69",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "חדרה",
+   "address": "הנשיא 10",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_6",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "6",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "סיטי מרקט חולון",
+   "address": "שנקר 25",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_30",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "30",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "סיטי מרקט כפר סבא הנשר",
+   "address": "הנשר 11",
+   "city": "כפר סבא",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_36",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "36",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "היבנר",
+   "address": "היבנר 25",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_35",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "35",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "הנשיאים",
+   "address": "הנשיאים 45",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_19",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "19",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "סיטי מרקט פינסקר פתח תקווה",
+   "address": "פינסקר 21",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_45",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "45",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "קרית אונו",
+   "address": "לוי אשכול 121",
+   "city": "קרית אונו",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_14",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "14",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "הרצל 31",
+   "address": "הרצל 31",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_11",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "11",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "נרקיסים",
+   "address": "ירושלים 120",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_80",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "80",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "נרקיסים ירושלים",
+   "address": "ירושלים 120",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_27",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "27",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "הרצל 197 רחובות",
+   "address": "הרצל 197",
+   "city": "רחובות",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_21",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "21",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "הרצל 35 רחובות",
+   "address": "הרצל 35",
+   "city": "רחובות",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_46",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "46",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "רמלה יעקב דורי",
+   "address": "יעקב דורי 2",
+   "city": "רמלה",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_8",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "8",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "קרניצקי 7 רמת גן",
+   "address": "קרניצקי 7",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "CITY_MARKET_KIRYATGAT_7",
+   "scraper": "CITY_MARKET_KIRYATGAT",
+   "store_id": "7",
+   "chain": "סיטי מרקט קרית גת",
+   "name": "רשי 33 רמת גן",
+   "address": "רש\"י 33",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
    "key": "BAREKET_10",
    "scraper": "BAREKET",
    "store_id": "10",
@@ -4122,83 +7372,733 @@
    "near": false
   },
   {
-   "key": "POLIZER_11",
-   "scraper": "POLIZER",
-   "store_id": "11",
-   "chain": "פוליצר",
-   "name": "אור עקיבא",
-   "address": "מיכאל גלהנשטיין 1",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_320",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "320",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - אבן יהודה",
+   "address": "המייסדים 61",
+   "city": "אבן יהודה",
    "near": false
   },
   {
-   "key": "POLIZER_2",
-   "scraper": "POLIZER",
-   "store_id": "2",
-   "chain": "פוליצר",
-   "name": "ויתקין",
-   "address": "דרך הכפר מרכז הכפר",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_26",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "26",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב אשדוד",
+   "address": "שהם 2 רובע י\"ז",
+   "city": "אשדוד",
    "near": false
   },
   {
-   "key": "POLIZER_5",
-   "scraper": "POLIZER",
-   "store_id": "5",
-   "chain": "פוליצר",
-   "name": "כרכור",
-   "address": "הנחילות 2",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_44",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "44",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון טימול אש",
+   "address": "גיא רוני 1",
+   "city": "אשדוד",
    "near": false
   },
   {
-   "key": "POLIZER_4",
-   "scraper": "POLIZER",
-   "store_id": "4",
-   "chain": "פוליצר",
-   "name": "ניסן",
-   "address": "יצחק רבין 11",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_43",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "43",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון סיטי אשדו",
+   "address": ", הבנים 3",
+   "city": "אשדוד",
    "near": false
   },
   {
-   "key": "POLIZER_9",
-   "scraper": "POLIZER",
-   "store_id": "9",
-   "chain": "פוליצר",
-   "name": "נתניה",
-   "address": "דודו דותן 10",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_10",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "10",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "היפר דודו באר יעקב",
+   "address": "דרך צהל 22 אזור תעשיה",
+   "city": "באר יעקב",
    "near": false
   },
   {
-   "key": "POLIZER_8",
-   "scraper": "POLIZER",
-   "store_id": "8",
-   "chain": "פוליצר",
-   "name": "פרדס חנה",
-   "address": "הגלעד 1",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_24",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "24",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב באר שבע",
+   "address": "גרנד קניון ב\"ש קומה -2",
+   "city": "באר שבע",
    "near": false
   },
   {
-   "key": "POLIZER_3",
-   "scraper": "POLIZER",
-   "store_id": "3",
-   "chain": "פוליצר",
-   "name": "קיסריה",
-   "address": "הרקיע  1 סי סנטר",
-   "city": "",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_36",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "36",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר דוש בתימון",
+   "address": "ניסינבאום 35",
+   "city": "בת ים",
    "near": false
   },
   {
-   "key": "POLIZER_1",
-   "scraper": "POLIZER",
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_37",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "37",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר דוש העצמאות",
+   "address": "שדרות העצמאות 10",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_35",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "35",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר דוש קניון בת ים",
+   "address": "יוספטל 92",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_47",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "47",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב גבעת שמואל",
+   "address": "יוני נתניהו 21",
+   "city": "גבעת שמואל",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_1",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
    "store_id": "1",
-   "chain": "פוליצר",
-   "name": "רמב\"ם",
-   "address": "רמב\"ם 24",
-   "city": "",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט גליל ים",
+   "address": "קיבוץ גליל ים",
+   "city": "גליל ים",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_8",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "8",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "טיפ טוב אשר ברש",
+   "address": "רח'אשר ברש הרצליה",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_9",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "9",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "טיפ טוב גולומב",
+   "address": "רח' גולומב 56 הרצליה",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_317",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "317",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה הרצליה",
+   "address": "וייצמן 20",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_2",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "2",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט הנדיב",
+   "address": "הנדיב 71 הרצליה",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_23",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "23",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר דוש וולפסון",
+   "address": "הלוחמים 1",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_39",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "39",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר דוש חולון",
+   "address": "דוד שלתיאל",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_323",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "323",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה גאולים",
+   "address": "גאולים 46",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_324",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "324",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה רמת השרון",
+   "address": "אוסישקין 43",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_29",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "29",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב רמז",
+   "address": "זלמן שניאור1 רמות רמז חיפה",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_13",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "13",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון ק.שמואל",
+   "address": "רח' דב פרמר 14,חיפה",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_14",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "14",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון קרית אליע",
+   "address": "כיכר מאירהוף 4 קריית אליעזר חיפה",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_6",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "6",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון טירת הכרמ",
+   "address": "הלחי 8 טירת הכרמל",
+   "city": "טירת כרמל",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_25",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "25",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב יבנה",
+   "address": "הדוגית 16 יבנה",
+   "city": "יבנה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_11",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "11",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט יהוד",
+   "address": "ויצמן 19 יהוד",
+   "city": "יהוד-מונוסון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_45",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "45",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון כרמיאל",
+   "address": "רמים 104",
+   "city": "כרמיאל",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_27",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "27",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב נוף הגליל",
+   "address": "חרוד 1 נוף הגליל",
+   "city": "נוף הגליל",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_22",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "22",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב נתניה",
+   "address": "קניון השרון נתניה",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_349",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "349",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה סביון",
+   "address": "הנוף 33",
+   "city": "סביון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_20",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "20",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב המושבה",
+   "address": "מרדכי בן דרור 3,פ\"ת",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_50",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "50",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב העצמאות",
+   "address": "העצמאות 106",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_49",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "49",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב כפר גנים",
+   "address": "דוד אבידן 8",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_42",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "42",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון פתח תקווה",
+   "address": ",חייה פינשטיין 1",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_331",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "331",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה געש",
+   "address": "זבוטינסקי 63",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_321",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "321",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה צור יצחק",
+   "address": "נחל אילון",
+   "city": "צור יצחק",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_48",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "48",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב קרייתאונו",
+   "address": "זידמן 2",
+   "city": "קרית אונו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_30",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "30",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב כצנלסון",
+   "address": "כצנלסון 10 קרית אתא",
+   "city": "קרית אתא",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_21",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "21",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון ביג אתא",
+   "address": "מרכז ביג ק. אתא",
+   "city": "קרית אתא",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_28",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "28",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב סביניה",
+   "address": "קרן היסוד 62 קרית ביאליק",
+   "city": "קרית ביאליק",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_5",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "5",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט קריות זול-בי",
+   "address": "קרן היסוד 5 קריית ביאליק",
+   "city": "קרית ביאליק",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_18",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "18",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "היפר דודו קרית ים",
+   "address": "קרית ים האירוס 1",
+   "city": "קרית ים",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_31",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "31",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני להב קרית ים",
+   "address": "ברזילי 1 קרית ים",
+   "city": "קרית ים",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_19",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "19",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "מחסני מזון נווה גנים",
+   "address": "מ.מסחרי,נווה גנים דרך עכו 271",
+   "city": "קרית מוצקין",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_54",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "54",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "חביב ראש העין",
+   "address": "שלום שבזי 203",
+   "city": "ראש העין",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_328",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "328",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה אשלים",
+   "address": "התזמורת 29",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_346",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "346",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה נוריות",
+   "address": "שער ראשון 5",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_46",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "46",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר כרמים",
+   "address": "היקב 12",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_51",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "51",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרש מרקט עין דור",
+   "address": "עין דור 6",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_40",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "40",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט מרום נווה",
+   "address": "לנדאו 7",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_17",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "17",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "טיפ טוב רעננה שברץ",
+   "address": "שברץ 22 רעננה",
+   "city": "רעננה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_55",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "55",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "לב הפארק רעננה",
+   "address": "דרך ירושלים 13",
+   "city": "רעננה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_12",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "12",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט רעננה",
+   "address": "רח' הנשיאים 47 רעננה",
+   "city": "רעננה",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_41",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "41",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "טיפ טופ בבלי",
+   "address": "תלמוד בבלי 17",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_309",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "309",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - בן יהודה 32",
+   "address": "בן יהודה 32",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_302",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "302",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - דיזינגוף 215",
+   "address": "דיזינגוף 215",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_319",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "319",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - דיזנגוף 100",
+   "address": "דיזנגוף 100",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_311",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "311",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - יהודה מכבי",
+   "address": "יהודה מכבי 72",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_350",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "350",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - נווה אביבים",
+   "address": "יהודה הנשיא 34",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_312",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "312",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "יודה - נחלת בנימין",
+   "address": "נחלת בנימין 39",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_301",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "301",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה אבן גבירול",
+   "address": "אבן גבירול 73",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_303",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "303",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה איינשטיין",
+   "address": "איינשטיין 7",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_315",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "315",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה אלנבי",
+   "address": "אלנבי 27",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_314",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "314",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה בארט",
+   "address": "אהרן בארט 6",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_313",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "313",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה בוגרשוב",
+   "address": "בוגרשוב 19",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_306",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "306",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה בן ציון",
+   "address": "בן ציון 3",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_327",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "327",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה המשתלה",
+   "address": "משה לוינסקי 15",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_318",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "318",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה הרצל",
+   "address": "הרצל 50",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_300",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "300",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה ישעיהו",
+   "address": "ישעיהו 1",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_330",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "330",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה כיכר רבין",
+   "address": "פרישמן 77",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_316",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "316",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה פינסקר",
+   "address": "פינסקר 59",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_304",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "304",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "סופר יודה ריינס",
+   "address": "ריינס 62",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_4",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "4",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט אזורי חו",
+   "address": "אורי צבי גרינברג 25 תל אביב",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "FRESH_MARKET_AND_SUPER_DOSH_32",
+   "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
+   "store_id": "32",
+   "chain": "פרש מרקט / סופר דוש",
+   "name": "פרשמרקט רמת אביב",
+   "address": "אינשטיין 64 רמת אביב",
+   "city": "תל אביב - יפו",
    "near": false
   },
   {
@@ -4948,966 +8848,6 @@
    "chain": "קשת טעמים",
    "name": "פודטראק עזריאלי",
    "address": "קניון עזריאלי",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_35",
-   "scraper": "RAMI_LEVY",
-   "store_id": "35",
-   "chain": "רמי לוי",
-   "name": "אשקלון",
-   "address": "המתכנן 8",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_23",
-   "scraper": "RAMI_LEVY",
-   "store_id": "23",
-   "chain": "רמי לוי",
-   "name": "גוש עציון",
-   "address": "צומת גוש עציון",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_8",
-   "scraper": "RAMI_LEVY",
-   "store_id": "8",
-   "chain": "רמי לוי",
-   "name": "שער בנימין",
-   "address": "מרכז מסחרי מטה בנמין",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_69",
-   "scraper": "RAMI_LEVY",
-   "store_id": "69",
-   "chain": "רמי לוי",
-   "name": "אופקים",
-   "address": "מנחם בגין 2",
-   "city": "אופקים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_708",
-   "scraper": "RAMI_LEVY",
-   "store_id": "708",
-   "chain": "רמי לוי",
-   "name": "עזריאלי אור יהודה",
-   "address": "קניון עזריאלי אור יהודה מינוס 1",
-   "city": "אור יהודה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_203",
-   "scraper": "RAMI_LEVY",
-   "store_id": "203",
-   "chain": "רמי לוי",
-   "name": "אילת",
-   "address": "הזגג 11",
-   "city": "אילת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_53",
-   "scraper": "RAMI_LEVY",
-   "store_id": "53",
-   "chain": "רמי לוי",
-   "name": "אריאל",
-   "address": "הבנאי 6",
-   "city": "אריאל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_26",
-   "scraper": "RAMI_LEVY",
-   "store_id": "26",
-   "chain": "רמי לוי",
-   "name": "אשדוד",
-   "address": "היהלומים 8",
-   "city": "אשדוד",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_709",
-   "scraper": "RAMI_LEVY",
-   "store_id": "709",
-   "chain": "רמי לוי",
-   "name": "שבט לוי אשדוד",
-   "address": "שבט לוי 14 רובע יב",
-   "city": "אשדוד",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_710",
-   "scraper": "RAMI_LEVY",
-   "store_id": "710",
-   "chain": "רמי לוי",
-   "name": "אלי כהן אשקלון",
-   "address": "אלי כהן 43",
-   "city": "אשקלון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_56",
-   "scraper": "RAMI_LEVY",
-   "store_id": "56",
-   "chain": "רמי לוי",
-   "name": "אשקלון צפון",
-   "address": "צהל 99",
-   "city": "אשקלון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_27",
-   "scraper": "RAMI_LEVY",
-   "store_id": "27",
-   "chain": "רמי לוי",
-   "name": "באר שבע",
-   "address": "הע\"ל 7 עמק שרה",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_63",
-   "scraper": "RAMI_LEVY",
-   "store_id": "63",
-   "chain": "רמי לוי",
-   "name": "ביג באר שבע החדש",
-   "address": "דרך חברון 21",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_711",
-   "scraper": "RAMI_LEVY",
-   "store_id": "711",
-   "chain": "רמי לוי",
-   "name": "רגר באר שבע",
-   "address": "יעקב כהן 12",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_74",
-   "scraper": "RAMI_LEVY",
-   "store_id": "74",
-   "chain": "רמי לוי",
-   "name": "בית שאן",
-   "address": "",
-   "city": "בית שאן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_704",
-   "scraper": "RAMI_LEVY",
-   "store_id": "704",
-   "chain": "רמי לוי",
-   "name": "בית הפירות בית שמש",
-   "address": "מרכז מסחרי נוימן",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_49",
-   "scraper": "RAMI_LEVY",
-   "store_id": "49",
-   "chain": "רמי לוי",
-   "name": "בית שמש",
-   "address": "יגאל אלון 4",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_71",
-   "scraper": "RAMI_LEVY",
-   "store_id": "71",
-   "chain": "רמי לוי",
-   "name": "רמת בית שמש",
-   "address": "שדרות נהר הירקון 38",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_12",
-   "scraper": "RAMI_LEVY",
-   "store_id": "12",
-   "chain": "רמי לוי",
-   "name": "ביתר עלית",
-   "address": "החוזה מלובלין 2",
-   "city": "ביתר עילית",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_39",
-   "scraper": "RAMI_LEVY",
-   "store_id": "39",
-   "chain": "רמי לוי",
-   "name": "מרלוג אינטרנט",
-   "address": "https://www.rami-levy.co.il/he",
-   "city": "בני ברק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_16",
-   "scraper": "RAMI_LEVY",
-   "store_id": "16",
-   "chain": "רמי לוי",
-   "name": "רמת גן איילון",
-   "address": "מבצע קדש 68",
-   "city": "בני ברק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_45",
-   "scraper": "RAMI_LEVY",
-   "store_id": "45",
-   "chain": "רמי לוי",
-   "name": "בת ים",
-   "address": "העמל 20",
-   "city": "בת ים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_712",
-   "scraper": "RAMI_LEVY",
-   "store_id": "712",
-   "chain": "רמי לוי",
-   "name": "מנחם בגין גבעת שמואל",
-   "address": "מנחם בגין 23",
-   "city": "גבעת שמואל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_713",
-   "scraper": "RAMI_LEVY",
-   "store_id": "713",
-   "chain": "רמי לוי",
-   "name": "בן גוריון גבעתיים",
-   "address": "בן גוריון 182",
-   "city": "גבעתיים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_714",
-   "scraper": "RAMI_LEVY",
-   "store_id": "714",
-   "chain": "רמי לוי",
-   "name": "מגדיאל הוד השרון",
-   "address": "מגדיאל 57",
-   "city": "הוד השרון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_715",
-   "scraper": "RAMI_LEVY",
-   "store_id": "715",
-   "chain": "רמי לוי",
-   "name": "סוקולוב הרצליה",
-   "address": "סוקולוב 56",
-   "city": "הרצליה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_20",
-   "scraper": "RAMI_LEVY",
-   "store_id": "20",
-   "chain": "רמי לוי",
-   "name": "זכרון יעקב",
-   "address": "קניון זכרון הנשיא 35",
-   "city": "זכרון יעקב",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_717",
-   "scraper": "RAMI_LEVY",
-   "store_id": "717",
-   "chain": "רמי לוי",
-   "name": "הנשיא חדרה",
-   "address": "הנשיא 2",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_716",
-   "scraper": "RAMI_LEVY",
-   "store_id": "716",
-   "chain": "רמי לוי",
-   "name": "הרצל חדרה",
-   "address": "הרצל 27",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_44",
-   "scraper": "RAMI_LEVY",
-   "store_id": "44",
-   "chain": "רמי לוי",
-   "name": "חדרה",
-   "address": "השלום 1",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_58",
-   "scraper": "RAMI_LEVY",
-   "store_id": "58",
-   "chain": "רמי לוי",
-   "name": "חדרה ויוה",
-   "address": "תרנ\"א 20",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_50",
-   "scraper": "RAMI_LEVY",
-   "store_id": "50",
-   "chain": "רמי לוי",
-   "name": "חולון",
-   "address": "תמנע 6",
-   "city": "חולון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_718",
-   "scraper": "RAMI_LEVY",
-   "store_id": "718",
-   "chain": "רמי לוי",
-   "name": "שוויצריה סוקולוב",
-   "address": "סוקולוב 84",
-   "city": "חולון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_19",
-   "scraper": "RAMI_LEVY",
-   "store_id": "19",
-   "chain": "רמי לוי",
-   "name": "אדמרליטי",
-   "address": "חלוצי התעשיה 73",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_64",
-   "scraper": "RAMI_LEVY",
-   "store_id": "64",
-   "chain": "רמי לוי",
-   "name": "אור עקיבא",
-   "address": "הכרמל 1",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_57",
-   "scraper": "RAMI_LEVY",
-   "store_id": "57",
-   "chain": "רמי לוי",
-   "name": "עזריאלי חיפה",
-   "address": "משה פלימן 4",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_62",
-   "scraper": "RAMI_LEVY",
-   "store_id": "62",
-   "chain": "רמי לוי",
-   "name": "צק פוסט",
-   "address": "בר יהודה ישראל 111",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_14",
-   "scraper": "RAMI_LEVY",
-   "store_id": "14",
-   "chain": "רמי לוי",
-   "name": "טבריה",
-   "address": "המברג 1",
-   "city": "טבריה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_40",
-   "scraper": "RAMI_LEVY",
-   "store_id": "40",
-   "chain": "רמי לוי",
-   "name": "יבנה",
-   "address": "הקישון 9 קניון G",
-   "city": "יבנה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_706",
-   "scraper": "RAMI_LEVY",
-   "store_id": "706",
-   "chain": "רמי לוי",
-   "name": "ב.הפירות ארמון הנציב",
-   "address": "עולי הגרדום 1",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_2",
-   "scraper": "RAMI_LEVY",
-   "store_id": "2",
-   "chain": "רמי לוי",
-   "name": "בזק מחסני מזון",
-   "address": "יד חרוצים 18",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_700",
-   "scraper": "RAMI_LEVY",
-   "store_id": "700",
-   "chain": "רמי לוי",
-   "name": "בית הפירות פסגת זאב",
-   "address": "שדרות משה דיין 32",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_703",
-   "scraper": "RAMI_LEVY",
-   "store_id": "703",
-   "chain": "רמי לוי",
-   "name": "בית הפירות פת",
-   "address": "שדרות דב יוסף",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_705",
-   "scraper": "RAMI_LEVY",
-   "store_id": "705",
-   "chain": "רמי לוי",
-   "name": "בית הפירות קריית יוב",
-   "address": "1 אורוגוואי",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_13",
-   "scraper": "RAMI_LEVY",
-   "store_id": "13",
-   "chain": "רמי לוי",
-   "name": "גבעת שאול",
-   "address": "בית הדפוס 13",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_22",
-   "scraper": "RAMI_LEVY",
-   "store_id": "22",
-   "chain": "רמי לוי",
-   "name": "כנפי נשרים",
-   "address": "כנפי נשרים 26",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_48",
-   "scraper": "RAMI_LEVY",
-   "store_id": "48",
-   "chain": "רמי לוי",
-   "name": "עטרות",
-   "address": "קניון עטרות",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_5",
-   "scraper": "RAMI_LEVY",
-   "store_id": "5",
-   "chain": "רמי לוי",
-   "name": "רב מכר",
-   "address": "הפרסה 3",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_3",
-   "scraper": "RAMI_LEVY",
-   "store_id": "3",
-   "chain": "רמי לוי",
-   "name": "רמות",
-   "address": "90 דרך החורש",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_1",
-   "scraper": "RAMI_LEVY",
-   "store_id": "1",
-   "chain": "רמי לוי",
-   "name": "תלפיות",
-   "address": "האומן,15",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_33",
-   "scraper": "RAMI_LEVY",
-   "store_id": "33",
-   "chain": "רמי לוי",
-   "name": "כפר סבא",
-   "address": "גלגלי פלדה 2",
-   "city": "כפר סבא",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_719",
-   "scraper": "RAMI_LEVY",
-   "store_id": "719",
-   "chain": "רמי לוי",
-   "name": "רוטשילד כפר סבא",
-   "address": "רוטשילד 39",
-   "city": "כפר סבא",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_36",
-   "scraper": "RAMI_LEVY",
-   "store_id": "36",
-   "chain": "רמי לוי",
-   "name": "כרמיאל",
-   "address": "היוצרים 7",
-   "city": "כרמיאל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_7",
-   "scraper": "RAMI_LEVY",
-   "store_id": "7",
-   "chain": "רמי לוי",
-   "name": "מבשרת",
-   "address": "שדרות החוצבים 10",
-   "city": "מבשרת ציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_66",
-   "scraper": "RAMI_LEVY",
-   "store_id": "66",
-   "chain": "רמי לוי",
-   "name": "מגדל העמק",
-   "address": "כפר החורש",
-   "city": "מגדל העמק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_6",
-   "scraper": "RAMI_LEVY",
-   "store_id": "6",
-   "chain": "רמי לוי",
-   "name": "מישור אדומים",
-   "address": "איתם 1",
-   "city": "מעלה אדומים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_32",
-   "scraper": "RAMI_LEVY",
-   "store_id": "32",
-   "chain": "רמי לוי",
-   "name": "נהריה",
-   "address": "היוצרים א.ת צפוני",
-   "city": "נהריה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_15",
-   "scraper": "RAMI_LEVY",
-   "store_id": "15",
-   "chain": "רמי לוי",
-   "name": "נשר",
-   "address": "דרך השלום 13",
-   "city": "נשר",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_31",
-   "scraper": "RAMI_LEVY",
-   "store_id": "31",
-   "chain": "רמי לוי",
-   "name": "נתיבות",
-   "address": "צומת בית הגדי",
-   "city": "נתיבות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_720",
-   "scraper": "RAMI_LEVY",
-   "store_id": "720",
-   "chain": "רמי לוי",
-   "name": "הרטום נתניה",
-   "address": "הרטום 40",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_68",
-   "scraper": "RAMI_LEVY",
-   "store_id": "68",
-   "chain": "רמי לוי",
-   "name": "יהלום נתניה",
-   "address": "",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_24",
-   "scraper": "RAMI_LEVY",
-   "store_id": "24",
-   "chain": "רמי לוי",
-   "name": "נתניה פולג",
-   "address": "המחקר 3",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_37",
-   "scraper": "RAMI_LEVY",
-   "store_id": "37",
-   "chain": "רמי לוי",
-   "name": "נתניה צפון (אורזים)",
-   "address": "האורזים 8",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_721",
-   "scraper": "RAMI_LEVY",
-   "store_id": "721",
-   "chain": "רמי לוי",
-   "name": "שוויצריה ויצמן נתניה",
-   "address": "וייצמן 14",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_28",
-   "scraper": "RAMI_LEVY",
-   "store_id": "28",
-   "chain": "רמי לוי",
-   "name": "עכו",
-   "address": "בוליטמור 2 עין המפרץ",
-   "city": "עכו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_722",
-   "scraper": "RAMI_LEVY",
-   "store_id": "722",
-   "chain": "רמי לוי",
-   "name": "חטיבה תשע עפולה",
-   "address": "חטיבה תשע 34",
-   "city": "עפולה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_11",
-   "scraper": "RAMI_LEVY",
-   "store_id": "11",
-   "chain": "רמי לוי",
-   "name": "עפולה",
-   "address": "יהושוע  חנקין 14",
-   "city": "עפולה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_29",
-   "scraper": "RAMI_LEVY",
-   "store_id": "29",
-   "chain": "רמי לוי",
-   "name": "פרדס חנה ביג",
-   "address": "תדהר 1",
-   "city": "פרדס חנה-כרכור",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_723",
-   "scraper": "RAMI_LEVY",
-   "store_id": "723",
-   "chain": "רמי לוי",
-   "name": "הארז פרדסיה",
-   "address": "הארז 32",
-   "city": "פרדסיה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_34",
-   "scraper": "RAMI_LEVY",
-   "store_id": "34",
-   "chain": "רמי לוי",
-   "name": "פתח תקווה",
-   "address": "הסיבים 37",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_724",
-   "scraper": "RAMI_LEVY",
-   "store_id": "724",
-   "chain": "רמי לוי",
-   "name": "קניון אבנת פתח תקווה",
-   "address": "זבוטינסקי 72",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_726",
-   "scraper": "RAMI_LEVY",
-   "store_id": "726",
-   "chain": "רמי לוי",
-   "name": "רוטשילד פתח תקווה",
-   "address": "רוטשילד 182",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_725",
-   "scraper": "RAMI_LEVY",
-   "store_id": "725",
-   "chain": "רמי לוי",
-   "name": "שטמפפר פתח תקווה",
-   "address": "שטמפפר 37",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_30",
-   "scraper": "RAMI_LEVY",
-   "store_id": "30",
-   "chain": "רמי לוי",
-   "name": "קדימה",
-   "address": "הזרם 2",
-   "city": "קדימה-צורן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_727",
-   "scraper": "RAMI_LEVY",
-   "store_id": "727",
-   "chain": "רמי לוי",
-   "name": "קיריון קרית ביאליק",
-   "address": "דרך עכו 192",
-   "city": "קרית ביאליק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_61",
-   "scraper": "RAMI_LEVY",
-   "store_id": "61",
-   "chain": "רמי לוי",
-   "name": "כרמי גת",
-   "address": "כרמי גת",
-   "city": "קרית גת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_54",
-   "scraper": "RAMI_LEVY",
-   "store_id": "54",
-   "chain": "רמי לוי",
-   "name": "קרית גת",
-   "address": "דרך הדרום 3 מרכז ביג",
-   "city": "קרית גת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_9",
-   "scraper": "RAMI_LEVY",
-   "store_id": "9",
-   "chain": "רמי לוי",
-   "name": "קסיטנה",
-   "address": "א.ת באר טוביה",
-   "city": "קרית מלאכי",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_38",
-   "scraper": "RAMI_LEVY",
-   "store_id": "38",
-   "chain": "רמי לוי",
-   "name": "קרית שמונה",
-   "address": "איזור תעשיה צפוני קרית שמונה",
-   "city": "קרית שמונה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_17",
-   "scraper": "RAMI_LEVY",
-   "store_id": "17",
-   "chain": "רמי לוי",
-   "name": "ראש העין",
-   "address": "הזית 10",
-   "city": "ראש העין",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_728",
-   "scraper": "RAMI_LEVY",
-   "store_id": "728",
-   "chain": "רמי לוי",
-   "name": "שבזי ראש העין",
-   "address": "שבזי 12",
-   "city": "ראש העין",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_729",
-   "scraper": "RAMI_LEVY",
-   "store_id": "729",
-   "chain": "רמי לוי",
-   "name": "קניון הבאר",
-   "address": "קניון הבאר",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_43",
-   "scraper": "RAMI_LEVY",
-   "store_id": "43",
-   "chain": "רמי לוי",
-   "name": "ראשון לציון",
-   "address": "שד משה דיין מתחם סינימה",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_730",
-   "scraper": "RAMI_LEVY",
-   "store_id": "730",
-   "chain": "רמי לוי",
-   "name": "רוטשילד ראשון לציון",
-   "address": "רוטשילד 45",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_41",
-   "scraper": "RAMI_LEVY",
-   "store_id": "41",
-   "chain": "רמי לוי",
-   "name": "רחובות",
-   "address": "מוטי קינד 1",
-   "city": "רחובות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_59",
-   "scraper": "RAMI_LEVY",
-   "store_id": "59",
-   "chain": "רמי לוי",
-   "name": "רמלה",
-   "address": "שדרות הרצל 91",
-   "city": "רמלה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_731",
-   "scraper": "RAMI_LEVY",
-   "store_id": "731",
-   "chain": "רמי לוי",
-   "name": "ביאליק רמת גן",
-   "address": "ביאליק 79",
-   "city": "רמת גן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_732",
-   "scraper": "RAMI_LEVY",
-   "store_id": "732",
-   "chain": "רמי לוי",
-   "name": "אחוזה רעננה",
-   "address": "אחוזה 83",
-   "city": "רעננה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_46",
-   "scraper": "RAMI_LEVY",
-   "store_id": "46",
-   "chain": "רמי לוי",
-   "name": "רעננה",
-   "address": "החרושת 12",
-   "city": "רעננה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_70",
-   "scraper": "RAMI_LEVY",
-   "store_id": "70",
-   "chain": "רמי לוי",
-   "name": "שדרות",
-   "address": "המשעול הל\"ה 4",
-   "city": "שדרות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_734",
-   "scraper": "RAMI_LEVY",
-   "store_id": "734",
-   "chain": "רמי לוי",
-   "name": "אסתר המלכה תל אביב",
-   "address": "אסתר המלכה 4",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_733",
-   "scraper": "RAMI_LEVY",
-   "store_id": "733",
-   "chain": "רמי לוי",
-   "name": "בן יהודה תל אביב",
-   "address": "בן יהודה 23",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_737",
-   "scraper": "RAMI_LEVY",
-   "store_id": "737",
-   "chain": "רמי לוי",
-   "name": "בן יהודה תל אביב",
-   "address": "בן יהודה 174",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_735",
-   "scraper": "RAMI_LEVY",
-   "store_id": "735",
-   "chain": "רמי לוי",
-   "name": "החשמונאים תל אביב",
-   "address": "חשמונאים 100",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_55",
-   "scraper": "RAMI_LEVY",
-   "store_id": "55",
-   "chain": "רמי לוי",
-   "name": "רמת החייל",
-   "address": "דבורה הנביאה 127",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_736",
-   "scraper": "RAMI_LEVY",
-   "store_id": "736",
-   "chain": "רמי לוי",
-   "name": "שוקן תל אביב",
-   "address": "שוקן 1",
    "city": "תל אביב - יפו",
    "near": false
   },
