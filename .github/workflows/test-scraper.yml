@@ -1,0 +1,43 @@
+name: test scraper 1.1.6
+on:
+  push:
+    branches: [test-scraper-116]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "il-supermarket-scraper==1.1.6" lxml
+      - name: Stores of Netiv Hased (Bar-Kol)
+        run: |
+          python - <<'PY'
+          import glob, os, sys, json
+          sys.path.insert(0, "scripts")
+          import discover_stores as d
+          from il_supermarket_scarper import ScarpingTask, FileTypesFilters
+          t = ScarpingTask(enabled_scrapers=["NETIV_HASED"], files_types=[FileTypesFilters.STORE_FILE.name],
+                           multiprocessing=1, timeout_in_seconds=10*60,
+                           output_configuration={"output_mode": "disk", "base_storage_path": "dumps"})
+          th = t.start(limit=2, single_pass=True); th.join(timeout=12*60)
+          files = [f for f in glob.glob("dumps/**/*", recursive=True) if os.path.isfile(f) and "status" not in f]
+          print("FILES", files)
+          for f in files:
+              for s in d.stores_in(d.read_xml(f)):
+                  print("STORE", json.dumps(s, ensure_ascii=False))
+          PY
+      - name: Prices of one store with the new version
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, "scripts")
+          import collect_prices as c
+          for kind in ("PRICE_FULL_FILE", "PROMO_FULL_FILE"):
+              files = c.download("SHUFERSAL", "607", kind)
+              print(kind, files[-1:] if files else files)
+              if files:
+                  n = c.parse_prices(files[-1]) if kind == "PRICE_FULL_FILE" else c.parse_promos(files[-1])
+                  print("COUNT", kind, len(n))
+          PY
