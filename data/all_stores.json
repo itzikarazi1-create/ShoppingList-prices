@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 20:52",
+ "updated": "2026-12-21 21:01",
  "stores": [
   {
    "key": "DOR_ALON_906",
@@ -149,6 +149,36 @@
    "name": "קולינריק מודיעין",
    "address": "דם המכבים 38",
    "city": "",
+   "near": true
+  },
+  {
+   "key": "RAMI_LEVY_42",
+   "scraper": "RAMI_LEVY",
+   "store_id": "42",
+   "chain": "רמי לוי",
+   "name": "לוד",
+   "address": "שד הציונות 1",
+   "city": "לוד",
+   "near": true
+  },
+  {
+   "key": "RAMI_LEVY_25",
+   "scraper": "RAMI_LEVY",
+   "store_id": "25",
+   "chain": "רמי לוי",
+   "name": "מודעין ישפרו",
+   "address": "החרט 1 מרכז עינב ישפרו",
+   "city": "מודיעין-מכבים-רעות",
+   "near": true
+  },
+  {
+   "key": "RAMI_LEVY_10",
+   "scraper": "RAMI_LEVY",
+   "store_id": "10",
+   "chain": "רמי לוי",
+   "name": "מודיעין חדש",
+   "address": "א.ת שילת",
+   "city": "שילת",
    "near": true
   },
   {
@@ -7372,6 +7402,86 @@
    "near": false
   },
   {
+   "key": "POLIZER_11",
+   "scraper": "POLIZER",
+   "store_id": "11",
+   "chain": "פוליצר",
+   "name": "אור עקיבא",
+   "address": "מיכאל גלהנשטיין 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_2",
+   "scraper": "POLIZER",
+   "store_id": "2",
+   "chain": "פוליצר",
+   "name": "ויתקין",
+   "address": "דרך הכפר מרכז הכפר",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_5",
+   "scraper": "POLIZER",
+   "store_id": "5",
+   "chain": "פוליצר",
+   "name": "כרכור",
+   "address": "הנחילות 2",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_4",
+   "scraper": "POLIZER",
+   "store_id": "4",
+   "chain": "פוליצר",
+   "name": "ניסן",
+   "address": "יצחק רבין 11",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_9",
+   "scraper": "POLIZER",
+   "store_id": "9",
+   "chain": "פוליצר",
+   "name": "נתניה",
+   "address": "דודו דותן 10",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_8",
+   "scraper": "POLIZER",
+   "store_id": "8",
+   "chain": "פוליצר",
+   "name": "פרדס חנה",
+   "address": "הגלעד 1",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_3",
+   "scraper": "POLIZER",
+   "store_id": "3",
+   "chain": "פוליצר",
+   "name": "קיסריה",
+   "address": "הרקיע  1 סי סנטר",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "POLIZER_1",
+   "scraper": "POLIZER",
+   "store_id": "1",
+   "chain": "פוליצר",
+   "name": "רמב\"ם",
+   "address": "רמב\"ם 24",
+   "city": "",
+   "near": false
+  },
+  {
    "key": "FRESH_MARKET_AND_SUPER_DOSH_320",
    "scraper": "FRESH_MARKET_AND_SUPER_DOSH",
    "store_id": "320",
@@ -8848,6 +8958,966 @@
    "chain": "קשת טעמים",
    "name": "פודטראק עזריאלי",
    "address": "קניון עזריאלי",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_35",
+   "scraper": "RAMI_LEVY",
+   "store_id": "35",
+   "chain": "רמי לוי",
+   "name": "אשקלון",
+   "address": "המתכנן 8",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_23",
+   "scraper": "RAMI_LEVY",
+   "store_id": "23",
+   "chain": "רמי לוי",
+   "name": "גוש עציון",
+   "address": "צומת גוש עציון",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_8",
+   "scraper": "RAMI_LEVY",
+   "store_id": "8",
+   "chain": "רמי לוי",
+   "name": "שער בנימין",
+   "address": "מרכז מסחרי מטה בנמין",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_69",
+   "scraper": "RAMI_LEVY",
+   "store_id": "69",
+   "chain": "רמי לוי",
+   "name": "אופקים",
+   "address": "מנחם בגין 2",
+   "city": "אופקים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_708",
+   "scraper": "RAMI_LEVY",
+   "store_id": "708",
+   "chain": "רמי לוי",
+   "name": "עזריאלי אור יהודה",
+   "address": "קניון עזריאלי אור יהודה מינוס 1",
+   "city": "אור יהודה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_203",
+   "scraper": "RAMI_LEVY",
+   "store_id": "203",
+   "chain": "רמי לוי",
+   "name": "אילת",
+   "address": "הזגג 11",
+   "city": "אילת",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_53",
+   "scraper": "RAMI_LEVY",
+   "store_id": "53",
+   "chain": "רמי לוי",
+   "name": "אריאל",
+   "address": "הבנאי 6",
+   "city": "אריאל",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_26",
+   "scraper": "RAMI_LEVY",
+   "store_id": "26",
+   "chain": "רמי לוי",
+   "name": "אשדוד",
+   "address": "היהלומים 8",
+   "city": "אשדוד",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_709",
+   "scraper": "RAMI_LEVY",
+   "store_id": "709",
+   "chain": "רמי לוי",
+   "name": "שבט לוי אשדוד",
+   "address": "שבט לוי 14 רובע יב",
+   "city": "אשדוד",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_710",
+   "scraper": "RAMI_LEVY",
+   "store_id": "710",
+   "chain": "רמי לוי",
+   "name": "אלי כהן אשקלון",
+   "address": "אלי כהן 43",
+   "city": "אשקלון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_56",
+   "scraper": "RAMI_LEVY",
+   "store_id": "56",
+   "chain": "רמי לוי",
+   "name": "אשקלון צפון",
+   "address": "צהל 99",
+   "city": "אשקלון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_27",
+   "scraper": "RAMI_LEVY",
+   "store_id": "27",
+   "chain": "רמי לוי",
+   "name": "באר שבע",
+   "address": "הע\"ל 7 עמק שרה",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_63",
+   "scraper": "RAMI_LEVY",
+   "store_id": "63",
+   "chain": "רמי לוי",
+   "name": "ביג באר שבע החדש",
+   "address": "דרך חברון 21",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_711",
+   "scraper": "RAMI_LEVY",
+   "store_id": "711",
+   "chain": "רמי לוי",
+   "name": "רגר באר שבע",
+   "address": "יעקב כהן 12",
+   "city": "באר שבע",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_74",
+   "scraper": "RAMI_LEVY",
+   "store_id": "74",
+   "chain": "רמי לוי",
+   "name": "בית שאן",
+   "address": "",
+   "city": "בית שאן",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_704",
+   "scraper": "RAMI_LEVY",
+   "store_id": "704",
+   "chain": "רמי לוי",
+   "name": "בית הפירות בית שמש",
+   "address": "מרכז מסחרי נוימן",
+   "city": "בית שמש",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_49",
+   "scraper": "RAMI_LEVY",
+   "store_id": "49",
+   "chain": "רמי לוי",
+   "name": "בית שמש",
+   "address": "יגאל אלון 4",
+   "city": "בית שמש",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_71",
+   "scraper": "RAMI_LEVY",
+   "store_id": "71",
+   "chain": "רמי לוי",
+   "name": "רמת בית שמש",
+   "address": "שדרות נהר הירקון 38",
+   "city": "בית שמש",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_12",
+   "scraper": "RAMI_LEVY",
+   "store_id": "12",
+   "chain": "רמי לוי",
+   "name": "ביתר עלית",
+   "address": "החוזה מלובלין 2",
+   "city": "ביתר עילית",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_39",
+   "scraper": "RAMI_LEVY",
+   "store_id": "39",
+   "chain": "רמי לוי",
+   "name": "מרלוג אינטרנט",
+   "address": "https://www.rami-levy.co.il/he",
+   "city": "בני ברק",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_16",
+   "scraper": "RAMI_LEVY",
+   "store_id": "16",
+   "chain": "רמי לוי",
+   "name": "רמת גן איילון",
+   "address": "מבצע קדש 68",
+   "city": "בני ברק",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_45",
+   "scraper": "RAMI_LEVY",
+   "store_id": "45",
+   "chain": "רמי לוי",
+   "name": "בת ים",
+   "address": "העמל 20",
+   "city": "בת ים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_712",
+   "scraper": "RAMI_LEVY",
+   "store_id": "712",
+   "chain": "רמי לוי",
+   "name": "מנחם בגין גבעת שמואל",
+   "address": "מנחם בגין 23",
+   "city": "גבעת שמואל",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_713",
+   "scraper": "RAMI_LEVY",
+   "store_id": "713",
+   "chain": "רמי לוי",
+   "name": "בן גוריון גבעתיים",
+   "address": "בן גוריון 182",
+   "city": "גבעתיים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_714",
+   "scraper": "RAMI_LEVY",
+   "store_id": "714",
+   "chain": "רמי לוי",
+   "name": "מגדיאל הוד השרון",
+   "address": "מגדיאל 57",
+   "city": "הוד השרון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_715",
+   "scraper": "RAMI_LEVY",
+   "store_id": "715",
+   "chain": "רמי לוי",
+   "name": "סוקולוב הרצליה",
+   "address": "סוקולוב 56",
+   "city": "הרצליה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_20",
+   "scraper": "RAMI_LEVY",
+   "store_id": "20",
+   "chain": "רמי לוי",
+   "name": "זכרון יעקב",
+   "address": "קניון זכרון הנשיא 35",
+   "city": "זכרון יעקב",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_717",
+   "scraper": "RAMI_LEVY",
+   "store_id": "717",
+   "chain": "רמי לוי",
+   "name": "הנשיא חדרה",
+   "address": "הנשיא 2",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_716",
+   "scraper": "RAMI_LEVY",
+   "store_id": "716",
+   "chain": "רמי לוי",
+   "name": "הרצל חדרה",
+   "address": "הרצל 27",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_44",
+   "scraper": "RAMI_LEVY",
+   "store_id": "44",
+   "chain": "רמי לוי",
+   "name": "חדרה",
+   "address": "השלום 1",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_58",
+   "scraper": "RAMI_LEVY",
+   "store_id": "58",
+   "chain": "רמי לוי",
+   "name": "חדרה ויוה",
+   "address": "תרנ\"א 20",
+   "city": "חדרה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_50",
+   "scraper": "RAMI_LEVY",
+   "store_id": "50",
+   "chain": "רמי לוי",
+   "name": "חולון",
+   "address": "תמנע 6",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_718",
+   "scraper": "RAMI_LEVY",
+   "store_id": "718",
+   "chain": "רמי לוי",
+   "name": "שוויצריה סוקולוב",
+   "address": "סוקולוב 84",
+   "city": "חולון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_19",
+   "scraper": "RAMI_LEVY",
+   "store_id": "19",
+   "chain": "רמי לוי",
+   "name": "אדמרליטי",
+   "address": "חלוצי התעשיה 73",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_64",
+   "scraper": "RAMI_LEVY",
+   "store_id": "64",
+   "chain": "רמי לוי",
+   "name": "אור עקיבא",
+   "address": "הכרמל 1",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_57",
+   "scraper": "RAMI_LEVY",
+   "store_id": "57",
+   "chain": "רמי לוי",
+   "name": "עזריאלי חיפה",
+   "address": "משה פלימן 4",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_62",
+   "scraper": "RAMI_LEVY",
+   "store_id": "62",
+   "chain": "רמי לוי",
+   "name": "צק פוסט",
+   "address": "בר יהודה ישראל 111",
+   "city": "חיפה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_14",
+   "scraper": "RAMI_LEVY",
+   "store_id": "14",
+   "chain": "רמי לוי",
+   "name": "טבריה",
+   "address": "המברג 1",
+   "city": "טבריה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_40",
+   "scraper": "RAMI_LEVY",
+   "store_id": "40",
+   "chain": "רמי לוי",
+   "name": "יבנה",
+   "address": "הקישון 9 קניון G",
+   "city": "יבנה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_706",
+   "scraper": "RAMI_LEVY",
+   "store_id": "706",
+   "chain": "רמי לוי",
+   "name": "ב.הפירות ארמון הנציב",
+   "address": "עולי הגרדום 1",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_2",
+   "scraper": "RAMI_LEVY",
+   "store_id": "2",
+   "chain": "רמי לוי",
+   "name": "בזק מחסני מזון",
+   "address": "יד חרוצים 18",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_700",
+   "scraper": "RAMI_LEVY",
+   "store_id": "700",
+   "chain": "רמי לוי",
+   "name": "בית הפירות פסגת זאב",
+   "address": "שדרות משה דיין 32",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_703",
+   "scraper": "RAMI_LEVY",
+   "store_id": "703",
+   "chain": "רמי לוי",
+   "name": "בית הפירות פת",
+   "address": "שדרות דב יוסף",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_705",
+   "scraper": "RAMI_LEVY",
+   "store_id": "705",
+   "chain": "רמי לוי",
+   "name": "בית הפירות קריית יוב",
+   "address": "1 אורוגוואי",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_13",
+   "scraper": "RAMI_LEVY",
+   "store_id": "13",
+   "chain": "רמי לוי",
+   "name": "גבעת שאול",
+   "address": "בית הדפוס 13",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_22",
+   "scraper": "RAMI_LEVY",
+   "store_id": "22",
+   "chain": "רמי לוי",
+   "name": "כנפי נשרים",
+   "address": "כנפי נשרים 26",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_48",
+   "scraper": "RAMI_LEVY",
+   "store_id": "48",
+   "chain": "רמי לוי",
+   "name": "עטרות",
+   "address": "קניון עטרות",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_5",
+   "scraper": "RAMI_LEVY",
+   "store_id": "5",
+   "chain": "רמי לוי",
+   "name": "רב מכר",
+   "address": "הפרסה 3",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_3",
+   "scraper": "RAMI_LEVY",
+   "store_id": "3",
+   "chain": "רמי לוי",
+   "name": "רמות",
+   "address": "90 דרך החורש",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_1",
+   "scraper": "RAMI_LEVY",
+   "store_id": "1",
+   "chain": "רמי לוי",
+   "name": "תלפיות",
+   "address": "האומן,15",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_33",
+   "scraper": "RAMI_LEVY",
+   "store_id": "33",
+   "chain": "רמי לוי",
+   "name": "כפר סבא",
+   "address": "גלגלי פלדה 2",
+   "city": "כפר סבא",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_719",
+   "scraper": "RAMI_LEVY",
+   "store_id": "719",
+   "chain": "רמי לוי",
+   "name": "רוטשילד כפר סבא",
+   "address": "רוטשילד 39",
+   "city": "כפר סבא",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_36",
+   "scraper": "RAMI_LEVY",
+   "store_id": "36",
+   "chain": "רמי לוי",
+   "name": "כרמיאל",
+   "address": "היוצרים 7",
+   "city": "כרמיאל",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_7",
+   "scraper": "RAMI_LEVY",
+   "store_id": "7",
+   "chain": "רמי לוי",
+   "name": "מבשרת",
+   "address": "שדרות החוצבים 10",
+   "city": "מבשרת ציון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_66",
+   "scraper": "RAMI_LEVY",
+   "store_id": "66",
+   "chain": "רמי לוי",
+   "name": "מגדל העמק",
+   "address": "כפר החורש",
+   "city": "מגדל העמק",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_6",
+   "scraper": "RAMI_LEVY",
+   "store_id": "6",
+   "chain": "רמי לוי",
+   "name": "מישור אדומים",
+   "address": "איתם 1",
+   "city": "מעלה אדומים",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_32",
+   "scraper": "RAMI_LEVY",
+   "store_id": "32",
+   "chain": "רמי לוי",
+   "name": "נהריה",
+   "address": "היוצרים א.ת צפוני",
+   "city": "נהריה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_15",
+   "scraper": "RAMI_LEVY",
+   "store_id": "15",
+   "chain": "רמי לוי",
+   "name": "נשר",
+   "address": "דרך השלום 13",
+   "city": "נשר",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_31",
+   "scraper": "RAMI_LEVY",
+   "store_id": "31",
+   "chain": "רמי לוי",
+   "name": "נתיבות",
+   "address": "צומת בית הגדי",
+   "city": "נתיבות",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_720",
+   "scraper": "RAMI_LEVY",
+   "store_id": "720",
+   "chain": "רמי לוי",
+   "name": "הרטום נתניה",
+   "address": "הרטום 40",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_68",
+   "scraper": "RAMI_LEVY",
+   "store_id": "68",
+   "chain": "רמי לוי",
+   "name": "יהלום נתניה",
+   "address": "",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_24",
+   "scraper": "RAMI_LEVY",
+   "store_id": "24",
+   "chain": "רמי לוי",
+   "name": "נתניה פולג",
+   "address": "המחקר 3",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_37",
+   "scraper": "RAMI_LEVY",
+   "store_id": "37",
+   "chain": "רמי לוי",
+   "name": "נתניה צפון (אורזים)",
+   "address": "האורזים 8",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_721",
+   "scraper": "RAMI_LEVY",
+   "store_id": "721",
+   "chain": "רמי לוי",
+   "name": "שוויצריה ויצמן נתניה",
+   "address": "וייצמן 14",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_28",
+   "scraper": "RAMI_LEVY",
+   "store_id": "28",
+   "chain": "רמי לוי",
+   "name": "עכו",
+   "address": "בוליטמור 2 עין המפרץ",
+   "city": "עכו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_722",
+   "scraper": "RAMI_LEVY",
+   "store_id": "722",
+   "chain": "רמי לוי",
+   "name": "חטיבה תשע עפולה",
+   "address": "חטיבה תשע 34",
+   "city": "עפולה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_11",
+   "scraper": "RAMI_LEVY",
+   "store_id": "11",
+   "chain": "רמי לוי",
+   "name": "עפולה",
+   "address": "יהושוע  חנקין 14",
+   "city": "עפולה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_29",
+   "scraper": "RAMI_LEVY",
+   "store_id": "29",
+   "chain": "רמי לוי",
+   "name": "פרדס חנה ביג",
+   "address": "תדהר 1",
+   "city": "פרדס חנה-כרכור",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_723",
+   "scraper": "RAMI_LEVY",
+   "store_id": "723",
+   "chain": "רמי לוי",
+   "name": "הארז פרדסיה",
+   "address": "הארז 32",
+   "city": "פרדסיה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_34",
+   "scraper": "RAMI_LEVY",
+   "store_id": "34",
+   "chain": "רמי לוי",
+   "name": "פתח תקווה",
+   "address": "הסיבים 37",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_724",
+   "scraper": "RAMI_LEVY",
+   "store_id": "724",
+   "chain": "רמי לוי",
+   "name": "קניון אבנת פתח תקווה",
+   "address": "זבוטינסקי 72",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_726",
+   "scraper": "RAMI_LEVY",
+   "store_id": "726",
+   "chain": "רמי לוי",
+   "name": "רוטשילד פתח תקווה",
+   "address": "רוטשילד 182",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_725",
+   "scraper": "RAMI_LEVY",
+   "store_id": "725",
+   "chain": "רמי לוי",
+   "name": "שטמפפר פתח תקווה",
+   "address": "שטמפפר 37",
+   "city": "פתח תקווה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_30",
+   "scraper": "RAMI_LEVY",
+   "store_id": "30",
+   "chain": "רמי לוי",
+   "name": "קדימה",
+   "address": "הזרם 2",
+   "city": "קדימה-צורן",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_727",
+   "scraper": "RAMI_LEVY",
+   "store_id": "727",
+   "chain": "רמי לוי",
+   "name": "קיריון קרית ביאליק",
+   "address": "דרך עכו 192",
+   "city": "קרית ביאליק",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_61",
+   "scraper": "RAMI_LEVY",
+   "store_id": "61",
+   "chain": "רמי לוי",
+   "name": "כרמי גת",
+   "address": "כרמי גת",
+   "city": "קרית גת",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_54",
+   "scraper": "RAMI_LEVY",
+   "store_id": "54",
+   "chain": "רמי לוי",
+   "name": "קרית גת",
+   "address": "דרך הדרום 3 מרכז ביג",
+   "city": "קרית גת",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_9",
+   "scraper": "RAMI_LEVY",
+   "store_id": "9",
+   "chain": "רמי לוי",
+   "name": "קסיטנה",
+   "address": "א.ת באר טוביה",
+   "city": "קרית מלאכי",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_38",
+   "scraper": "RAMI_LEVY",
+   "store_id": "38",
+   "chain": "רמי לוי",
+   "name": "קרית שמונה",
+   "address": "איזור תעשיה צפוני קרית שמונה",
+   "city": "קרית שמונה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_17",
+   "scraper": "RAMI_LEVY",
+   "store_id": "17",
+   "chain": "רמי לוי",
+   "name": "ראש העין",
+   "address": "הזית 10",
+   "city": "ראש העין",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_728",
+   "scraper": "RAMI_LEVY",
+   "store_id": "728",
+   "chain": "רמי לוי",
+   "name": "שבזי ראש העין",
+   "address": "שבזי 12",
+   "city": "ראש העין",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_729",
+   "scraper": "RAMI_LEVY",
+   "store_id": "729",
+   "chain": "רמי לוי",
+   "name": "קניון הבאר",
+   "address": "קניון הבאר",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_43",
+   "scraper": "RAMI_LEVY",
+   "store_id": "43",
+   "chain": "רמי לוי",
+   "name": "ראשון לציון",
+   "address": "שד משה דיין מתחם סינימה",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_730",
+   "scraper": "RAMI_LEVY",
+   "store_id": "730",
+   "chain": "רמי לוי",
+   "name": "רוטשילד ראשון לציון",
+   "address": "רוטשילד 45",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_41",
+   "scraper": "RAMI_LEVY",
+   "store_id": "41",
+   "chain": "רמי לוי",
+   "name": "רחובות",
+   "address": "מוטי קינד 1",
+   "city": "רחובות",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_59",
+   "scraper": "RAMI_LEVY",
+   "store_id": "59",
+   "chain": "רמי לוי",
+   "name": "רמלה",
+   "address": "שדרות הרצל 91",
+   "city": "רמלה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_731",
+   "scraper": "RAMI_LEVY",
+   "store_id": "731",
+   "chain": "רמי לוי",
+   "name": "ביאליק רמת גן",
+   "address": "ביאליק 79",
+   "city": "רמת גן",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_732",
+   "scraper": "RAMI_LEVY",
+   "store_id": "732",
+   "chain": "רמי לוי",
+   "name": "אחוזה רעננה",
+   "address": "אחוזה 83",
+   "city": "רעננה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_46",
+   "scraper": "RAMI_LEVY",
+   "store_id": "46",
+   "chain": "רמי לוי",
+   "name": "רעננה",
+   "address": "החרושת 12",
+   "city": "רעננה",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_70",
+   "scraper": "RAMI_LEVY",
+   "store_id": "70",
+   "chain": "רמי לוי",
+   "name": "שדרות",
+   "address": "המשעול הל\"ה 4",
+   "city": "שדרות",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_734",
+   "scraper": "RAMI_LEVY",
+   "store_id": "734",
+   "chain": "רמי לוי",
+   "name": "אסתר המלכה תל אביב",
+   "address": "אסתר המלכה 4",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_733",
+   "scraper": "RAMI_LEVY",
+   "store_id": "733",
+   "chain": "רמי לוי",
+   "name": "בן יהודה תל אביב",
+   "address": "בן יהודה 23",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_737",
+   "scraper": "RAMI_LEVY",
+   "store_id": "737",
+   "chain": "רמי לוי",
+   "name": "בן יהודה תל אביב",
+   "address": "בן יהודה 174",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_735",
+   "scraper": "RAMI_LEVY",
+   "store_id": "735",
+   "chain": "רמי לוי",
+   "name": "החשמונאים תל אביב",
+   "address": "חשמונאים 100",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_55",
+   "scraper": "RAMI_LEVY",
+   "store_id": "55",
+   "chain": "רמי לוי",
+   "name": "רמת החייל",
+   "address": "דבורה הנביאה 127",
+   "city": "תל אביב - יפו",
+   "near": false
+  },
+  {
+   "key": "RAMI_LEVY_736",
+   "scraper": "RAMI_LEVY",
+   "store_id": "736",
+   "chain": "רמי לוי",
+   "name": "שוקן תל אביב",
+   "address": "שוקן 1",
    "city": "תל אביב - יפו",
    "near": false
   },
@@ -13399,1076 +14469,6 @@
    "name": "תכלת מרדכי",
    "address": "תכלת מרדכי 1",
    "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_42",
-   "scraper": "RAMI_LEVY",
-   "store_id": "42",
-   "chain": "רמי לוי",
-   "name": "לוד",
-   "address": "שד הציונות 1",
-   "city": "לוד",
-   "near": true
-  },
-  {
-   "key": "RAMI_LEVY_25",
-   "scraper": "RAMI_LEVY",
-   "store_id": "25",
-   "chain": "רמי לוי",
-   "name": "מודעין ישפרו",
-   "address": "החרט 1 מרכז עינב ישפרו",
-   "city": "מודיעין-מכבים-רעות",
-   "near": true
-  },
-  {
-   "key": "RAMI_LEVY_10",
-   "scraper": "RAMI_LEVY",
-   "store_id": "10",
-   "chain": "רמי לוי",
-   "name": "מודיעין חדש",
-   "address": "א.ת שילת",
-   "city": "שילת",
-   "near": true
-  },
-  {
-   "key": "POLIZER_11",
-   "scraper": "POLIZER",
-   "store_id": "11",
-   "chain": "פוליצר",
-   "name": "אור עקיבא",
-   "address": "מיכאל גלהנשטיין 1",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_2",
-   "scraper": "POLIZER",
-   "store_id": "2",
-   "chain": "פוליצר",
-   "name": "ויתקין",
-   "address": "דרך הכפר מרכז הכפר",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_5",
-   "scraper": "POLIZER",
-   "store_id": "5",
-   "chain": "פוליצר",
-   "name": "כרכור",
-   "address": "הנחילות 2",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_4",
-   "scraper": "POLIZER",
-   "store_id": "4",
-   "chain": "פוליצר",
-   "name": "ניסן",
-   "address": "יצחק רבין 11",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_9",
-   "scraper": "POLIZER",
-   "store_id": "9",
-   "chain": "פוליצר",
-   "name": "נתניה",
-   "address": "דודו דותן 10",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_8",
-   "scraper": "POLIZER",
-   "store_id": "8",
-   "chain": "פוליצר",
-   "name": "פרדס חנה",
-   "address": "הגלעד 1",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_3",
-   "scraper": "POLIZER",
-   "store_id": "3",
-   "chain": "פוליצר",
-   "name": "קיסריה",
-   "address": "הרקיע  1 סי סנטר",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "POLIZER_1",
-   "scraper": "POLIZER",
-   "store_id": "1",
-   "chain": "פוליצר",
-   "name": "רמב\"ם",
-   "address": "רמב\"ם 24",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_35",
-   "scraper": "RAMI_LEVY",
-   "store_id": "35",
-   "chain": "רמי לוי",
-   "name": "אשקלון",
-   "address": "המתכנן 8",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_23",
-   "scraper": "RAMI_LEVY",
-   "store_id": "23",
-   "chain": "רמי לוי",
-   "name": "גוש עציון",
-   "address": "צומת גוש עציון",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_8",
-   "scraper": "RAMI_LEVY",
-   "store_id": "8",
-   "chain": "רמי לוי",
-   "name": "שער בנימין",
-   "address": "מרכז מסחרי מטה בנמין",
-   "city": "",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_69",
-   "scraper": "RAMI_LEVY",
-   "store_id": "69",
-   "chain": "רמי לוי",
-   "name": "אופקים",
-   "address": "מנחם בגין 2",
-   "city": "אופקים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_708",
-   "scraper": "RAMI_LEVY",
-   "store_id": "708",
-   "chain": "רמי לוי",
-   "name": "עזריאלי אור יהודה",
-   "address": "קניון עזריאלי אור יהודה מינוס 1",
-   "city": "אור יהודה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_203",
-   "scraper": "RAMI_LEVY",
-   "store_id": "203",
-   "chain": "רמי לוי",
-   "name": "אילת",
-   "address": "הזגג 11",
-   "city": "אילת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_53",
-   "scraper": "RAMI_LEVY",
-   "store_id": "53",
-   "chain": "רמי לוי",
-   "name": "אריאל",
-   "address": "הבנאי 6",
-   "city": "אריאל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_26",
-   "scraper": "RAMI_LEVY",
-   "store_id": "26",
-   "chain": "רמי לוי",
-   "name": "אשדוד",
-   "address": "היהלומים 8",
-   "city": "אשדוד",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_709",
-   "scraper": "RAMI_LEVY",
-   "store_id": "709",
-   "chain": "רמי לוי",
-   "name": "שבט לוי אשדוד",
-   "address": "שבט לוי 14 רובע יב",
-   "city": "אשדוד",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_710",
-   "scraper": "RAMI_LEVY",
-   "store_id": "710",
-   "chain": "רמי לוי",
-   "name": "אלי כהן אשקלון",
-   "address": "אלי כהן 43",
-   "city": "אשקלון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_56",
-   "scraper": "RAMI_LEVY",
-   "store_id": "56",
-   "chain": "רמי לוי",
-   "name": "אשקלון צפון",
-   "address": "צהל 99",
-   "city": "אשקלון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_27",
-   "scraper": "RAMI_LEVY",
-   "store_id": "27",
-   "chain": "רמי לוי",
-   "name": "באר שבע",
-   "address": "הע\"ל 7 עמק שרה",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_63",
-   "scraper": "RAMI_LEVY",
-   "store_id": "63",
-   "chain": "רמי לוי",
-   "name": "ביג באר שבע החדש",
-   "address": "דרך חברון 21",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_711",
-   "scraper": "RAMI_LEVY",
-   "store_id": "711",
-   "chain": "רמי לוי",
-   "name": "רגר באר שבע",
-   "address": "יעקב כהן 12",
-   "city": "באר שבע",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_74",
-   "scraper": "RAMI_LEVY",
-   "store_id": "74",
-   "chain": "רמי לוי",
-   "name": "בית שאן",
-   "address": "",
-   "city": "בית שאן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_704",
-   "scraper": "RAMI_LEVY",
-   "store_id": "704",
-   "chain": "רמי לוי",
-   "name": "בית הפירות בית שמש",
-   "address": "מרכז מסחרי נוימן",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_49",
-   "scraper": "RAMI_LEVY",
-   "store_id": "49",
-   "chain": "רמי לוי",
-   "name": "בית שמש",
-   "address": "יגאל אלון 4",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_71",
-   "scraper": "RAMI_LEVY",
-   "store_id": "71",
-   "chain": "רמי לוי",
-   "name": "רמת בית שמש",
-   "address": "שדרות נהר הירקון 38",
-   "city": "בית שמש",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_12",
-   "scraper": "RAMI_LEVY",
-   "store_id": "12",
-   "chain": "רמי לוי",
-   "name": "ביתר עלית",
-   "address": "החוזה מלובלין 2",
-   "city": "ביתר עילית",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_39",
-   "scraper": "RAMI_LEVY",
-   "store_id": "39",
-   "chain": "רמי לוי",
-   "name": "מרלוג אינטרנט",
-   "address": "https://www.rami-levy.co.il/he",
-   "city": "בני ברק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_16",
-   "scraper": "RAMI_LEVY",
-   "store_id": "16",
-   "chain": "רמי לוי",
-   "name": "רמת גן איילון",
-   "address": "מבצע קדש 68",
-   "city": "בני ברק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_45",
-   "scraper": "RAMI_LEVY",
-   "store_id": "45",
-   "chain": "רמי לוי",
-   "name": "בת ים",
-   "address": "העמל 20",
-   "city": "בת ים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_712",
-   "scraper": "RAMI_LEVY",
-   "store_id": "712",
-   "chain": "רמי לוי",
-   "name": "מנחם בגין גבעת שמואל",
-   "address": "מנחם בגין 23",
-   "city": "גבעת שמואל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_713",
-   "scraper": "RAMI_LEVY",
-   "store_id": "713",
-   "chain": "רמי לוי",
-   "name": "בן גוריון גבעתיים",
-   "address": "בן גוריון 182",
-   "city": "גבעתיים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_714",
-   "scraper": "RAMI_LEVY",
-   "store_id": "714",
-   "chain": "רמי לוי",
-   "name": "מגדיאל הוד השרון",
-   "address": "מגדיאל 57",
-   "city": "הוד השרון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_715",
-   "scraper": "RAMI_LEVY",
-   "store_id": "715",
-   "chain": "רמי לוי",
-   "name": "סוקולוב הרצליה",
-   "address": "סוקולוב 56",
-   "city": "הרצליה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_20",
-   "scraper": "RAMI_LEVY",
-   "store_id": "20",
-   "chain": "רמי לוי",
-   "name": "זכרון יעקב",
-   "address": "קניון זכרון הנשיא 35",
-   "city": "זכרון יעקב",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_717",
-   "scraper": "RAMI_LEVY",
-   "store_id": "717",
-   "chain": "רמי לוי",
-   "name": "הנשיא חדרה",
-   "address": "הנשיא 2",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_716",
-   "scraper": "RAMI_LEVY",
-   "store_id": "716",
-   "chain": "רמי לוי",
-   "name": "הרצל חדרה",
-   "address": "הרצל 27",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_44",
-   "scraper": "RAMI_LEVY",
-   "store_id": "44",
-   "chain": "רמי לוי",
-   "name": "חדרה",
-   "address": "השלום 1",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_58",
-   "scraper": "RAMI_LEVY",
-   "store_id": "58",
-   "chain": "רמי לוי",
-   "name": "חדרה ויוה",
-   "address": "תרנ\"א 20",
-   "city": "חדרה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_50",
-   "scraper": "RAMI_LEVY",
-   "store_id": "50",
-   "chain": "רמי לוי",
-   "name": "חולון",
-   "address": "תמנע 6",
-   "city": "חולון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_718",
-   "scraper": "RAMI_LEVY",
-   "store_id": "718",
-   "chain": "רמי לוי",
-   "name": "שוויצריה סוקולוב",
-   "address": "סוקולוב 84",
-   "city": "חולון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_19",
-   "scraper": "RAMI_LEVY",
-   "store_id": "19",
-   "chain": "רמי לוי",
-   "name": "אדמרליטי",
-   "address": "חלוצי התעשיה 73",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_64",
-   "scraper": "RAMI_LEVY",
-   "store_id": "64",
-   "chain": "רמי לוי",
-   "name": "אור עקיבא",
-   "address": "הכרמל 1",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_57",
-   "scraper": "RAMI_LEVY",
-   "store_id": "57",
-   "chain": "רמי לוי",
-   "name": "עזריאלי חיפה",
-   "address": "משה פלימן 4",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_62",
-   "scraper": "RAMI_LEVY",
-   "store_id": "62",
-   "chain": "רמי לוי",
-   "name": "צק פוסט",
-   "address": "בר יהודה ישראל 111",
-   "city": "חיפה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_14",
-   "scraper": "RAMI_LEVY",
-   "store_id": "14",
-   "chain": "רמי לוי",
-   "name": "טבריה",
-   "address": "המברג 1",
-   "city": "טבריה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_40",
-   "scraper": "RAMI_LEVY",
-   "store_id": "40",
-   "chain": "רמי לוי",
-   "name": "יבנה",
-   "address": "הקישון 9 קניון G",
-   "city": "יבנה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_706",
-   "scraper": "RAMI_LEVY",
-   "store_id": "706",
-   "chain": "רמי לוי",
-   "name": "ב.הפירות ארמון הנציב",
-   "address": "עולי הגרדום 1",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_2",
-   "scraper": "RAMI_LEVY",
-   "store_id": "2",
-   "chain": "רמי לוי",
-   "name": "בזק מחסני מזון",
-   "address": "יד חרוצים 18",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_700",
-   "scraper": "RAMI_LEVY",
-   "store_id": "700",
-   "chain": "רמי לוי",
-   "name": "בית הפירות פסגת זאב",
-   "address": "שדרות משה דיין 32",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_703",
-   "scraper": "RAMI_LEVY",
-   "store_id": "703",
-   "chain": "רמי לוי",
-   "name": "בית הפירות פת",
-   "address": "שדרות דב יוסף",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_705",
-   "scraper": "RAMI_LEVY",
-   "store_id": "705",
-   "chain": "רמי לוי",
-   "name": "בית הפירות קריית יוב",
-   "address": "1 אורוגוואי",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_13",
-   "scraper": "RAMI_LEVY",
-   "store_id": "13",
-   "chain": "רמי לוי",
-   "name": "גבעת שאול",
-   "address": "בית הדפוס 13",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_22",
-   "scraper": "RAMI_LEVY",
-   "store_id": "22",
-   "chain": "רמי לוי",
-   "name": "כנפי נשרים",
-   "address": "כנפי נשרים 26",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_48",
-   "scraper": "RAMI_LEVY",
-   "store_id": "48",
-   "chain": "רמי לוי",
-   "name": "עטרות",
-   "address": "קניון עטרות",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_5",
-   "scraper": "RAMI_LEVY",
-   "store_id": "5",
-   "chain": "רמי לוי",
-   "name": "רב מכר",
-   "address": "הפרסה 3",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_3",
-   "scraper": "RAMI_LEVY",
-   "store_id": "3",
-   "chain": "רמי לוי",
-   "name": "רמות",
-   "address": "90 דרך החורש",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_1",
-   "scraper": "RAMI_LEVY",
-   "store_id": "1",
-   "chain": "רמי לוי",
-   "name": "תלפיות",
-   "address": "האומן,15",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_33",
-   "scraper": "RAMI_LEVY",
-   "store_id": "33",
-   "chain": "רמי לוי",
-   "name": "כפר סבא",
-   "address": "גלגלי פלדה 2",
-   "city": "כפר סבא",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_719",
-   "scraper": "RAMI_LEVY",
-   "store_id": "719",
-   "chain": "רמי לוי",
-   "name": "רוטשילד כפר סבא",
-   "address": "רוטשילד 39",
-   "city": "כפר סבא",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_36",
-   "scraper": "RAMI_LEVY",
-   "store_id": "36",
-   "chain": "רמי לוי",
-   "name": "כרמיאל",
-   "address": "היוצרים 7",
-   "city": "כרמיאל",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_7",
-   "scraper": "RAMI_LEVY",
-   "store_id": "7",
-   "chain": "רמי לוי",
-   "name": "מבשרת",
-   "address": "שדרות החוצבים 10",
-   "city": "מבשרת ציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_66",
-   "scraper": "RAMI_LEVY",
-   "store_id": "66",
-   "chain": "רמי לוי",
-   "name": "מגדל העמק",
-   "address": "כפר החורש",
-   "city": "מגדל העמק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_6",
-   "scraper": "RAMI_LEVY",
-   "store_id": "6",
-   "chain": "רמי לוי",
-   "name": "מישור אדומים",
-   "address": "איתם 1",
-   "city": "מעלה אדומים",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_32",
-   "scraper": "RAMI_LEVY",
-   "store_id": "32",
-   "chain": "רמי לוי",
-   "name": "נהריה",
-   "address": "היוצרים א.ת צפוני",
-   "city": "נהריה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_15",
-   "scraper": "RAMI_LEVY",
-   "store_id": "15",
-   "chain": "רמי לוי",
-   "name": "נשר",
-   "address": "דרך השלום 13",
-   "city": "נשר",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_31",
-   "scraper": "RAMI_LEVY",
-   "store_id": "31",
-   "chain": "רמי לוי",
-   "name": "נתיבות",
-   "address": "צומת בית הגדי",
-   "city": "נתיבות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_720",
-   "scraper": "RAMI_LEVY",
-   "store_id": "720",
-   "chain": "רמי לוי",
-   "name": "הרטום נתניה",
-   "address": "הרטום 40",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_68",
-   "scraper": "RAMI_LEVY",
-   "store_id": "68",
-   "chain": "רמי לוי",
-   "name": "יהלום נתניה",
-   "address": "",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_24",
-   "scraper": "RAMI_LEVY",
-   "store_id": "24",
-   "chain": "רמי לוי",
-   "name": "נתניה פולג",
-   "address": "המחקר 3",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_37",
-   "scraper": "RAMI_LEVY",
-   "store_id": "37",
-   "chain": "רמי לוי",
-   "name": "נתניה צפון (אורזים)",
-   "address": "האורזים 8",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_721",
-   "scraper": "RAMI_LEVY",
-   "store_id": "721",
-   "chain": "רמי לוי",
-   "name": "שוויצריה ויצמן נתניה",
-   "address": "וייצמן 14",
-   "city": "נתניה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_28",
-   "scraper": "RAMI_LEVY",
-   "store_id": "28",
-   "chain": "רמי לוי",
-   "name": "עכו",
-   "address": "בוליטמור 2 עין המפרץ",
-   "city": "עכו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_722",
-   "scraper": "RAMI_LEVY",
-   "store_id": "722",
-   "chain": "רמי לוי",
-   "name": "חטיבה תשע עפולה",
-   "address": "חטיבה תשע 34",
-   "city": "עפולה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_11",
-   "scraper": "RAMI_LEVY",
-   "store_id": "11",
-   "chain": "רמי לוי",
-   "name": "עפולה",
-   "address": "יהושוע  חנקין 14",
-   "city": "עפולה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_29",
-   "scraper": "RAMI_LEVY",
-   "store_id": "29",
-   "chain": "רמי לוי",
-   "name": "פרדס חנה ביג",
-   "address": "תדהר 1",
-   "city": "פרדס חנה-כרכור",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_723",
-   "scraper": "RAMI_LEVY",
-   "store_id": "723",
-   "chain": "רמי לוי",
-   "name": "הארז פרדסיה",
-   "address": "הארז 32",
-   "city": "פרדסיה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_34",
-   "scraper": "RAMI_LEVY",
-   "store_id": "34",
-   "chain": "רמי לוי",
-   "name": "פתח תקווה",
-   "address": "הסיבים 37",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_724",
-   "scraper": "RAMI_LEVY",
-   "store_id": "724",
-   "chain": "רמי לוי",
-   "name": "קניון אבנת פתח תקווה",
-   "address": "זבוטינסקי 72",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_726",
-   "scraper": "RAMI_LEVY",
-   "store_id": "726",
-   "chain": "רמי לוי",
-   "name": "רוטשילד פתח תקווה",
-   "address": "רוטשילד 182",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_725",
-   "scraper": "RAMI_LEVY",
-   "store_id": "725",
-   "chain": "רמי לוי",
-   "name": "שטמפפר פתח תקווה",
-   "address": "שטמפפר 37",
-   "city": "פתח תקווה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_30",
-   "scraper": "RAMI_LEVY",
-   "store_id": "30",
-   "chain": "רמי לוי",
-   "name": "קדימה",
-   "address": "הזרם 2",
-   "city": "קדימה-צורן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_727",
-   "scraper": "RAMI_LEVY",
-   "store_id": "727",
-   "chain": "רמי לוי",
-   "name": "קיריון קרית ביאליק",
-   "address": "דרך עכו 192",
-   "city": "קרית ביאליק",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_61",
-   "scraper": "RAMI_LEVY",
-   "store_id": "61",
-   "chain": "רמי לוי",
-   "name": "כרמי גת",
-   "address": "כרמי גת",
-   "city": "קרית גת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_54",
-   "scraper": "RAMI_LEVY",
-   "store_id": "54",
-   "chain": "רמי לוי",
-   "name": "קרית גת",
-   "address": "דרך הדרום 3 מרכז ביג",
-   "city": "קרית גת",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_9",
-   "scraper": "RAMI_LEVY",
-   "store_id": "9",
-   "chain": "רמי לוי",
-   "name": "קסיטנה",
-   "address": "א.ת באר טוביה",
-   "city": "קרית מלאכי",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_38",
-   "scraper": "RAMI_LEVY",
-   "store_id": "38",
-   "chain": "רמי לוי",
-   "name": "קרית שמונה",
-   "address": "איזור תעשיה צפוני קרית שמונה",
-   "city": "קרית שמונה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_17",
-   "scraper": "RAMI_LEVY",
-   "store_id": "17",
-   "chain": "רמי לוי",
-   "name": "ראש העין",
-   "address": "הזית 10",
-   "city": "ראש העין",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_728",
-   "scraper": "RAMI_LEVY",
-   "store_id": "728",
-   "chain": "רמי לוי",
-   "name": "שבזי ראש העין",
-   "address": "שבזי 12",
-   "city": "ראש העין",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_729",
-   "scraper": "RAMI_LEVY",
-   "store_id": "729",
-   "chain": "רמי לוי",
-   "name": "קניון הבאר",
-   "address": "קניון הבאר",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_43",
-   "scraper": "RAMI_LEVY",
-   "store_id": "43",
-   "chain": "רמי לוי",
-   "name": "ראשון לציון",
-   "address": "שד משה דיין מתחם סינימה",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_730",
-   "scraper": "RAMI_LEVY",
-   "store_id": "730",
-   "chain": "רמי לוי",
-   "name": "רוטשילד ראשון לציון",
-   "address": "רוטשילד 45",
-   "city": "ראשון לציון",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_41",
-   "scraper": "RAMI_LEVY",
-   "store_id": "41",
-   "chain": "רמי לוי",
-   "name": "רחובות",
-   "address": "מוטי קינד 1",
-   "city": "רחובות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_59",
-   "scraper": "RAMI_LEVY",
-   "store_id": "59",
-   "chain": "רמי לוי",
-   "name": "רמלה",
-   "address": "שדרות הרצל 91",
-   "city": "רמלה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_731",
-   "scraper": "RAMI_LEVY",
-   "store_id": "731",
-   "chain": "רמי לוי",
-   "name": "ביאליק רמת גן",
-   "address": "ביאליק 79",
-   "city": "רמת גן",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_732",
-   "scraper": "RAMI_LEVY",
-   "store_id": "732",
-   "chain": "רמי לוי",
-   "name": "אחוזה רעננה",
-   "address": "אחוזה 83",
-   "city": "רעננה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_46",
-   "scraper": "RAMI_LEVY",
-   "store_id": "46",
-   "chain": "רמי לוי",
-   "name": "רעננה",
-   "address": "החרושת 12",
-   "city": "רעננה",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_70",
-   "scraper": "RAMI_LEVY",
-   "store_id": "70",
-   "chain": "רמי לוי",
-   "name": "שדרות",
-   "address": "המשעול הל\"ה 4",
-   "city": "שדרות",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_734",
-   "scraper": "RAMI_LEVY",
-   "store_id": "734",
-   "chain": "רמי לוי",
-   "name": "אסתר המלכה תל אביב",
-   "address": "אסתר המלכה 4",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_733",
-   "scraper": "RAMI_LEVY",
-   "store_id": "733",
-   "chain": "רמי לוי",
-   "name": "בן יהודה תל אביב",
-   "address": "בן יהודה 23",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_737",
-   "scraper": "RAMI_LEVY",
-   "store_id": "737",
-   "chain": "רמי לוי",
-   "name": "בן יהודה תל אביב",
-   "address": "בן יהודה 174",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_735",
-   "scraper": "RAMI_LEVY",
-   "store_id": "735",
-   "chain": "רמי לוי",
-   "name": "החשמונאים תל אביב",
-   "address": "חשמונאים 100",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_55",
-   "scraper": "RAMI_LEVY",
-   "store_id": "55",
-   "chain": "רמי לוי",
-   "name": "רמת החייל",
-   "address": "דבורה הנביאה 127",
-   "city": "תל אביב - יפו",
-   "near": false
-  },
-  {
-   "key": "RAMI_LEVY_736",
-   "scraper": "RAMI_LEVY",
-   "store_id": "736",
-   "chain": "רמי לוי",
-   "name": "שוקן תל אביב",
-   "address": "שוקן 1",
-   "city": "תל אביב - יפו",
    "near": false
   }
  ]
