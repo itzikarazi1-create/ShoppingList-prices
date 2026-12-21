@@ -7,6 +7,9 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "47 3 * * *"   # ~05:47 Israel time
+  workflow_run:            # a new list of stores (Sundays): collect the new ones right away
+    workflows: ["all stores"]
+    types: [completed]
   push:
     branches: [main]
     paths: ["scripts/national.py", "scripts/merge_national.py", ".github/workflows/national.yml"]
