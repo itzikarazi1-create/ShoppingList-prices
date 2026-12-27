@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 21:01",
+ "updated": "2026-12-27 03:33",
  "stores": [
   {
    "key": "DOR_ALON_906",
@@ -227,7 +227,7 @@
    "store_id": "489",
    "chain": "שופרסל",
    "name": "אקספרס מודיעין",
-   "address": "26 חיים ויצמן",
+   "address": "26חיים ויצמן",
    "city": "מודיעין-מכבים-רעות",
    "near": true
   },
@@ -1168,6 +1168,16 @@
    "chain": "דור אלון (AM:PM)",
    "name": "ציפורית",
    "address": "על כביש 77 בין צומת המוביל לצומת גולני",
+   "city": "",
+   "near": false
+  },
+  {
+   "key": "DOR_ALON_737",
+   "scraper": "DOR_ALON",
+   "store_id": "737",
+   "chain": "דור אלון (AM:PM)",
+   "name": "קיבוץ איילון",
+   "address": "",
    "city": "",
    "near": false
   },
@@ -4466,7 +4476,7 @@
    "scraper": "MAAYAN_2000",
    "store_id": "26",
    "chain": "מעיין 2000",
-   "name": "שער בנימין אזור תעשיה",
+   "name": "שער בנימין",
    "address": "אזור תעשיה שער בינימין 1",
    "city": "",
    "near": false
@@ -4666,7 +4676,7 @@
    "scraper": "MAAYAN_2000",
    "store_id": "62",
    "chain": "מעיין 2000",
-   "name": "נווה יעקב (אביר יעקב)",
+   "name": "נווה יעקב",
    "address": "אביר יעקב (קמניץ) 2",
    "city": "ירושלים",
    "near": false
@@ -9972,6 +9982,16 @@
    "near": false
   },
   {
+   "key": "SHUFERSAL_498",
+   "scraper": "SHUFERSAL",
+   "store_id": "498",
+   "chain": "שופרסל",
+   "name": "יש חסד עמנואל",
+   "address": "מרכז מסחרי חדש",
+   "city": "",
+   "near": false
+  },
+  {
    "key": "SHUFERSAL_766",
    "scraper": "SHUFERSAL",
    "store_id": "766",
@@ -10027,7 +10047,7 @@
    "store_id": "713",
    "chain": "שופרסל",
    "name": "BE אור ים",
-   "address": "2 פרדס רימונים",
+   "address": "2פרדס רימונים",
    "city": "אור עקיבא",
    "near": false
   },
@@ -10106,7 +10126,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "208",
    "chain": "שופרסל",
-   "name": "דיל אילת נחל אורה",
+   "name": "דיל אילתנחל אורה",
    "address": "ירושלים השלמה 52",
    "city": "אילת",
    "near": false
@@ -10162,22 +10182,22 @@
    "near": false
   },
   {
-   "key": "SHUFERSAL_639",
-   "scraper": "SHUFERSAL",
-   "store_id": "639",
-   "chain": "שופרסל",
-   "name": "BE אריאל",
-   "address": "הבנאי 3",
-   "city": "אריאל",
-   "near": false
-  },
-  {
    "key": "SHUFERSAL_787",
    "scraper": "SHUFERSAL",
    "store_id": "787",
    "chain": "שופרסל",
    "name": "BE אריאל",
    "address": "הבנאי 6",
+   "city": "אריאל",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_639",
+   "scraper": "SHUFERSAL",
+   "store_id": "639",
+   "chain": "שופרסל",
+   "name": "BEאריאל",
+   "address": "הבנאי 3",
    "city": "אריאל",
    "near": false
   },
@@ -10256,7 +10276,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "320",
    "chain": "שופרסל",
-   "name": "דיל האגס",
+   "name": "היפרנטו האגס",
    "address": "2 מנגו",
    "city": "אשדוד",
    "near": false
@@ -10457,7 +10477,7 @@
    "store_id": "233",
    "chain": "שופרסל",
    "name": "BE באר שבע",
-   "address": "נחל קדרון 15",
+   "address": "נחלקדרון 15",
    "city": "באר שבע",
    "near": false
   },
@@ -10586,7 +10606,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "215",
    "chain": "שופרסל",
-   "name": "דיל בית שאן-ירושלים הבירה",
+   "name": "דיל בית שאן-ירושליםהבירה",
    "address": "ירושלים הבירה",
    "city": "בית שאן",
    "near": false
@@ -10646,7 +10666,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "234",
    "chain": "שופרסל",
-   "name": "יש חסד רסידו",
+   "name": "יש חסדרסידו",
    "address": "נהר הירדן",
    "city": "בית שמש",
    "near": false
@@ -10726,7 +10746,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "219",
    "chain": "שופרסל",
-   "name": "יש חסד בני ברק- עזרא",
+   "name": "יש חסד בני ברק-עזרא",
    "address": "עזרה בני ברק",
    "city": "בני ברק",
    "near": false
@@ -10816,7 +10836,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "645",
    "chain": "שופרסל",
-   "name": "BE גבעת שמואל",
+   "name": "BEגבעת שמואל",
    "address": "ניו פארם גבעת שמואל",
    "city": "גבעת שמואל",
    "near": false
@@ -10907,7 +10927,7 @@
    "store_id": "478",
    "chain": "שופרסל",
    "name": "אקספרס גדרה",
-   "address": "דרךהאילנות 41",
+   "address": "דרך האילנות 41",
    "city": "גדרה",
    "near": false
   },
@@ -10946,7 +10966,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "476",
    "chain": "שופרסל",
-   "name": "BE הוד השרון כיכר המושבה",
+   "name": "BE הוד השרון כיכרהמושבה",
    "address": "שמיר",
    "city": "הוד השרון",
    "near": false
@@ -11177,7 +11197,7 @@
    "store_id": "123",
    "chain": "שופרסל",
    "name": "דיל חולון- גולדה",
-   "address": "גולדהמאיר  7",
+   "address": "גולדה מאיר  7",
    "city": "חולון",
    "near": false
   },
@@ -11667,7 +11687,7 @@
    "store_id": "141",
    "chain": "שופרסל",
    "name": "דיל יוקנעם- שדרות רבין",
-   "address": "שדרותרבין 9",
+   "address": "שדרות רבין 9",
    "city": "יקנעם עילית",
    "near": false
   },
@@ -11717,7 +11737,7 @@
    "store_id": "362",
    "chain": "שופרסל",
    "name": "אקספרס קרן היסוד ירושלים",
-   "address": "קרן היסוד27",
+   "address": "קרן היסוד 27",
    "city": "ירושלים",
    "near": false
   },
@@ -11766,7 +11786,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "245",
    "chain": "שופרסל",
-   "name": "דיל ירושלים- פסגתזאב",
+   "name": "דיל ירושלים- פסגת זאב",
    "address": "שד' משה דין 106",
    "city": "ירושלים",
    "near": false
@@ -11812,16 +11832,6 @@
    "near": false
   },
   {
-   "key": "SHUFERSAL_364",
-   "scraper": "SHUFERSAL",
-   "store_id": "364",
-   "chain": "שופרסל",
-   "name": "יש חסד בית וגן",
-   "address": "1 זנגוויל",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
    "key": "SHUFERSAL_610",
    "scraper": "SHUFERSAL",
    "store_id": "610",
@@ -11842,22 +11852,32 @@
    "near": false
   },
   {
-   "key": "SHUFERSAL_496",
-   "scraper": "SHUFERSAL",
-   "store_id": "496",
-   "chain": "שופרסל",
-   "name": "יש חסד כנפי נשרים",
-   "address": "כנפי נשרים 24",
-   "city": "ירושלים",
-   "near": false
-  },
-  {
    "key": "SHUFERSAL_21",
    "scraper": "SHUFERSAL",
    "store_id": "21",
    "chain": "שופרסל",
    "name": "יש מרים ירושלים- פארן",
    "address": "פארן 7 רמת אשכול",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_364",
+   "scraper": "SHUFERSAL",
+   "store_id": "364",
+   "chain": "שופרסל",
+   "name": "ישחסד בית וגן",
+   "address": "1 זנגוויל",
+   "city": "ירושלים",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_496",
+   "scraper": "SHUFERSAL",
+   "store_id": "496",
+   "chain": "שופרסל",
+   "name": "ישחסד כנפי נשרים",
+   "address": "כנפי נשרים 24",
    "city": "ירושלים",
    "near": false
   },
@@ -12236,7 +12256,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "177",
    "chain": "שופרסל",
-   "name": "דיל מצפה רמון- בן גוריון",
+   "name": "דיל מצפהרמון- בן גוריון",
    "address": "מרכז מסחרי",
    "city": "מצפה רמון",
    "near": false
@@ -12382,22 +12402,22 @@
    "near": false
   },
   {
-   "key": "SHUFERSAL_198",
-   "scraper": "SHUFERSAL",
-   "store_id": "198",
-   "chain": "שופרסל",
-   "name": "BE פארם יהלום נתניה",
-   "address": "28 האורזים",
-   "city": "נתניה",
-   "near": false
-  },
-  {
    "key": "SHUFERSAL_668",
    "scraper": "SHUFERSAL",
    "store_id": "668",
    "chain": "שופרסל",
    "name": "BE קריית השרון נתניה",
    "address": "קריית השרון נתניה",
+   "city": "נתניה",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_198",
+   "scraper": "SHUFERSAL",
+   "store_id": "198",
+   "chain": "שופרסל",
+   "name": "BEפארם יהלום נתניה",
+   "address": "28 האורזים",
    "city": "נתניה",
    "near": false
   },
@@ -12566,7 +12586,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "499",
    "chain": "שופרסל",
-   "name": "יש חסד עפולה עילית",
+   "name": "ישחסד עפולה עילית",
    "address": "24 פנחס רוזן",
    "city": "עפולה",
    "near": false
@@ -12616,7 +12636,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "189",
    "chain": "שופרסל",
-   "name": "דיל פרדס חנה",
+   "name": "דיל פרדסחנה",
    "address": "14 רחוב הבנים",
    "city": "פרדס חנה-כרכור",
    "near": false
@@ -12647,7 +12667,7 @@
    "store_id": "654",
    "chain": "שופרסל",
    "name": "BE אם המושבות",
-   "address": "אם המושבות",
+   "address": "אםהמושבות",
    "city": "פתח תקווה",
    "near": false
   },
@@ -12747,7 +12767,7 @@
    "store_id": "105",
    "chain": "שופרסל",
    "name": "דיל פ\"ת- אליעזר פרדימן",
-   "address": "אליעזרפרידמן 9",
+   "address": "אליעזר פרידמן 9",
    "city": "פתח תקווה",
    "near": false
   },
@@ -12767,7 +12787,7 @@
    "store_id": "269",
    "chain": "שופרסל",
    "name": "יוניברס פ\"ת- סגולה",
-   "address": "הרב מסעודאשר20א",
+   "address": "הרב מסעוד אשר20א",
    "city": "פתח תקווה",
    "near": false
   },
@@ -12776,7 +12796,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "300",
    "chain": "שופרסל",
-   "name": "יש חסד בארות יצחק- פאוור",
+   "name": "יש חסד בארות יצחק-פאוור",
    "address": "בארות יצחק",
    "city": "פתח תקווה",
    "near": false
@@ -12836,7 +12856,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "61",
    "chain": "שופרסל",
-   "name": "אקספרס צור משה",
+   "name": "אקספרסצור משה",
    "address": "הערבה",
    "city": "צור משה",
    "near": false
@@ -12996,7 +13016,7 @@
    "scraper": "SHUFERSAL",
    "store_id": "254",
    "chain": "שופרסל",
-   "name": "דיל כרמיגת",
+   "name": "דיל כרמי גת",
    "address": "1 אבני חושן",
    "city": "קרית גת",
    "near": false
@@ -13032,16 +13052,6 @@
    "near": false
   },
   {
-   "key": "SHUFERSAL_68",
-   "scraper": "SHUFERSAL",
-   "store_id": "68",
-   "chain": "שופרסל",
-   "name": "דיל כורדני",
-   "address": "ירושלים 1",
-   "city": "קרית מוצקין",
-   "near": false
-  },
-  {
    "key": "SHUFERSAL_180",
    "scraper": "SHUFERSAL",
    "store_id": "180",
@@ -13058,6 +13068,16 @@
    "chain": "שופרסל",
    "name": "דיל קרית מוצקין-שד ויצמן",
    "address": "ד.ויצמן 1",
+   "city": "קרית מוצקין",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_68",
+   "scraper": "SHUFERSAL",
+   "store_id": "68",
+   "chain": "שופרסל",
+   "name": "היפרנטו כורדני",
+   "address": "ירושלים 1",
    "city": "קרית מוצקין",
    "near": false
   },
@@ -13198,6 +13218,16 @@
    "chain": "שופרסל",
    "name": "אקספרס ראשל\"צ-נווה דקלים",
    "address": "נווה דקלים 44",
+   "city": "ראשון לציון",
+   "near": false
+  },
+  {
+   "key": "SHUFERSAL_758",
+   "scraper": "SHUFERSAL",
+   "store_id": "758",
+   "chain": "שופרסל",
+   "name": "אקספרס רקפות ראשון לציון",
+   "address": "8 חיים חפר",
    "city": "ראשון לציון",
    "near": false
   },
@@ -13357,7 +13387,7 @@
    "store_id": "482",
    "chain": "שופרסל",
    "name": "BE רמלה נווה דורון",
-   "address": "משה לוי 13",
+   "address": "משהלוי 13",
    "city": "רמלה",
    "near": false
   },
@@ -13367,7 +13397,7 @@
    "store_id": "89",
    "chain": "שופרסל",
    "name": "דיל עזריאלי - רמלה",
-   "address": "שמשוןהגיבור 32",
+   "address": "שמשון הגיבור 32",
    "city": "רמלה",
    "near": false
   },
@@ -13587,7 +13617,7 @@
    "store_id": "87",
    "chain": "שופרסל",
    "name": "דיל רעננה- החרושת",
-   "address": "החרושת8",
+   "address": "החרושת 8",
    "city": "רעננה",
    "near": false
   },
@@ -13627,7 +13657,7 @@
    "store_id": "163",
    "chain": "שופרסל",
    "name": "דיל שדרות- הפלדה",
-   "address": "הפלדהקניון אחים",
+   "address": "הפלדה קניון אחים",
    "city": "שדרות",
    "near": false
   },
@@ -13727,7 +13757,7 @@
    "store_id": "345",
    "chain": "שופרסל",
    "name": "BE מידטאון",
-   "address": "שדרות מנחם בגין 144",
+   "address": "שדרות מנחםבגין 144",
    "city": "תל אביב - יפו",
    "near": false
   },
@@ -13847,7 +13877,7 @@
    "store_id": "305",
    "chain": "שופרסל",
    "name": "אקספרס ת\"א- יהודה המכבי",
-   "address": "יהודה מכבי81",
+   "address": "יהודה מכבי 81",
    "city": "תל אביב - יפו",
    "near": false
   },
@@ -13917,7 +13947,7 @@
    "store_id": "263",
    "chain": "שופרסל",
    "name": "שופרסל אקספרס מקס ברוד",
-   "address": "רח' מקס ברוד 34",
+   "address": "רח'מקס ברוד 34",
    "city": "תל אביב - יפו",
    "near": false
   },
