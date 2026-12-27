@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 13:50",
+ "updated": "2026-12-27 04:56",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -11,10 +11,10 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290027600007-006-607-20261226-030000.xml"
+    "PriceFull7290027600007-006-607-20261227-030000.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290027600007-006-607-20261226-030000.xml"
+    "PromoFull7290027600007-006-607-20261227-030000.xml"
    ],
    "items": 7124,
    "promos": 870,
@@ -31,12 +31,12 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290027600007-006-081-20261226-030000.xml"
+    "PriceFull7290027600007-006-081-20261227-030000.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290027600007-006-081-20261226-030000.xml"
+    "PromoFull7290027600007-006-081-20261227-030000.xml"
    ],
-   "items": 6568,
+   "items": 6570,
    "promos": 847,
    "clubs": [],
    "unknown_clubs": []
@@ -51,13 +51,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-051-20261226-063820.xml"
+    "PriceFull7290058156016-003-051-20261227-053620.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-051-20261226-063820.xml"
+    "PromoFull7290058156016-003-051-20261227-053620.xml"
    ],
-   "items": 6975,
-   "promos": 912,
+   "items": 6913,
+   "promos": 909,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -71,13 +71,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-082-20261226-063820.xml"
+    "PriceFull7290058156016-003-082-20261227-053620.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-082-20261226-063820.xml"
+    "PromoFull7290058156016-003-082-20261227-053620.xml"
    ],
-   "items": 6882,
-   "promos": 919,
+   "items": 6830,
+   "promos": 916,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -91,13 +91,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058159628-000-064-20261226-030549.xml"
+    "PriceFull7290058159628-000-064-20261227-030537.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058159628-000-064-20261226-030549.xml"
+    "PromoFull7290058159628-000-064-20261227-030537.xml"
    ],
-   "items": 2521,
-   "promos": 475,
+   "items": 2360,
+   "promos": 457,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -111,13 +111,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058134977-000-039-20261226-061126.xml"
+    "PriceFull7290058134977-000-039-20261227-051043.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058134977-000-039-20261226-061126.xml"
+    "PromoFull7290058134977-000-039-20261227-051043.xml"
    ],
-   "items": 2505,
-   "promos": 397,
+   "items": 2411,
+   "promos": 383,
    "clubs": [
     "(\"לקוחות מועדון סימפלי קלאב=1\")"
    ],
@@ -133,13 +133,13 @@
    "default": true,
    "city": "שילת",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058140886-001-010-20261226-001012.xml"
+    "PriceFull7290058140886-001-010-20261227-001014.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058140886-001-010-20261226-001125.xml"
+    "PromoFull7290058140886-001-010-20261227-001126.xml"
    ],
-   "items": 13503,
-   "promos": 2625,
+   "items": 13472,
+   "promos": 2600,
    "clubs": [
     "((1=מועדון שיווק   השקמה|1=מועדון לקוחות אשראי))&(3=ישראכרט מגנטי|3=תווי זיכוי מימוש|3=עיגול אגורות)",
     "((1=מועדון שיווק   השקמה|1=מועדון לקוחות אשראי))&(3=תווי זיכוי מימוש|3=עיגול אגורות|3=מולטיפס תו רמי לוי)",
@@ -158,14 +158,10 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [
-    "PriceFull7290103152017-001-020-20261226-080012.xml"
-   ],
-   "PROMO_FULL_FILE": [
-    "PromoFull7290103152017-001-020-20261226-080050.xml"
-   ],
-   "items": 5909,
-   "promos": 874,
+   "PRICE_FULL_FILE": [],
+   "PROMO_FULL_FILE": [],
+   "items": 0,
+   "promos": 0,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -179,13 +175,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290027600007-002-119-20261226-030000.xml"
+    "PriceFull7290027600007-002-119-20261227-030000.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290027600007-002-119-20261226-030000.xml"
+    "PromoFull7290027600007-002-119-20261227-030000.xml"
    ],
    "items": 6476,
-   "promos": 1394,
+   "promos": 1395,
    "clubs": [
     "2 - מועדון אשראי של הקמעונאי"
    ],
@@ -201,13 +197,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290027600007-008-134-20261226-030000.xml"
+    "PriceFull7290027600007-008-134-20261227-030000.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290027600007-008-134-20261226-030000.xml"
+    "PromoFull7290027600007-008-134-20261227-030000.xml"
    ],
    "items": 8614,
-   "promos": 1663,
+   "promos": 1668,
    "clubs": [
     "2 - מועדון אשראי של הקמעונאי"
    ],
@@ -223,13 +219,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-008-048-20261226-063820.xml"
+    "PriceFull7290058156016-008-048-20261227-053620.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-008-048-20261226-063820.xml"
+    "PromoFull7290058156016-008-048-20261227-053620.xml"
    ],
-   "items": 6319,
-   "promos": 693,
+   "items": 6265,
+   "promos": 704,
    "clubs": [],
    "unknown_clubs": []
   }
