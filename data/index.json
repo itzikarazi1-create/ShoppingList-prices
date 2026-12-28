@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 05:16",
+ "updated": "2026-12-28 14:17",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -51,13 +51,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-051-20261227-053620.xml"
+    "PriceFull7290058156016-003-051-20261228-072929.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-051-20261227-053620.xml"
+    "PromoFull7290058156016-003-051-20261228-072929.xml"
    ],
-   "items": 6913,
-   "promos": 909,
+   "items": 6907,
+   "promos": 915,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -71,13 +71,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-082-20261227-053620.xml"
+    "PriceFull7290058156016-003-082-20261228-072929.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-082-20261227-053620.xml"
+    "PromoFull7290058156016-003-082-20261228-072929.xml"
    ],
-   "items": 6830,
-   "promos": 916,
+   "items": 6821,
+   "promos": 920,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -158,10 +158,14 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261228-080015.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261228-080052.xml"
+   ],
+   "items": 5894,
+   "promos": 873,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -219,13 +223,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-008-048-20261227-053620.xml"
+    "PriceFull7290058156016-008-048-20261228-072929.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-008-048-20261227-053620.xml"
+    "PromoFull7290058156016-008-048-20261228-072929.xml"
    ],
-   "items": 6265,
-   "promos": 704,
+   "items": 6278,
+   "promos": 710,
    "clubs": [],
    "unknown_clubs": []
   }
