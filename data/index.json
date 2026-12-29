@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 05:56",
+ "updated": "2026-12-29 14:06",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -158,10 +158,14 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261229-080012.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261229-080050.xml"
+   ],
+   "items": 5888,
+   "promos": 872,
    "clubs": [],
    "unknown_clubs": []
   },
