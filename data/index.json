@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 05:02",
+ "updated": "2026-12-30 14:06",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -51,13 +51,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-051-20261229-073051.xml"
+    "PriceFull7290058156016-003-051-20261230-073015.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-051-20261229-073051.xml"
+    "PromoFull7290058156016-003-051-20261230-073015.xml"
    ],
-   "items": 6900,
-   "promos": 911,
+   "items": 6820,
+   "promos": 910,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -71,13 +71,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-082-20261229-073051.xml"
+    "PriceFull7290058156016-003-082-20261230-073015.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-082-20261229-073051.xml"
+    "PromoFull7290058156016-003-082-20261230-073015.xml"
    ],
-   "items": 6788,
-   "promos": 917,
+   "items": 6737,
+   "promos": 924,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -114,10 +114,10 @@
     "PriceFull7290058134977-000-039-20261230-065932.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058134977-000-039-20261229-065944.xml"
+    "PromoFull7290058134977-000-039-20261230-065932.xml"
    ],
    "items": 2355,
-   "promos": 387,
+   "promos": 401,
    "clubs": [
     "(\"לקוחות מועדון סימפלי קלאב=1\")"
    ],
@@ -158,10 +158,14 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261230-080010.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261230-080049.xml"
+   ],
+   "items": 5872,
+   "promos": 875,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -219,13 +223,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-008-048-20261229-073051.xml"
+    "PriceFull7290058156016-008-048-20261230-073015.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-008-048-20261229-073051.xml"
+    "PromoFull7290058156016-008-048-20261230-073015.xml"
    ],
-   "items": 6276,
-   "promos": 709,
+   "items": 6274,
+   "promos": 727,
    "clubs": [],
    "unknown_clubs": []
   }
