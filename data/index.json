@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 05:02",
+ "updated": "2026-12-31 14:05",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -132,11 +132,13 @@
    "address": "א.ת שילת",
    "default": true,
    "city": "שילת",
-   "PRICE_FULL_FILE": [],
+   "PRICE_FULL_FILE": [
+    "PriceFull7290058140886-001-010-20261231-001019.xml"
+   ],
    "PROMO_FULL_FILE": [
     "PromoFull7290058140886-001-010-20261231-001135.xml"
    ],
-   "items": 0,
+   "items": 13451,
    "promos": 2671,
    "clubs": [
     "((1=מועדון שיווק   השקמה|1=מועדון לקוחות אשראי))&(3=ישראכרט מגנטי|3=תווי זיכוי מימוש|3=עיגול אגורות)",
@@ -156,10 +158,14 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20261231-080009.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20261231-080046.xml"
+   ],
+   "items": 5864,
+   "promos": 879,
    "clubs": [],
    "unknown_clubs": []
   },
