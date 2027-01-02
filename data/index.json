@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 04:54",
+ "updated": "2027-01-02 13:52",
  "stores": [
   {
    "key": "SHUFERSAL_607",
@@ -51,13 +51,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-051-20270101-073336.xml"
+    "PriceFull7290058156016-003-051-20270102-072358.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-051-20270101-073336.xml"
+    "PromoFull7290058156016-003-051-20270102-072358.xml"
    ],
-   "items": 6779,
-   "promos": 909,
+   "items": 6841,
+   "promos": 906,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -71,13 +71,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-003-082-20270101-073336.xml"
+    "PriceFull7290058156016-003-082-20270102-072358.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-003-082-20270101-073336.xml"
+    "PromoFull7290058156016-003-082-20270102-072358.xml"
    ],
-   "items": 6711,
-   "promos": 921,
+   "items": 6751,
+   "promos": 914,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -111,13 +111,13 @@
    "default": true,
    "city": "מודיעין עילית",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058134977-000-039-20270101-070037.xml"
+    "PriceFull7290058134977-000-039-20270102-065945.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058134977-000-039-20270101-070037.xml"
+    "PromoFull7290058134977-000-039-20270102-065945.xml"
    ],
-   "items": 2315,
-   "promos": 373,
+   "items": 2518,
+   "promos": 392,
    "clubs": [
     "(\"לקוחות מועדון סימפלי קלאב=1\")"
    ],
@@ -158,10 +158,14 @@
    "address": "בת שבע 1, מתחם טלרד",
    "default": true,
    "city": "",
-   "PRICE_FULL_FILE": [],
-   "PROMO_FULL_FILE": [],
-   "items": 0,
-   "promos": 0,
+   "PRICE_FULL_FILE": [
+    "PriceFull7290103152017-001-020-20270102-080006.xml"
+   ],
+   "PROMO_FULL_FILE": [
+    "PromoFull7290103152017-001-020-20270102-080044.xml"
+   ],
+   "items": 5875,
+   "promos": 835,
    "clubs": [],
    "unknown_clubs": []
   },
@@ -215,13 +219,13 @@
    "default": false,
    "city": "מודיעין-מכבים-רעות",
    "PRICE_FULL_FILE": [
-    "PriceFull7290058156016-008-048-20270101-073336.xml"
+    "PriceFull7290058156016-008-048-20270102-072358.xml"
    ],
    "PROMO_FULL_FILE": [
-    "PromoFull7290058156016-008-048-20270101-073336.xml"
+    "PromoFull7290058156016-008-048-20270102-072358.xml"
    ],
-   "items": 6194,
-   "promos": 701,
+   "items": 6333,
+   "promos": 710,
    "clubs": [],
    "unknown_clubs": []
   }
